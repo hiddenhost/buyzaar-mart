@@ -32100,7 +32100,7 @@ export const blogs = [
   }),
 
   ({
-  id: 75,
+  id: 118,
   slug: "monthly-operating-expenses-of-a-grocery-store-complete-list",
   title: "Monthly Operating Expenses of a Grocery Store: Full List",
   subtitle: "Know every monthly operating expense of a grocery store in India: rent, salaries, electricity, wastage, software and more. Plan costs and protect margins.",
@@ -32277,7 +32277,7 @@ export const blogs = [
 }),
 
 ({
-  id: 76,
+  id: 119,
   slug: "how-to-read-your-stores-profit-and-loss-statement-guide",
   title: "How to Read Your Store's Profit and Loss Statement: Guide",
   subtitle: "Learn how to read your store's profit and loss statement step by step. A simple guide for first-time grocery owners on sales, margins, expenses and net profit.",
@@ -32469,7 +32469,7 @@ export const blogs = [
 }),
 
 ({
-  id: 77,
+  id: 120,
   slug: "how-many-staff-does-a-grocery-store-need-staffing-guide",
   title: "How Many Staff Does a Grocery Store Need? Staffing Guide",
   subtitle: "How many staff does a grocery store need? Get a practical staffing guide by store size, with roles, shifts, salary planning and tips to cut labour costs.",
@@ -32662,7 +32662,7 @@ export const blogs = [
 }),
 
 ({
-  id: 78,
+  id: 121,
   slug: "best-opening-and-closing-hours-for-grocery-stores-in-india",
   title: "Best Opening & Closing Hours for Grocery Stores in India",
   subtitle: "Find the best opening and closing hours for a grocery store in India. Learn peak times, weekday and weekend timings, festival hours and tips to boost sales.",
@@ -32859,7 +32859,7 @@ export const blogs = [
 }),
 
 ({
-  id: 79,
+  id: 122,
   slug: "udhaar-and-khata-management-in-a-grocery-store-safe-credit",
   title: "Udhaar and Khata Management in a Grocery Store: Safe Credit",
   subtitle: "Learn udhaar and khata management for a grocery store. Set credit limits, keep clear records, follow up politely and give credit safely without hurting cash flow.",
@@ -33052,7 +33052,7 @@ export const blogs = [
 }),
 
 ({
-  id: 80,
+  id: 123,
   slug: "cooking-oil-ghee-category-margins-and-stocking-tips",
   title: "Cooking Oil & Ghee Category: Margins and Stocking Tips",
   subtitle: "Understand margins in the cooking oil, ghee and edible oil category and learn smart stocking tips for pack sizes, brands, storage and price swings to protect profit.",

@@ -29503,7 +29503,7 @@ export const blogs = [
     subtitle: "Complete list of Chhath Puja and Bhai Dooj items for grocery stores. See what to stock, when to order and how to display fruits, puja items and gifts.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-04",
+    date: "2026-11-05",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1793772312/chhath-puja-bhai-dooj-items-grocery-store-should-stock_txzh5c.jpg", // Add Cloudinary image URL here
     content: "Complete list of Chhath Puja and Bhai Dooj items for grocery stores. See what to stock, when to order and how to display fruits, puja items and gifts.",
@@ -29783,7 +29783,7 @@ export const blogs = [
     subtitle: "Learn how grocery stores can win wedding season bulk orders with smart stock planning, tiered pricing, quick quotes, delivery and caterer partnerships.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-05",
+    date: "2026-11-07",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1793874733/wedding-season-bulk-orders-how-grocery-stores-can-win-them_vfprvw.jpg", // Add Cloudinary image URL here
     content: "Learn how grocery stores can win wedding season bulk orders with smart stock planning, tiered pricing, quick quotes, delivery and caterer partnerships.",
@@ -30037,7 +30037,7 @@ export const blogs = [
     subtitle: "Stock the right winter products in your grocery store. Learn how to buy, store and display dry fruits, gajak, til and jaggery sweets for Lohri and Sankranti.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-06",
+    date: "2026-11-09",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1793947185/winter-products-grocery-stores-dry-fruits-gajak-til_ttgolk.jpg", // Add Cloudinary image URL here
     content: "Stock the right winter products in your grocery store. Learn how to buy, store and display dry fruits, gajak, til and jaggery sweets for Lohri and Sankranti.",
@@ -30315,7 +30315,7 @@ export const blogs = [
     subtitle: "Learn how product bundling and combo offers raise basket value in grocery stores. Get bundle ideas, pricing tips, display methods and mistakes to avoid.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-12",
+    date: "2026-11-10",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1794468062/product-bundling-combo-offers-grocery-stores_ssem9a.jpg", // Add Cloudinary image URL here
     content: "Learn how product bundling and combo offers raise basket value in grocery stores. Get bundle ideas, pricing tips, display methods and mistakes to avoid.",
@@ -30813,7 +30813,7 @@ export const blogs = [
     subtitle: "Learn practical rent negotiation tips for grocery store owners: research rates, negotiate lease terms, escalation, deposit and lock-in, and protect your profit margins.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-12",
+    date: "2026-11-14",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1794468414/rent-negotiation-tips-for-grocery-store-owners-cut-costs_ncvmt6.jpg", // Add Cloudinary image URL here
     content: "Learn practical rent negotiation tips for grocery store owners: research rates, negotiate lease terms, escalation, deposit and lock-in, and protect your profit margins.",
@@ -31027,7 +31027,7 @@ export const blogs = [
     subtitle: "Cut grocery store electricity and power backup costs with practical tips on refrigeration, lighting, billing, solar and DG sets. Protect your margins.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-14",
+    date: "2026-11-16",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1794637817/electricity-power-backup-costs-grocery-store-reduce_ieicmd.jpg", // Add Cloudinary image URL here
     content: "Cut grocery store electricity and power backup costs with practical tips on refrigeration, lighting, billing, solar and DG sets. Protect your margins.",
@@ -31331,7 +31331,7 @@ export const blogs = [
     subtitle: "Learn which insurance a grocery store needs: fire, theft, stock, spoilage, liability and more. Simple guide to protect your shop. Compare before you buy.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-14",
+    date: "2026-11-18",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1794637835/insurance-for-a-grocery-store-what-cover-do-you-need_t94zm7.jpg", // Add Cloudinary image URL here
     content: "Learn which insurance a grocery store needs: fire, theft, stock, spoilage, liability and more. Simple guide to protect your shop. Compare before you buy.",
@@ -31601,7 +31601,7 @@ export const blogs = [
     subtitle: "A simple guide to income tax and GST on franchise profits: slabs, audit limits, composition scheme, GST on royalty and filing tips. Consult your CA.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-14",
+    date: "2026-11-20",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1794637849/income-tax-and-gst-on-franchise-profits-guide-for-owners_kjegrf.jpg", // Add Cloudinary image URL here
     content: "A simple guide to income tax and GST on franchise profits: slabs, audit limits, composition scheme, GST on royalty and filing tips. Consult your CA.",
@@ -31847,7 +31847,7 @@ export const blogs = [
     subtitle: "Know what happens when your franchise agreement ends. Learn how renewal works, what to check before exit, and how to plan the final months with confidence.",
     category: "Franchise",
     author: "The Buyzaar Mart",
-    date: "2026-11-16",
+    date: "2026-11-21",
     readTime: "8 min read",
     image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1794807638/franchise-renewal-and-exit-when-agreement-ends_p11yo8.jpg", // Add Cloudinary image URL here
     content: "Know what happens when your franchise agreement ends. Learn how renewal works, what to check before exit, and how to plan the final months with confidence.",
@@ -32106,7 +32106,7 @@ export const blogs = [
   subtitle: "Know every monthly operating expense of a grocery store in India: rent, salaries, electricity, wastage, software and more. Plan costs and protect margins.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-02",
+  date: "2026-12-24",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796229589/monthly-operating-expenses-of-a-grocery-store-complete-list_aiujhc.jpg", // Add Cloudinary image URL here
   content: "Know every monthly operating expense of a grocery store in India: rent, salaries, electricity, wastage, software and more. Plan costs and protect margins.",
@@ -32475,7 +32475,7 @@ export const blogs = [
   subtitle: "How many staff does a grocery store need? Get a practical staffing guide by store size, with roles, shifts, salary planning and tips to cut labour costs.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-02",
+  date: "2026-12-26",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230145/how-many-staff-does-a-grocery-store-need-staffing-guide_xwypg7.jpg", // Add Cloudinary image URL here
   content: "How many staff does a grocery store need? Get a practical staffing guide by store size, with roles, shifts, salary planning and tips to cut labour costs.",
@@ -32668,7 +32668,7 @@ export const blogs = [
   subtitle: "Find the best opening and closing hours for a grocery store in India. Learn peak times, weekday and weekend timings, festival hours and tips to boost sales.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-02",
+  date: "2026-12-28",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230202/best-opening-and-closing-hours-for-grocery-stores-in-india_wlgtod.jpg", // Add Cloudinary image URL here
   content: "Find the best opening and closing hours for a grocery store in India. Learn peak times, weekday and weekend timings, festival hours and tips to boost sales.",
@@ -32865,7 +32865,7 @@ export const blogs = [
   subtitle: "Learn udhaar and khata management for a grocery store. Set credit limits, keep clear records, follow up politely and give credit safely without hurting cash flow.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-02",
+  date: "2026-12-30",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230256/udhaar-and-khata-management-in-a-grocery-store-safe-credit_qjbxr6.jpg", // Add Cloudinary image URL here
   content: "Learn udhaar and khata management for a grocery store. Set credit limits, keep clear records, follow up politely and give credit safely without hurting cash flow.",

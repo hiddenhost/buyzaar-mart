@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "How to Open a Supermarket Franchise in Rampur | Buyzaar Mart",
   description:
     "Learn how to open a supermarket franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, layout planning, POS billing, training and launch support.",
+
   url: "https://www.thebuyzaarmart.com/rampur/how-to-open-supermarket-franchise-in-rampur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -33,6 +34,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A compact 600–1000 sq ft self-service supermarket franchise format for residential colonies, smaller markets and towns around Rampur, with a total investment of about 18.5 Lakh to ₹20 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -69,6 +71,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.",
+
       },
     },
     {
@@ -159,6 +162,7 @@ const Content = () => {
               </li>
               <li>
                 A Buyzaar Mart Mini Mart can be started with a total investment of about 18.5 Lakh to ₹20 Lakh, depending on store size, location and the work needed, and larger Super Mart and Hyper Mart formats are available for bigger sites.
+
               </li>
               <li>
                 This guide explains what a supermarket needs, how to plan space, range and staff, and how to move from idea to opening day.
@@ -240,6 +244,7 @@ const Content = () => {
               </li>
               <li>
                 Total investment is typically about 18.5 Lakh to ₹20 Lakh.
+
               </li>
             </ul>
 
@@ -300,6 +305,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Capital for the store setup, which is about 18.5 Lakh to ₹20 Lakh in total for a Mini Mart.
+
               </li>
               <li>
                 A cash buffer for rent, staff salaries and electricity during the first months, since these running costs are your responsibility.
@@ -615,6 +621,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.
+
                 </p>
               </div>
 

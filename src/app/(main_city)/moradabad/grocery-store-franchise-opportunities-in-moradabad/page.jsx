@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Store Franchise Opportunities in Moradabad | The Buyzaar Mart",
   description:
     "Discover grocery store franchise opportunities in Moradabad with The Buyzaar Mart. Compare Mini Mart, Super Mart & Hyper Mart investment and area, starting from 18.5 Lakh.",
+
   keywords: [
     "grocery store franchise opportunities Moradabad",
     "franchise opportunity Moradabad",
@@ -27,6 +28,7 @@ export const metadata = {
     title: "Grocery Store Franchise Opportunities in Moradabad | The Buyzaar Mart",
     description:
       "Discover grocery store franchise opportunities in Moradabad with The Buyzaar Mart. Compare Mini Mart, Super Mart & Hyper Mart investment and area, starting from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/moradabad/grocery-store-franchise-opportunities-in-moradabad",
     siteName: "The Buyzaar Mart",
     images: [
@@ -45,6 +47,7 @@ export const metadata = {
     title: "Grocery Store Franchise Opportunities in Moradabad | The Buyzaar Mart",
     description:
       "Discover grocery store franchise opportunities in Moradabad with The Buyzaar Mart. Compare Mini Mart, Super Mart & Hyper Mart investment and area, starting from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

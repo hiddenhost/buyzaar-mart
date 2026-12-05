@@ -75,6 +75,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Mini Mart starts at approximately 18.5 Lakh, Super Mart starts around ₹26.6 lakh, and Hyper Mart starts around ₹78.9 lakh.",
+
       },
     },
     {
@@ -319,6 +320,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment varies by format: Mini Mart starts at approximately 18.5 Lakh, Super Mart starts around ₹26.6 lakh, and Hyper Mart starts around ₹78.9 lakh.
+
                 </p>
               </div>
 

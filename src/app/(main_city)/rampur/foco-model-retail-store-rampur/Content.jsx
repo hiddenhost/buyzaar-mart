@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "FOCO Model Retail Store in Rampur | The Buyzaar Mart",
   description:
     "Own a FOCO model retail store in Rampur with The Buyzaar Mart. Company-run operations, POS billing and launch support. Total investment from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/rampur/foco-model-retail-store-rampur",
   telephone: "+919217991727",
   address: {
@@ -68,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise starts from 18.5 Lakh as a total investment. The final figure depends on store format and area, so confirm it with the team.",
+
       },
     },
     {
@@ -258,6 +260,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Buyzaar Mart franchise starts from 18.5 Lakh as a total investment, and the final figure depends on the store format and the area you select for your Rampur outlet.
+
               </li>
               <li>
                 This total covers the full setup of a working store, including stock, interior, software, franchise fee with GST and security deposit, so you can plan one clear budget instead of chasing separate costs.
@@ -502,6 +505,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The franchise starts from 18.5 Lakh as a total investment. The final figure depends on store format and area, so confirm it with the team.
+
                 </p>
               </div>
 
@@ -566,6 +570,7 @@ const Content = () => {
                 </li>
                 <li>
                   Total investment starts from 18.5 Lakh, with POS billing, launch support, supply systems and training.
+
                 </li>
                 <li>
                   Submit an inquiry on thebuyzaarmart.com or call{" "}

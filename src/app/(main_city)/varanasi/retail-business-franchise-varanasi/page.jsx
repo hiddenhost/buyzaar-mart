@@ -7,6 +7,7 @@ export const metadata = {
   title: "Retail Business Franchise in Varanasi | The Buyzaar Mart",
   description:
     "Start a retail business franchise in Varanasi with The Buyzaar Mart. Explore store formats, pricing (Mini Mart 18.5 Lakh onwards), franchise models, and how to apply.",
+
   keywords: [
     "retail business franchise Varanasi",
     "Buyzaar Mart Varanasi",
@@ -27,6 +28,7 @@ export const metadata = {
     title: "Retail Business Franchise in Varanasi | The Buyzaar Mart",
     description:
       "Start a retail business franchise in Varanasi with The Buyzaar Mart. Explore store formats, pricing (Mini Mart 18.5 Lakh onwards), franchise models, and how to apply.",
+
     url: "https://www.thebuyzaarmart.com/varanasi/retail-business-franchise-varanasi",
     siteName: "The Buyzaar Mart",
     images: [
@@ -45,6 +47,7 @@ export const metadata = {
     title: "Retail Business Franchise in Varanasi | The Buyzaar Mart",
     description:
       "Start a retail business franchise in Varanasi with The Buyzaar Mart. Explore store formats, pricing (Mini Mart 18.5 Lakh onwards), franchise models, and how to apply.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

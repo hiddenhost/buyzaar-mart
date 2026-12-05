@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart Franchise Apply Gorakhpur | From 18.5 Lakh",
   description:
     "Apply for a Buyzaar Mart franchise in Gorakhpur. Investment from 18.5 Lakh, FOCM and FOCO models, POS billing, and full launch support.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-franchise-apply-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -67,6 +68,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh and varies with store format and size.",
+
       },
     },
     {
@@ -139,6 +141,7 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Buyzaar Mart Franchise Apply Gorakhpur | From 18.5 Lakh
+
             </h1>
 
             <p>
@@ -154,6 +157,7 @@ const Content = () => {
                 with the tagline &quot;Your Friendly Neighborhood Store&quot;.
               </li>
               <li>Investment starts from 18.5 Lakh.</li>
+
               <li>
                 Gorakhpur is a major city of the Purvanchal region.
               </li>
@@ -359,6 +363,7 @@ const Content = () => {
                 Total investment depends on your store size and format.
               </li>
               <li>Investment starts from 18.5 Lakh.</li>
+
               <li>
                 The website calculator estimates stock, interior, software
                 fee, franchise fee including 18% GST, and security deposit for
@@ -787,6 +792,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh and varies with store format
+
                   and size.
                 </p>
               </div>
@@ -851,6 +857,7 @@ const Content = () => {
                 <li>
                   Apply for a Buyzaar Mart franchise in Gorakhpur starting from
                   18.5 Lakh.
+
                 </li>
                 <li>
                   Choose from FOCM, FOCO, or FOFO based on your budget and

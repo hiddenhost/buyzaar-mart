@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Store Franchise in Kanpur - The Buyzaar Mart",
   description:
     "Grocery Store Franchise in Kanpur with The Buyzaar Mart. Start an organized grocery and supermarket franchise with 18.5 Lakh investment, FOCM model, inventory assurance, and complete operational support.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/grocery-store-franchise-in-kanpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Buyzaar Mart grocery franchise is available starting at 18.5 Lakh, making it one of the most affordable organized retail franchise opportunities in India.",
+
       },
     },
     {
@@ -105,6 +107,7 @@ const Content = () => {
 
             <p>
               When that brand is The Buyzaar Mart &#8212; with its franchisee-first philosophy, 18.5 Lakh starting investment, and end-to-end operational support &#8212; the opportunity becomes even more compelling. This is not a theoretical business pitch. This is a genuine market opening that exists today, in Kanpur, waiting for the right operator.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -153,6 +156,7 @@ const Content = () => {
 
             <p>
               For entrepreneurs in Kanpur looking to open a grocery store franchise, The Buyzaar Mart offers a model that eliminates the three biggest barriers to entry: high capital requirement, operational complexity, and marketing uncertainty. With a starting investment of 18.5 Lakh, a fully managed operational framework under the FOCM model, and hyper-local marketing support baked into the franchise package, The Buyzaar Mart makes it genuinely achievable for a first-time business owner to open and run a profitable grocery store in Kanpur.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -289,6 +293,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Buyzaar Mart&#39;s grocery franchise is available starting at 18.5 Lakh, making it one of the most affordable organized retail franchise opportunities in India.
+
                 </p>
               </div>
 
@@ -354,6 +359,7 @@ const Content = () => {
 
               <p className="mb-4 text-gray-800">
                 A grocery store franchise in Kanpur with The Buyzaar Mart gives you a proven brand, a protection-first financial model, comprehensive operational support, and the backing of a company that is genuinely invested in your success. At 18.5 Lakh, the entry point is real. The support is real. The market is real.
+
               </p>
 
               <p className="mb-4 text-gray-800">

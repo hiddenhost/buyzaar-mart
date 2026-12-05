@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise in Bulandshahr Starting From 18.5 Lakh | The Buyzaar Mart",
   description:
     "Start a grocery franchise in Bulandshahr with The Buyzaar Mart from 18.5 Lakh. Explore FOCO and FOCM models, store formats, and full setup support.",
+
   keywords: [
     "grocery franchise Bulandshahr",
     "franchise in Bulandshahr",
@@ -41,6 +42,7 @@ export const metadata = {
     title: "Grocery Franchise in Bulandshahr Starting From 18.5 Lakh | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Bulandshahr with The Buyzaar Mart from 18.5 Lakh. Explore FOCO and FOCM models, store formats, and full setup support.",
+
     url: "https://www.thebuyzaarmart.com/bulandshahr/grocery-franchise-starting-from-15-lakh-bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -49,6 +51,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Grocery Franchise in Bulandshahr Starting From 18.5 Lakh | The Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -59,6 +62,7 @@ export const metadata = {
     title: "Grocery Franchise in Bulandshahr Starting From 18.5 Lakh | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Bulandshahr with The Buyzaar Mart from 18.5 Lakh. Explore FOCO and FOCM models, store formats, and full setup support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

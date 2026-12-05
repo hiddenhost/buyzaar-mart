@@ -75,6 +75,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment generally starts from around 18.5 Lakh, depending on the chosen store format and location.",
+
       },
     },
     {
@@ -308,6 +309,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment generally starts from around 18.5 Lakh, depending on the chosen store format and location.
+
                 </p>
               </div>
 

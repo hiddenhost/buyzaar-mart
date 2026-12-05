@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Starting 18.5 Lakh in Bulandshahr | The Buyzaar Mart",
   description:
     "Start a mart franchise in Bulandshahr from 18.5 Lakh with The Buyzaar Mart. Mini Mart format, FOCO and FOCM models, complete setup and training support.",
+
   keywords: [
     "mart franchise Bulandshahr",
     "franchise starting 18.5 lakh",
@@ -38,6 +39,7 @@ export const metadata = {
     title: "Mart Franchise Starting 18.5 Lakh in Bulandshahr | The Buyzaar Mart",
     description:
       "Start a mart franchise in Bulandshahr from 18.5 Lakh with The Buyzaar Mart. Mini Mart format, FOCO and FOCM models, complete setup and training support.",
+
     url: "https://www.thebuyzaarmart.com/bulandshahr/mart-franchise-starting-15-lakh-bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -46,6 +48,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise Starting 18.5 Lakh in Bulandshahr | The Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -56,6 +59,7 @@ export const metadata = {
     title: "Mart Franchise Starting 18.5 Lakh in Bulandshahr | The Buyzaar Mart",
     description:
       "Start a mart franchise in Bulandshahr from 18.5 Lakh with The Buyzaar Mart. Mini Mart format, FOCO and FOCM models, complete setup and training support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

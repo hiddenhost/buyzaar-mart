@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment typically starts from around 18.5 Lakh for a Mini Mart format under either FOCM or FOCO.",
+
       },
     },
     {
@@ -218,6 +219,7 @@ const Content = () => {
               <li>Security deposit: A refundable amount held as part of the franchise agreement terms.</li>
               <li>Working capital buffer: A cash reserve for the first few months of operations, covering salaries, utilities, and restocking before revenue stabilises.</li>
               <li>Total investment for a Mini Mart in Bulandshahr typically starts from around 18.5 Lakh, scaling upward for Super Mart and Hyper Mart formats depending on size and location.</li>
+
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -305,6 +307,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment typically starts from around 18.5 Lakh for a Mini Mart format under either FOCM or FOCO.
+
                 </p>
               </div>
 

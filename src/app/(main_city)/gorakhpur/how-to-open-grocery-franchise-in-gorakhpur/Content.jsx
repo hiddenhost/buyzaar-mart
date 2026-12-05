@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from around 18.5 Lakh, depending on store size and format. Rent is separate.",
+
       },
     },
     {
@@ -211,8 +212,9 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The Buyzaar Mart franchise starts from around 18.5 Lakh, based on store size and format.</li>
+
               <li>The total covers opening stock, interior and fit-out, software fee, franchise fee (including 18% GST) and security deposit.</li>
-              <li>A Mini Mart can be planned in a range of roughly ₹15.25 lakh to ₹25 lakh, depending on area and interior choices.</li>
+              <li>A Mini Mart can be planned in a range of roughly ₹18.5 to ₹26 Lakh, depending on area and interior choices.</li>
               <li>Super Mart and Hyper Mart budgets are higher and scale with area, so treat these as estimates until the franchise team confirms them.</li>
               <li>Rent is separate. The franchisee finds and pays for the location, with site selection guidance from Buyzaar.</li>
               <li>Opening stock is a major part of a grocery budget, so a larger area means more inventory and higher working capital.</li>
@@ -352,6 +354,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from around 18.5 Lakh, depending on store size and format. Rent is separate.
+
                 </p>
               </div>
 

@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Opportunity in Aligarh | The Buyzaar Mart",
   description:
     "Explore mart franchise opportunity in Aligarh with The Buyzaar Mart. Choose Mini, Super or Hyper Mart from 18.5 Lakh with FOCM model and full support. Apply now.",
+
   keywords: [
     "mart franchise opportunity aligarh",
     "mart franchise in aligarh",
@@ -41,6 +42,7 @@ export const metadata = {
     title: "Mart Franchise Opportunity in Aligarh | The Buyzaar Mart",
     description:
       "Explore mart franchise opportunity in Aligarh with The Buyzaar Mart. Choose Mini, Super or Hyper Mart from 18.5 Lakh with FOCM model and full support. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/aligarh/mart-franchise-opportunity-aligarh",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,6 +61,7 @@ export const metadata = {
     title: "Mart Franchise Opportunity in Aligarh | The Buyzaar Mart",
     description:
       "Explore mart franchise opportunity in Aligarh with The Buyzaar Mart. Choose Mini, Super or Hyper Mart from 18.5 Lakh with FOCM model and full support. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

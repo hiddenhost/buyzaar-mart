@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Opportunity Hapur | Buyzaar Mart FOCM & FOCO",
   description:
     "Explore a mart franchise opportunity in Hapur with The Buyzaar Mart. FOCM and FOCO models, Mini, Super and Hyper Mart formats, total investment from 18.5 Lakh. Apply today.",
+
   keywords: [
     "mart franchise opportunity hapur",
     "mart franchise in hapur",
@@ -40,6 +41,7 @@ export const metadata = {
     title: "Mart Franchise Opportunity Hapur | Buyzaar Mart FOCM & FOCO",
     description:
       "Explore a mart franchise opportunity in Hapur with The Buyzaar Mart. FOCM and FOCO models, Mini, Super and Hyper Mart formats, total investment from 18.5 Lakh. Apply today.",
+
     url: "https://www.thebuyzaarmart.com/hapur/mart-franchise-opportunity-hapur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,6 +60,7 @@ export const metadata = {
     title: "Mart Franchise Opportunity Hapur | Buyzaar Mart FOCM & FOCO",
     description:
       "Explore a mart franchise opportunity in Hapur with The Buyzaar Mart. FOCM and FOCO models, Mini, Super and Hyper Mart formats, total investment from 18.5 Lakh. Apply today.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

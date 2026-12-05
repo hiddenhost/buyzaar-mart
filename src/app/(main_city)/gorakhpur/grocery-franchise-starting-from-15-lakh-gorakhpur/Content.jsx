@@ -22,6 +22,7 @@ const contentSections = [
     title: "What Does Starting from 18.5 Lakh Actually Mean?",
     points: [
       "18.5 Lakh is the entry-level starting point advertised by the brand. It is not a fixed price for every store because the final investment depends on the selected store size and format.",
+
       "The brand&apos;s investment calculator lists five primary heads: stock, interior, software fee, franchise fee inclusive of 18% GST, and security deposit.",
       "The calculator accepts store areas from 600 to 8,000 sq ft, so a larger shop naturally requires a larger budget.",
       "Shop rent is not included in the franchise cost. The franchise partner arranges and pays rent separately.",
@@ -42,6 +43,7 @@ const contentSections = [
   },
   {
     title: "Why the 18.5 Lakh Budget Works for Gorakhpur",
+
     points: [
       "Right-sized for the city: Many Gorakhpur neighbourhoods need a well-stocked local mart rather than a large hypermarket. A Mini Mart of 600–1,000 sq ft can fit residential lanes and colony markets.",
       "Lower risk than an independent start-up: A franchise can provide a ready store design, supplier links, technology, and structured processes, helping reduce trial-and-error costs.",
@@ -60,6 +62,7 @@ const contentSections = [
       "Hyper Mart: 3,000–8,000 sq ft. This format suits high-footfall locations and large commercial spaces.",
       "Hyper Mart adds gifts and toys and frozen ready-to-eat items to the wider grocery and FMCG range.",
       "If your goal is to stay close to the 18.5 Lakh entry point, begin by evaluating the Mini Mart format and use the investment calculator to see how a change in area affects the estimated total.",
+
     ],
   },
   {
@@ -170,6 +173,7 @@ const faqs = [
   },
   {
     question: "Is rent included in the 18.5 Lakh?",
+
     answer:
       "No. Rent is arranged and paid separately by the franchise partner. It should be included in monthly operating-cost planning.",
   },
@@ -177,6 +181,7 @@ const faqs = [
     question: "Which format suits a 18.5 Lakh budget best?",
     answer:
       "The Mini Mart format of around 600–1,000 sq ft is generally the natural starting point for an investment near the 18.5 Lakh level.",
+
   },
   {
     question: "What is the FOCM model?",
@@ -290,12 +295,14 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Grocery Franchise Starting from 18.5 Lakh in Gorakhpur: Investment,
+
               Model &amp; Profit Guide
             </h1>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 A grocery franchise starting from 18.5 Lakh can offer an
+
                 organised path for eastern Uttar Pradesh entrepreneurs who want
                 a structured store model instead of building a retail business
                 from zero.
@@ -363,6 +370,7 @@ const Content = () => {
 
                 <li>
                   Begin with a franchise investment from around 18.5 Lakh
+
                   onwards, depending on your store size, interior scope,
                   opening-stock requirement, and final commercial terms.
                 </li>

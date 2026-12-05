@@ -35,6 +35,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment for a Mini Mart starting at 600 to 1000 square feet starts at 18.5 Lakh, including inventory, store setup, POS software, franchise fee with GST, and security deposit.",
+
       },
     },
     {
@@ -222,6 +223,7 @@ const Content = () => {
 
             <p>
               For Faridabad entrepreneurs, the entry point starts from 18.5 Lakh
+
               for a Mini Mart. This includes inventory stock, store design and
               interior setup, POS software, franchise fee with GST, and
               security-related components.
@@ -513,6 +515,7 @@ const Content = () => {
                 <p className="mt-2">
                   The minimum investment for a Mini Mart of 600-1000 sqft starts
                   at 18.5 Lakh, including inventory, store setup, POS software,
+
                   franchise fee with GST, and security deposit. Super Marts and
                   Hyper Marts require higher investment depending on size and
                   location.

@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart (600–1,000 sq ft)",
         description:
           "Entry format with a typical total investment of 18.5 Lakh to ₹20 lakh, suited to residential colonies, areas near schools and neighbourhood markets in Rampur.",
+
       },
       {
         "@type": "Offer",
@@ -68,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.",
+
       },
     },
     {
@@ -142,6 +144,7 @@ const Content = () => {
               </li>
               <li>
                 A Buyzaar Mart Mini Mart typically needs a total investment of 18.5 Lakh to ₹20 lakh, depending on store size, location and the work needed in the premises.
+
               </li>
               <li>
                 This page explains why branding matters in grocery retail, what you receive as a franchise partner, how the model works and how to apply in Rampur.
@@ -447,6 +450,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The entry format for first-time owners, with a typical total investment of 18.5 Lakh to ₹20 lakh.
+
               </li>
               <li>
                 Suits residential colonies, areas near schools and neighbourhood markets in Rampur.
@@ -708,6 +712,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.
+
                 </p>
               </div>
 
@@ -762,6 +767,7 @@ const Content = () => {
               <ul className="mb-4 list-disc space-y-2 pl-6 text-gray-800">
                 <li>
                   The Buyzaar Mart offers a branded grocery franchise in Rampur, with a Mini Mart total investment typically between 18.5 Lakh and ₹20 lakh.
+
                 </li>
                 <li>
                   Get known brands, POS billing, supply support, training and launch support under the FOCM model.

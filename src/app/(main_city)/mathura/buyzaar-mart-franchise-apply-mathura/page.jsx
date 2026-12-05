@@ -7,6 +7,7 @@ export const metadata = {
   title: "The Buyzaar Mart Franchise in Mathura – Apply Now | Grocery Franchise",
   description:
     "Apply for The Buyzaar Mart franchise in Mathura. Grocery & supermarket business opportunity from 18.5 Lakh with FOCM model, full setup, supply chain & support.",
+
   keywords: [
     "Buyzaar Mart franchise Mathura",
     "grocery franchise in Mathura",
@@ -44,6 +45,7 @@ export const metadata = {
       "The Buyzaar Mart Franchise in Mathura – Apply Now | Grocery Franchise",
     description:
       "Apply for The Buyzaar Mart franchise in Mathura. Grocery & supermarket business opportunity from 18.5 Lakh with FOCM model, full setup, supply chain & support.",
+
     url: "https://www.thebuyzaarmart.com/mathura/buyzaar-mart-franchise-apply-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -63,6 +65,7 @@ export const metadata = {
       "The Buyzaar Mart Franchise in Mathura – Apply Now | Grocery Franchise",
     description:
       "Apply for The Buyzaar Mart franchise in Mathura. Grocery & supermarket business opportunity from 18.5 Lakh with FOCM model, full setup, supply chain & support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

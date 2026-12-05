@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart format starts at approximately 18.5 Lakh, making it the most accessible entry point for new investors.",
+
       },
     },
     {
@@ -309,6 +310,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Mini Mart format starts at approximately 18.5 Lakh, making it the most accessible entry point for new investors.
+
                 </p>
               </div>
 

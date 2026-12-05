@@ -33,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A 600 to 1,000 sq ft mart franchise format in Rampur, starting from 18.5 Lakh, covering grocery, staples, snacks, beverages, personal care, home care and stationery.",
+
       },
       {
         "@type": "Offer",
@@ -61,6 +62,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Buyzaar Mart Mini Store starts from 18.5 Lakh in total and generally ranges up to ₹20 lakh, while larger formats need a higher total.",
+
       },
     },
     {
@@ -187,6 +189,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The total investment for a Buyzaar Mart Mini Store of 600 to 1,000 sq ft starts from 18.5 Lakh and generally ranges between 18.5 Lakh and ₹20 lakh, depending on store size, arrangement, location and the work needed at the premises.
+
               </li>
               <li>
                 Larger Super Mart and Hyper Mart formats need a higher total investment, which the franchise team confirms after reviewing your site and area.
@@ -564,6 +567,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Buyzaar Mart Mini Store starts from 18.5 Lakh in total and generally ranges up to ₹20 lakh, while larger formats need a higher total.
+
                 </p>
               </div>
 

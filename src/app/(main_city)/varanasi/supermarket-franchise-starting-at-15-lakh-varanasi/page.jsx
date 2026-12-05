@@ -7,6 +7,7 @@ export const metadata = {
   title: "Supermarket Franchise Starting at 18.5 lakh in Varanasi | Buyzaar Mart",
   description:
     "Start your own supermarket franchise in Varanasi at an investment of just 18.5 Lakh with Buyzaar Mart. Explore store formats, benefits, and ROI details.",
+
   keywords: [
     "supermarket franchise starting at 18.5 lakh Varanasi",
     "low investment supermarket franchise",
@@ -24,6 +25,7 @@ export const metadata = {
     title: "Supermarket Franchise Starting at 18.5 lakh in Varanasi | Buyzaar Mart",
     description:
       "Start your own supermarket franchise in Varanasi at an investment of just 18.5 Lakh with Buyzaar Mart. Explore store formats, benefits, and ROI details.",
+
     url: "https://www.thebuyzaarmart.com/varanasi/supermarket-franchise-starting-at-15-lakh-varanasi",
     siteName: "The Buyzaar Mart",
     images: [
@@ -42,6 +44,7 @@ export const metadata = {
     title: "Supermarket Franchise Starting at 18.5 lakh in Varanasi | Buyzaar Mart",
     description:
       "Start your own supermarket franchise in Varanasi at an investment of just 18.5 Lakh with Buyzaar Mart. Explore store formats, benefits, and ROI details.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

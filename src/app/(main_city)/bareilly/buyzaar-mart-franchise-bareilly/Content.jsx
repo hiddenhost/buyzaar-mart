@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The starting investment for a Buyzaar Mart franchise is 18.5 Lakh, which covers franchise fees, store setup, branding, POS installation, initial inventory, and the grand launch campaign.",
+
       },
     },
     {
@@ -150,6 +151,7 @@ const Content = () => {
               chain offering entrepreneurs a structured, supported path to
               owning a profitable neighbourhood grocery and FMCG store. With an
               entry investment starting from just 18.5 Lakh, it is one of the
+
               most affordable supermarket franchise opportunities available in
               North India today.
             </p>
@@ -387,6 +389,7 @@ const Content = () => {
               The Buyzaar Mart franchise is one of the most accessible
               supermarket franchise opportunities in India. The starting
               investment is 18.5 Lakh, which makes it viable for first-time
+
               entrepreneurs, salaried professionals looking for a second income
               stream, retired individuals seeking a stable business, and
               existing kirana owners looking to upgrade and formalise their
@@ -485,6 +488,7 @@ const Content = () => {
             </h3>
             <p>
               At 18.5 Lakh, this is among the most affordable branded
+
               supermarket franchise opportunities in North India. Most
               comparable concepts require ₹25&ndash;50 Lakh or more.
             </p>

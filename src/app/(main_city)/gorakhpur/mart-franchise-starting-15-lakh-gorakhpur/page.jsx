@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Starting 18.5 Lakh in Gorakhpur | Buyzaar Mart",
   description:
     "Explore a mart franchise starting 18.5 Lakh in Gorakhpur. Compare FOCM and FOCO models, Mini Mart costs, documents, margins and launch support from The Buyzaar Mart.",
+
   keywords: [
     "mart franchise starting 18.5 lakh Gorakhpur",
     "Mini Mart franchise Gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Mart Franchise Starting 18.5 Lakh in Gorakhpur | Buyzaar Mart",
     description:
       "Explore a mart franchise starting 18.5 Lakh in Gorakhpur. Compare FOCM and FOCO models, Mini Mart costs, documents, margins and launch support from The Buyzaar Mart.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-starting-15-lakh-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -47,6 +49,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise Starting 18.5 Lakh in Gorakhpur | Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -57,6 +60,7 @@ export const metadata = {
     title: "Mart Franchise Starting 18.5 Lakh in Gorakhpur | Buyzaar Mart",
     description:
       "Explore a mart franchise starting 18.5 Lakh in Gorakhpur. Compare FOCM and FOCO models, Mini Mart costs, documents, margins and launch support from The Buyzaar Mart.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

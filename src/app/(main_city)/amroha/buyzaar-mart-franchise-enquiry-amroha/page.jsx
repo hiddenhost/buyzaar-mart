@@ -9,6 +9,7 @@ export const metadata = {
   description:
     "Send your Buyzaar Mart franchise enquiry in Amroha. Total investment starts from 18.5 Lakh with FOCM and FOCO models, POS, training and full support. Get a reply within 24 hours.",
 
+
   keywords: [
     "buyzaar mart franchise enquiry amroha",
     "buyzaar mart franchise inquiry amroha",
@@ -45,6 +46,7 @@ export const metadata = {
       "Buyzaar Mart Franchise Enquiry in Amroha | Supermarket Franchise",
     description:
       "Send your Buyzaar Mart franchise enquiry in Amroha. Total investment starts from 18.5 Lakh with FOCM and FOCO models, POS, training and full support. Get a reply within 24 hours.",
+
     url:
       "https://www.thebuyzaarmart.com/buyzaar-mart-franchise-enquiry-amroha",
     siteName: "The Buyzaar Mart",
@@ -66,6 +68,7 @@ export const metadata = {
       "Buyzaar Mart Franchise Enquiry in Amroha | Supermarket Franchise",
     description:
       "Send your Buyzaar Mart franchise enquiry in Amroha. Total investment starts from 18.5 Lakh with FOCM and FOCO models, POS, training and full support. Get a reply within 24 hours.",
+
     images: ["https://www.thebuyzaarmart.com/icon.png"],
   },
 

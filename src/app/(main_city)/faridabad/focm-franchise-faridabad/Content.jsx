@@ -43,6 +43,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The starting investment is from 18.5 Lakh. The final amount depends on the store format, location, and size of the premises.",
+
       },
     },
     {
@@ -411,6 +412,7 @@ const Content = () => {
               <li>
                 Unlike large-format retail ventures that require very high
                 capital, this model starts from 18.5 Lakh, which makes it
+
                 accessible to a wider group of investors.
               </li>
             </ul>
@@ -460,6 +462,7 @@ const Content = () => {
 
             <p>
               The Buyzaar Mart&apos;s FOCM franchise starts from 18.5 Lakh,
+
               placing it among the more accessible managed supermarket franchise
               formats in the NCR market.
             </p>
@@ -594,6 +597,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The starting investment is from 18.5 Lakh. The final amount
+
                   depends on the format selected and the size and location of
                   the premises.
                 </p>

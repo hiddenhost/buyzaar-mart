@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Store size, location quality, setup needs, and initial stock levels are the main factors, with Mini Mart costs typically ranging from 18.5 Lakh to ₹22 lakh.",
+
       },
     },
     {
@@ -219,6 +220,7 @@ const Content = () => {
               </li>
               <li>
                 Investment: Total setup costs range from approximately 18.5 Lakh to ₹22 lakh
+
               </li>
               <li>
                 What&apos;s covered: Store infrastructure, initial inventory, franchise fees, and technology systems
@@ -438,6 +440,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Store size, location quality, setup needs, and initial stock levels are the main factors, with Mini Mart costs typically ranging from 18.5 Lakh to ₹22 lakh.
+
                 </p>
               </div>
 

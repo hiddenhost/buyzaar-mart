@@ -7,6 +7,7 @@ export const metadata = {
   title: "FMCG Store Franchise in Agra | The Buyzaar Mart",
   description:
     "Open an FMCG store franchise in Agra with The Buyzaar Mart. FOCM model, 18.5 Lakh onwards, complete setup & operations support. Agra's fastest-growing retail opportunity.",
+
   keywords: [
     "grocery franchise Agra",
     "retail franchise Agra",
@@ -22,6 +23,7 @@ export const metadata = {
     title: "FMCG Store Franchise in Agra | The Buyzaar Mart",
     description:
       "Open an FMCG store franchise in Agra with The Buyzaar Mart. FOCM model, 18.5 Lakh onwards, complete setup & operations support. Agra's fastest-growing retail opportunity.",
+
     url: "https://www.thebuyzaarmart.com/agra/fmcg-store-franchise-in-agra",
     siteName: "The Buyzaar Mart",
     images: [
@@ -40,6 +42,7 @@ export const metadata = {
     title: "FMCG Store Franchise in Agra | The Buyzaar Mart",
     description:
       "Open an FMCG store franchise in Agra with The Buyzaar Mart. FOCM model, 18.5 Lakh onwards, complete setup & operations support. Agra's fastest-growing retail opportunity.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -8,6 +8,7 @@ export const metadata = {
   title: "Best Franchise to Open in Rampur | The Buyzaar Mart",
   description:
     "Looking for the best franchise to open in Rampur? Compare demand, support and costs, and see Buyzaar Mart’s FOCM and FOCO models. Total investment from 18.5 Lakh.",
+
   keywords: [
     "best franchise to open in rampur",
     "best franchise in rampur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Best Franchise to Open in Rampur | The Buyzaar Mart",
     description:
       "Looking for the best franchise to open in Rampur? Compare demand, support and costs, and see Buyzaar Mart’s FOCM and FOCO models. Total investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/rampur/best-franchise-to-open-in-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Best Franchise to Open in Rampur | The Buyzaar Mart",
     description:
       "Looking for the best franchise to open in Rampur? Compare demand, support and costs, and see Buyzaar Mart’s FOCM and FOCO models. Total investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

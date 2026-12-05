@@ -35,6 +35,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts at 18.5 Lakh for a Mini Mart of 600 to 1000 sq. ft., depending on inventory, store design, POS setup, franchise fee, and security deposit.",
+
       },
     },
     {
@@ -609,6 +610,7 @@ const Content = () => {
 
             <p>
               With entry points starting from 18.5 Lakh for a Mini Mart and
+
               scaling upward for larger formats, the model offers multiple
               investment options.
             </p>
@@ -642,6 +644,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts at 18.5 Lakh for a Mini Mart of
+
                   600-1000 sqft, including inventory, store design, POS setup,
                   franchise fee with GST, and security deposit. Super Marts and
                   Hyper Marts require higher investment based on size and

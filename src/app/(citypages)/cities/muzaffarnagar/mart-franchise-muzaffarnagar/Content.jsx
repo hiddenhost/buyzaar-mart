@@ -182,6 +182,7 @@ const Content = () => {
                 </h3>
                 <p className="text-sm">
                   The investment typically starts from around 18.5 Lakhs for a Mini Mart and can go higher depending on store size and format.
+
                 </p>
               </div>
 

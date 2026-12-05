@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Starting 18.5 Lakh in Gorakhpur | Buyzaar Mart",
   description:
     "Explore a mart franchise starting 18.5 Lakh in Gorakhpur. Compare FOCM and FOCO models, Mini Mart costs, documents, margins and launch support from The Buyzaar Mart.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-starting-15-lakh-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level mart franchise format with a minimum carpet area of 600 sq ft and investment starting from approximately 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart is advertised from around 18.5 Lakh, and city pages mention a range up to about ₹22 lakh depending on location and fit-out.",
+
       },
     },
     {
@@ -147,11 +150,13 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Mart Franchise Starting 18.5 Lakh in Gorakhpur: FOCM vs FOCO
+
               Models, Costs &amp; Launch Plan
             </h1>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Starting a Mart Business in Gorakhpur from 18.5 Lakh
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -163,6 +168,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart promotes its grocery and supermarket franchise
                 from 18.5 Lakh, and it describes the model as one with full
+
                 setup, supply chain, POS billing and ongoing support.
               </li>
               <li>
@@ -180,12 +186,14 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               What &quot;Starting 18.5 Lakh&quot; Means for a Mini Mart
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The brand&apos;s own city pages describe a Mini Mart starting
                 from approximately 18.5 Lakh, typically ranging up to ₹22 lakh
+
                 depending on location and fit-out.
               </li>
               <li>
@@ -580,6 +588,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Mini Mart is advertised from around 18.5 Lakh, and city
+
                   pages mention a range up to about ₹22 lakh depending on
                   location and fit-out.
                 </p>
@@ -667,6 +676,7 @@ const Content = () => {
               <ul className="list-disc space-y-2 pl-6 text-gray-800">
                 <li>
                   Explore a mart franchise starting from 18.5 Lakh in Gorakhpur
+
                   with The Buyzaar Mart.
                 </li>
                 <li>

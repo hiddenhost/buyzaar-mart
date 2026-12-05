@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Above 18.5 Lakh in Bulandshahr | The Buyzaar Mart",
   description:
     "The Buyzaar Mart offers Super Mart and Hyper Mart franchise opportunities in Bulandshahr with investments above 18.5 Lakh, FOCM/FOCO support, centralized procurement, technology-enabled operations, and full franchise partner support for larger-format retail stores.",
+
   url: "https://www.thebuyzaarmart.com/bulandshahr/mart-franchise-above-15-lakh-bulandshahr",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,12 +33,14 @@ const localBusinessSchema = {
         name: "Super Mart",
         description:
           "Mid-to-large grocery franchise format (1,001–3,000 sq. ft.) suited for larger residential catchments and main market locations in Bulandshahr, requiring investment above 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
         name: "Hyper Mart",
         description:
           "Large-format supermarket franchise (3,001+ sq. ft.) for high-footfall commercial zones and township market areas in Bulandshahr, designed for investors ready to invest above 18.5 Lakh.",
+
       },
     ],
   },
@@ -50,6 +53,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What formats are available for a franchise above 18.5 Lakh in Bulandshahr?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investors at this level typically choose between the Super Mart format (1,001–3,000 sq. ft.) and the Hyper Mart format (3,001 sq. ft. and above), depending on location and catchment strength.",
@@ -125,6 +129,7 @@ const Content = () => {
 
             <p>
               Entrepreneurs in Bulandshahr who are ready to invest beyond the entry-level format have a strong opportunity with The Buyzaar Mart. For those looking to build a bigger retail presence from the start, a mart franchise above 18.5 Lakh unlocks larger store formats, wider product ranges, and stronger long-term earning potential in one of western Uttar Pradesh&apos;s fastest-developing retail markets.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -142,6 +147,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Store Formats Available Above 18.5 Lakh
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -194,6 +200,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Who Should Consider a Franchise Above 18.5 Lakh
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -219,6 +226,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               How to Apply for a Mart Franchise Above 18.5 Lakh in Bulandshahr
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -251,6 +259,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">
                   What formats are available for a franchise above 18.5 Lakh in Bulandshahr?
+
                 </h3>
                 <p className="mt-2">
                   Investors at this level typically choose between the Super Mart format (1,001–3,000 sq. ft.) and the Hyper Mart format (3,001 sq. ft. and above), depending on location and catchment strength.

@@ -7,6 +7,7 @@ export const metadata = {
   title: "FMCG Business in Moradabad, Uttar Pradesh | The Buyzaar Mart",
   description:
     "Explore the FMCG business opportunity in Moradabad, UP with The Buyzaar Mart. Compare Mini Mart, Super Mart & Hyper Mart investment and area, starting from 18.5 Lakh.",
+
   keywords: [
     "FMCG business Moradabad",
     "FMCG business Uttar Pradesh",
@@ -27,6 +28,7 @@ export const metadata = {
     title: "FMCG Business in Moradabad, Uttar Pradesh | The Buyzaar Mart",
     description:
       "Explore the FMCG business opportunity in Moradabad, UP with The Buyzaar Mart. Compare Mini Mart, Super Mart & Hyper Mart investment and area, starting from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/moradabad/fmcg-business-in-moradabad-uttar-pradesh",
     siteName: "The Buyzaar Mart",
     images: [
@@ -45,6 +47,7 @@ export const metadata = {
     title: "FMCG Business in Moradabad, Uttar Pradesh | The Buyzaar Mart",
     description:
       "Explore the FMCG business opportunity in Moradabad, UP with The Buyzaar Mart. Compare Mini Mart, Super Mart & Hyper Mart investment and area, starting from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

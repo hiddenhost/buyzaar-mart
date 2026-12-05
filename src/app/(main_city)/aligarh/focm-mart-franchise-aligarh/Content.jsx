@@ -75,6 +75,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size, arrangement and location.",
+
       },
     },
     {
@@ -205,6 +206,7 @@ const Content = () => {
               </li>
               <li>
                 A minimum of 600 sq ft of carpet area is required. The brand indicates a total investment of roughly 18.5 Lakh to ₹20 lakh for a Mini Mart, depending on size, arrangement and location.
+
               </li>
             </ul>
 
@@ -490,6 +492,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size, arrangement and location.
+
                 </p>
               </div>
 

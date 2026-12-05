@@ -7,6 +7,7 @@ export const metadata = {
   title: "Franchise Business Opportunity in Lucknow | The Buyzaar Mart",
   description:
     "Explore the best franchise business opportunity in Lucknow with The Buyzaar Mart. Start a grocery & retail store from 18.5 Lakh with full support, FOCM model & proven brand. Apply today!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/lucknow/franchise-business-opportunity-in-lucknow",
@@ -15,6 +16,7 @@ export const metadata = {
     title: "Franchise Business Opportunity in Lucknow | The Buyzaar Mart",
     description:
       "Explore the best franchise business opportunity in Lucknow with The Buyzaar Mart. Start a grocery & retail store from 18.5 Lakh with full support, FOCM model & proven brand. Apply today!",
+
     url: "https://www.thebuyzaarmart.com/lucknow/franchise-business-opportunity-in-lucknow",
     siteName: "The Buyzaar Mart",
     images: [
@@ -33,6 +35,7 @@ export const metadata = {
     title: "Franchise Business Opportunity in Lucknow | The Buyzaar Mart",
     description:
       "Explore the best franchise business opportunity in Lucknow with The Buyzaar Mart. Start a grocery & retail store from 18.5 Lakh with full support, FOCM model & proven brand. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

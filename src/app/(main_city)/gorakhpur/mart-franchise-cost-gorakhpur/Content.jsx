@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Cost in Gorakhpur | The Buyzaar Mart",
   description:
     "Check mart franchise cost in Gorakhpur. Compare Mini, Super and Hyper Mart investment options with The Buyzaar Mart, starting from 18.5 Lakh with POS technology and training.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-cost-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A 600 to 1,000 sq. ft. mart format in Gorakhpur with approximate investment from 18.5 Lakh to ₹22 Lakh, depending on shop size, location, and fit-out condition.",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from about 18.5 Lakh and generally goes up to ₹22 Lakh, depending on size and location.",
+
       },
     },
     {
@@ -152,6 +155,7 @@ const Content = () => {
                 The Buyzaar Mart offers three mart formats, Mini Mart, Super
                 Mart, and Hyper Mart, with the entry investment starting from
                 18.5 Lakh. Each format serves a different kind of location and a
+
                 different level of investment.
               </li>
               <li>
@@ -171,6 +175,7 @@ const Content = () => {
                   Mini Mart (600–1,000 sq. ft.):
                 </span>{" "}
                 Approximately 18.5 Lakh to ₹22 Lakh, depending on exact size,
+
                 location, and fit-out condition of the premises.
               </li>
               <li>
@@ -555,6 +560,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from about 18.5 Lakh and generally goes up to ₹22
+
                   Lakh, depending on size and location.
                 </p>
               </div>
@@ -649,6 +655,7 @@ const Content = () => {
                 </li>
                 <li>
                   Mini Mart investment begins from approximately 18.5 Lakh,
+
                   subject to final site assessment, area, and store set-up
                   requirements.
                 </li>

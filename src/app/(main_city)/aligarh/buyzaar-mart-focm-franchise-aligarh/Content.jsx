@@ -83,6 +83,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment generally starts from around 18.5 Lakh, depending on the chosen store format and location.",
+
       },
     },
     {
@@ -219,6 +220,7 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li>Franchise investment generally starts from around 18.5 Lakh, depending on the chosen store format and location.</li>
+
               <li>The investment typically covers store interiors, initial stock, POS installation, branding, and launch support.</li>
               <li>Larger formats such as Super Mart and Hyper Mart require proportionately higher investment due to increased space and stocking needs.</li>
               <li>Since the partner is actively involved in operations under FOCM, working capital planning for staff salaries and daily expenses should also be factored in.</li>
@@ -313,6 +315,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment generally starts from around 18.5 Lakh, depending on the chosen store format and location.
+
                 </p>
               </div>
 

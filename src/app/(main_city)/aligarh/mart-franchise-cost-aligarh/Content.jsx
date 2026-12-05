@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart Franchise",
         description:
           "A 600–1,000 sq. ft. grocery and FMCG store franchise format in Aligarh, with investment approximately ranging from 18.5 Lakh to ₹26 lakh depending on size, location, and fit-out condition.",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart starts from 18.5 Lakh to ₹22 lakh. Super Mart starts near ₹26.63 lakh, and Hyper Mart depends on area.",
+
       },
     },
     {
@@ -162,6 +164,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart offers Mini Mart, Super Mart and Hyper Mart
                 formats, with franchise investment starting from 18.5 Lakh.
+
               </li>
               <li>
                 This guide explains every cost head, investment range by format,
@@ -259,6 +262,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Investment range: Approximately 18.5 Lakh to ₹26 lakh, depending
+
                 on store size, location and fit-out condition.
               </li>
               <li>
@@ -625,6 +629,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart starts from 18.5 Lakh to ₹22 lakh. Super Mart
+
                   starts near ₹26.63 lakh, and Hyper Mart depends on area.
                 </p>
               </div>

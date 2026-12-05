@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "FOCM Model Grocery Store in Gorakhpur | The Buyzaar Mart",
   description:
     "Own a FOCM model grocery store in Gorakhpur from 18.5 Lakh. The Buyzaar Mart manages operations with POS technology, training, inventory support, and professional retail systems.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/focm-model-grocery-store-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "FOCM Mini Mart",
         description:
           "A compact FOCM grocery store format for Gorakhpur residential catchments, with investment generally ranging from 18.5 Lakh to ₹22 Lakh depending on size, site, and set-up requirements.",
+
       },
       {
         "@type": "Offer",
@@ -83,6 +85,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+
       },
     },
     {
@@ -151,6 +154,7 @@ const Content = () => {
               </li>
               <li>
                 Franchise investment starts from 18.5 Lakh, and the agreement term
+
                 is five years. The model suits professionals, first-time
                 entrepreneurs, and kirana owners who want a branded store with
                 structured support.
@@ -426,6 +430,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Buyzaar Mart franchise starts from 18.5 Lakh, and a Mini Mart
+
                 generally falls in the ₹15–22 Lakh range depending on size,
                 location, and the condition of the premises.
               </li>
@@ -639,6 +644,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from 18.5 Lakh, and a Mini Mart generally goes up to
+
                   ₹22 Lakh.
                 </p>
               </div>
@@ -703,6 +709,7 @@ const Content = () => {
                 </li>
                 <li>
                   Investment begins from approximately 18.5 Lakh, subject to the
+
                   final store format, area, premises condition, site assessment,
                   and franchise agreement.
                 </li>

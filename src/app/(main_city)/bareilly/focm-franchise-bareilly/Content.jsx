@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "MiniMart Franchise",
         description:
           "Neighbourhood retail format for 600 to 1000 square feet starting from approximately 18.5 Lakh",
+
       },
       {
         "@type": "Offer",

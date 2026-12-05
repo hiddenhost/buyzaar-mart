@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Become a Franchise Owner in Kanpur with The Buyzaar Mart",
   description:
     "Become a franchise owner in Kanpur with The Buyzaar Mart. Explore FOCM and FOCO models, store categories, investment from 18.5 Lakh, operational support, and how to apply.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/retail-chain-franchise-kanpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment to start a Buyzaar Mart franchise in Kanpur begins from 18.5 Lakh. The exact investment depends on the store format, location, store size, and whether you choose the FOCM or FOCO model.",
+
       },
     },
     {
@@ -124,6 +126,7 @@ const Content = () => {
             <p>
               With a proven retail system, low investment entry points starting
               from 18.5 Lakh, and end-to-end operational support, The Buyzaar
+
               Mart makes entrepreneurship accessible to anyone with the drive to
               build something real.
             </p>
@@ -352,6 +355,7 @@ const Content = () => {
             <p>
               The investment entry point is competitive. With franchise
               opportunities starting from 18.5 Lakh, The Buyzaar Mart makes
+
               organised retail entrepreneurship accessible to a broader range of
               investors than large-format chains that require much higher
               capital.
@@ -439,6 +443,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment begins from 18.5 Lakh. The final amount
+
                   depends on the format, location, store size, and whether you
                   choose FOCM or FOCO. The team provides a more detailed
                   breakdown during the inquiry process.

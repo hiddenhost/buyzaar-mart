@@ -7,6 +7,7 @@ export const metadata = {
   title: "Best Mart Franchise in Gorakhpur | The Buyzaar Mart",
   description:
     "Find the best mart franchise in Gorakhpur. Choose a Mini, Super or Hyper Mart from The Buyzaar Mart. Start from 18.5 Lakh with full support. Apply today!",
+
   keywords: [
     "best mart franchise gorakhpur",
     "best mart franchise in gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Best Mart Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Find the best mart franchise in Gorakhpur. Choose a Mini, Super or Hyper Mart from The Buyzaar Mart. Start from 18.5 Lakh with full support. Apply today!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/best-mart-franchise-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Best Mart Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Find the best mart franchise in Gorakhpur. Choose a Mini, Super or Hyper Mart from The Buyzaar Mart. Start from 18.5 Lakh with full support. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

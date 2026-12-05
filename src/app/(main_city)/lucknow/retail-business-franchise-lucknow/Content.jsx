@@ -65,6 +65,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from approximately 18.5 Lakh for a Mini Mart under the FOCM model. Super Mart formats generally require ₹25 lakh and above depending on store size and location.",
+
       },
     },
     {
@@ -334,6 +335,7 @@ const Content = () => {
 
             <p>
               Approximate total investment for a Mini Mart ranges from 18.5 Lakh to ₹25 lakh
+
               depending on location, store size, and market conditions. The Mini Mart is
               available under the FOCM model.
             </p>
@@ -403,6 +405,7 @@ const Content = () => {
                     <td className="border border-gray-200 px-4 py-3">Mini Mart (FOCM)</td>
                     <td className="border border-gray-200 px-4 py-3">300 to 800 sq ft</td>
                     <td className="border border-gray-200 px-4 py-3">18.5 Lakh to ₹25 lakh</td>
+
                     <td className="border border-gray-200 px-4 py-3">
                       First-time investors and residential neighbourhood locations
                     </td>
@@ -547,6 +550,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from approximately 18.5 Lakh for a Mini Mart
+
                   under the FOCM model. Super Mart formats typically require ₹25 lakh and
                   above depending on store size and location.
                 </p>

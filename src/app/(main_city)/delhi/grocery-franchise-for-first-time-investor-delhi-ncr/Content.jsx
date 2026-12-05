@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart, starting from approximately 18.5 Lakh for a 600–1,000 sq ft store, is generally the most manageable starting point.",
+
       },
     },
     {
@@ -75,6 +76,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart typically ranges from 18.5 Lakh to ₹20–22 lakh depending on location and fit-out.",
+
       },
     },
     {
@@ -250,6 +252,7 @@ const Content = () => {
               </li>
               <li>
                 Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹20–22 lakh
+
               </li>
               <li>
                 Best for: First-time investors starting small, compact residential lanes, colony markets, and newer possession societies
@@ -307,6 +310,7 @@ const Content = () => {
               </li>
               <li>
                 A Mini Mart franchise typically starts from 18.5 Lakh, going up to around ₹20–22 lakh for a 600–1,000 sq ft store, depending on location and fit-out condition.
+
               </li>
               <li>
                 Many franchisees start with a Mini Mart, build local trust and operational confidence over the first year, and only then scale up to a Super Mart, Hyper Mart, or additional outlets — rather than committing a large investment on day one without any retail experience.
@@ -481,6 +485,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Mini Mart, starting from approximately 18.5 Lakh for a 600–1,000 sq ft store, is generally the most manageable starting point.
+
                 </p>
               </div>
 
@@ -490,6 +495,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart typically ranges from 18.5 Lakh to ₹20–22 lakh depending on location and fit-out.
+
                 </p>
               </div>
 

@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise Business Opportunity in Aligarh | The Buyzaar Mart",
   description:
     "Start a grocery franchise business in Aligarh with The Buyzaar Mart. FOCM model, investment from 18.5 Lakh, setup, supply chain and POS support. Apply now.",
+
   url: "https://www.thebuyzaarmart.com/aligarh/grocery-franchise-business-opportunity-aligarh",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -67,6 +68,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Mini Mart starts from 18.5 Lakh and typically ranges up to ₹20 lakh. Super Mart and Hyper Mart cost more, depending on size.",
+
       },
     },
     {
@@ -151,6 +153,7 @@ const Content = () => {
               </li>
               <li>
                 The Buyzaar Mart offers Mini Mart, Super Mart and Hyper Mart formats. You can choose a store that fits your shop size, location and budget, with investment starting from 18.5 Lakh.
+
               </li>
               <li>
                 The brand runs on the FOCM model, Franchise Owned, Company Managed. You own the store as an asset while the Buyzaar Mart team handles daily operations.
@@ -221,6 +224,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 This is the entry-level format for colony lanes, society commercial units and neighbourhood shops with steady footfall. It starts from 18.5 Lakh and typically runs ₹15–20 lakh.
+
               </li>
               <li>
                 It covers grocery and staples, snacks and biscuits, beverages, personal care, homecare and hygiene, and stationery. These are the high-frequency top-up items nearby families buy most often.
@@ -260,6 +264,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Mini Mart investment typically ranges from 18.5 Lakh to ₹20 lakh. The final amount depends on store size, interior work and location.
+
               </li>
               <li>
                 The total covers stock, interior, software fee, franchise fee (including 18% GST) and security deposit. The investment calculator on the franchise page shows an estimate for your area.
@@ -436,6 +441,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Mini Mart starts from 18.5 Lakh and typically ranges up to ₹20 lakh. Super Mart and Hyper Mart cost more, depending on size.
+
                 </p>
               </div>
 

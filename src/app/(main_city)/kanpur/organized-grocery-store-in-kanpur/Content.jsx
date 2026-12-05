@@ -83,6 +83,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart starts around 18.5 Lakh; Super Mart and Hyper Mart require higher investment based on area.",
+
       },
     },
     {
@@ -309,6 +310,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: 600–1,000 sq. ft.</li>
               <li>Total estimated investment: approximately ₹15.2 lakh–₹24+ lakh, with 18.5 Lakh commonly cited as the starting investment.</li>
+
             </ul>
 
             <h3 className="font-medium text-gray-900">Super Mart</h3>
@@ -400,6 +402,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart starts around 18.5 Lakh; Super Mart and Hyper Mart require higher investment based on area.
+
                 </p>
               </div>
 

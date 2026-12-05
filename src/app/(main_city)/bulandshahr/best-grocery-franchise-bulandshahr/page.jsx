@@ -7,6 +7,7 @@ export const metadata = {
   title: "Best Grocery Franchise in Bulandshahr | The Buyzaar Mart",
   description:
     "Looking for the best grocery franchise in Bulandshahr? Open a Buyzaar Mart with total investment from 18.5 Lakh, POS billing, training and full launch support.",
+
   keywords: [
     "best grocery franchise Bulandshahr",
     "best grocery franchise in Bulandshahr",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Best Grocery Franchise in Bulandshahr | The Buyzaar Mart",
     description:
       "Looking for the best grocery franchise in Bulandshahr? Open a Buyzaar Mart with total investment from 18.5 Lakh, POS billing, training and full launch support.",
+
     url: "https://www.thebuyzaarmart.com/bulandshahr/best-grocery-franchise-bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Best Grocery Franchise in Bulandshahr | The Buyzaar Mart",
     description:
       "Looking for the best grocery franchise in Bulandshahr? Open a Buyzaar Mart with total investment from 18.5 Lakh, POS billing, training and full launch support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

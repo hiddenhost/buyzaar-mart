@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "FOCM Franchise Opportunity in Aligarh | The Buyzaar Mart",
   description:
     "Start a FOCM supermarket franchise in Aligarh with The Buyzaar Mart. Investment from 18.5 Lakh, 18–20% gross margin, supply chain and full support. Apply now.",
+
   url: "https://www.thebuyzaarmart.com/aligarh/focm-franchise-opportunity-aligarh",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -67,6 +68,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Franchises start from about 18.5 Lakh.",
+
       },
     },
     {
@@ -250,7 +252,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Total investment for a Mini Mart generally Starts from ₹15.25 lakh.
+                Total investment for a Mini Mart generally Starts from 18.5.
               </li>
               <li>
                 The cost covers five components: opening stock, store interiors, software fee, franchise fee (including 18% GST) and security deposit.
@@ -497,6 +499,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Franchises start from about 18.5 Lakh.                </p>
+
               </div>
 
               <div>

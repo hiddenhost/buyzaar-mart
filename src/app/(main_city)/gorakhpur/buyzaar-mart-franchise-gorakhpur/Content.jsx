@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹15L",
   description:
     "Start a Buyzaar Mart franchise in Gorakhpur from 18.5 Lakh. FOCM and FOCO models, POS billing, supply chain, and launch support included.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-franchise-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh and depends on store format and area.",
+
       },
     },
     {
@@ -170,6 +172,7 @@ const Content = () => {
               </li>
               <li>
                 Investment starts from 18.5 Lakh, and the exact amount depends
+
                 on the store format and area you choose.
               </li>
               <li>
@@ -397,6 +400,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The franchise investment starts from 18.5 Lakh.</li>
+
               <li>
                 The total varies by store type and area, and includes stock,
                 interior, software fee, franchise fee including 18% GST, and
@@ -833,6 +837,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh and depends on store format
+
                   and area.
                 </p>
               </div>
@@ -927,6 +932,7 @@ const Content = () => {
               <ul className="list-disc space-y-2 pl-6 text-gray-800">
                 <li>
                   Start a Buyzaar Mart franchise in Gorakhpur from 18.5 Lakh.
+
                 </li>
                 <li>
                   Choose between FOCM and FOCO franchise models based on your

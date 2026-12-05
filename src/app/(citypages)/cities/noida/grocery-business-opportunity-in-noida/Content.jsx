@@ -179,6 +179,7 @@ const Content = () => {
                   3. How much investment is needed to start a grocery business in Noida?
                 </h3>
                 <p>The investment varies depending on store size, format, and inventory. For franchise opportunities like The Buyzaar Mart, initial investment typically ranges from 18.5 Lakh to ₹22 lakh, including store setup, inventory, and operational support.</p>
+
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-3">

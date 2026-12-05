@@ -7,6 +7,7 @@ export const metadata = {
   title: "Retail Franchise Opportunity in Mathura | Buyzaar Mart",
   description:
     "Start a retail franchise in Mathura with The Buyzaar Mart. Investment from 18.5 Lakh, 18-20% margin, full setup, POS, supply chain and training. Apply now.",
+
   keywords: [
     "retail franchise opportunity Mathura",
     "retail franchise Mathura",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Retail Franchise Opportunity in Mathura | Buyzaar Mart",
     description:
       "Start a retail franchise in Mathura with The Buyzaar Mart. Investment from 18.5 Lakh, 18-20% margin, full setup, POS, supply chain and training. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/mathura/retail-franchise-opportunity-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Retail Franchise Opportunity in Mathura | Buyzaar Mart",
     description:
       "Start a retail franchise in Mathura with The Buyzaar Mart. Investment from 18.5 Lakh, 18-20% margin, full setup, POS, supply chain and training. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

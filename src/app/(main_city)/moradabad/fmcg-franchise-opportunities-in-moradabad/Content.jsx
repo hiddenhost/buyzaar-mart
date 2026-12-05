@@ -69,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart franchise typically starts from around 18.5 Lakh, covering setup, stock, and launch support.",
+
       },
     },
     {
@@ -210,6 +211,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Low entry investment: A Mini Mart franchise starts from around 18.5 Lakh, making it one of the more accessible organised retail opportunities available in a tier-2 city like Moradabad.</li>
+
               <li>Site evaluation before commitment: The Buyzaar Mart&apos;s team surveys any proposed Moradabad location based on population density, purchasing capacity, and local demand before finalising the franchise, reducing the risk of a poorly chosen site.</li>
               <li>Buyback guarantee on unsold stock: Expired and damaged goods are taken back under company policy, removing one of the most common sources of financial loss for independent grocery stores.</li>
               <li>Centralised sourcing: Direct partnerships with 50-plus FMCG brands across personal care, home care, packaged foods, and staples give franchise stores competitive pricing that independent Moradabad retailers typically cannot access alone.</li>
@@ -330,6 +332,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart franchise typically starts from around 18.5 Lakh, covering setup, stock, and launch support.
+
                 </p>
               </div>
 

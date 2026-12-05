@@ -7,6 +7,7 @@ export const metadata = {
   title: "Franchise Business in Greater Noida West | The Buyzaar Mart",
   description:
     "Start a profitable franchise business in Greater Noida West with The Buyzaar Mart from 18.5 Lakh. FOCM model, full support, POS system & 18–20% gross margin. Apply today!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/greater-noida-west/franchise-business-in-greater-noida-west",
@@ -15,6 +16,7 @@ export const metadata = {
     title: "Franchise Business in Greater Noida West | The Buyzaar Mart",
     description:
       "Start a profitable franchise business in Greater Noida West with The Buyzaar Mart from 18.5 Lakh. FOCM model, full support, POS system & 18–20% gross margin. Apply today!",
+
     url: "https://www.thebuyzaarmart.com/greater-noida-west/franchise-business-in-greater-noida-west",
     siteName: "The Buyzaar Mart",
     images: [
@@ -33,6 +35,7 @@ export const metadata = {
     title: "Franchise Business in Greater Noida West | The Buyzaar Mart",
     description:
       "Start a profitable franchise business in Greater Noida West with The Buyzaar Mart from 18.5 Lakh. FOCM model, full support, POS system & 18–20% gross margin. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

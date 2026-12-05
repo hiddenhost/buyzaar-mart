@@ -8,6 +8,7 @@ export const metadata = {
     "Best Franchise Investment Kanpur 2025 | The Buyzaar Mart Grocery & Supermarket Franchise",
   description:
     "Looking for the best franchise investment in Kanpur? Join The Buyzaar Mart – India's trusted grocery & supermarket franchise starting from 18.5 Lakh. FOCM model, full support, high ROI. Apply now!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/kanpur/retail-store-franchise-in-kanpur",
@@ -17,6 +18,7 @@ export const metadata = {
       "Best Franchise Investment Kanpur 2025 | The Buyzaar Mart Grocery & Supermarket Franchise",
     description:
       "Looking for the best franchise investment in Kanpur? Join The Buyzaar Mart – India's trusted grocery & supermarket franchise starting from 18.5 Lakh. FOCM model, full support, high ROI. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/kanpur/retail-store-franchise-in-kanpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -36,6 +38,7 @@ export const metadata = {
       "Best Franchise Investment Kanpur 2025 | The Buyzaar Mart Grocery & Supermarket Franchise",
     description:
       "Looking for the best franchise investment in Kanpur? Join The Buyzaar Mart – India's trusted grocery & supermarket franchise starting from 18.5 Lakh. FOCM model, full support, high ROI. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

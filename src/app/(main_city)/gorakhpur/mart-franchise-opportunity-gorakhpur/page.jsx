@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Opportunity in Gorakhpur | The Buyzaar Mart",
   description:
     "Explore a mart franchise opportunity in Gorakhpur with The Buyzaar Mart. Choose a Mini, Super or Hyper Mart from 18.5 Lakh with full support. Apply today!",
+
   keywords: [
     "mart franchise opportunity gorakhpur",
     "mart franchise opportunity in gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Mart Franchise Opportunity in Gorakhpur | The Buyzaar Mart",
     description:
       "Explore a mart franchise opportunity in Gorakhpur with The Buyzaar Mart. Choose a Mini, Super or Hyper Mart from 18.5 Lakh with full support. Apply today!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-opportunity-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Mart Franchise Opportunity in Gorakhpur | The Buyzaar Mart",
     description:
       "Explore a mart franchise opportunity in Gorakhpur with The Buyzaar Mart. Choose a Mini, Super or Hyper Mart from 18.5 Lakh with full support. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

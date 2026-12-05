@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Buyzaar Mart franchise starts from 18.5 Lakh, depending on the format you choose.",
+
       },
     },
     {
@@ -172,6 +173,7 @@ const Content = () => {
               <li>The Buyzaar Mart runs a neighbourhood grocery and FMCG franchise built around how North Indian families actually shop.</li>
               <li>Partners get a curated range, structured supply chain, billing technology, staff training and launch support.</li>
               <li>Investment starts from 18.5 Lakh, depending on the store format you select.</li>
+
             </ul>
 
             <h3 className="font-medium text-gray-900">Three Store Formats</h3>
@@ -358,6 +360,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Buyzaar Mart franchise starts from 18.5 Lakh, depending on the format you choose.
+
                 </p>
               </div>
 

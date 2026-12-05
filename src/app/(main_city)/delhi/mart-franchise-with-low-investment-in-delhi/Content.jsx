@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.",
+
       },
     },
     {
@@ -174,6 +175,7 @@ const Content = () => {
               </li>
               <li>
                 The Buyzaar Mart&apos;s Mini Mart format is specifically designed as the low-investment entry point into organized retail, starting at approximately 18.5 Lakh — among the more affordable organized grocery franchise opportunities in the NCR.
+
               </li>
               <li>
                 At this investment level, you still get a fully branded, FSSAI-licensed store with POS technology, trained staff, and ongoing company support — not just a logo and a product list handed over to you to figure out alone.
@@ -222,6 +224,7 @@ const Content = () => {
               </li>
               <li>
                 Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹22 lakh
+
               </li>
               <li>
                 What&apos;s covered: Franchise fee (inclusive of 18% GST), interior setup and store assets, POS technology, opening stock, and security deposit
@@ -459,6 +462,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.
+
                 </p>
               </div>
 

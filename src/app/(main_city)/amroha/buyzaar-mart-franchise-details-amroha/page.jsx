@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart Franchise in Amroha | Supermarket Franchise",
   description:
     "Start a Buyzaar Mart supermarket franchise in Amroha from 18.5 Lakh total investment. 18-20% gross margin, full setup, POS, training and support. Apply today.",
+
   keywords: [
     "Buyzaar Mart franchise Amroha",
     "The Buyzaar Mart Amroha",
@@ -43,6 +44,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise in Amroha | Supermarket Franchise",
     description:
       "Start a Buyzaar Mart supermarket franchise in Amroha from 18.5 Lakh total investment. 18-20% gross margin, full setup, POS, training and support. Apply today.",
+
     url: "https://www.thebuyzaarmart.com/amroha/buyzaar-mart-franchise-details-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -61,6 +63,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise in Amroha | Supermarket Franchise",
     description:
       "Start a Buyzaar Mart supermarket franchise in Amroha from 18.5 Lakh total investment. 18-20% gross margin, full setup, POS, training and support. Apply today.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

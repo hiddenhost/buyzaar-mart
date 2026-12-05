@@ -80,6 +80,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh, depending on the store format chosen.",
+
       },
     },
     {
@@ -291,6 +292,7 @@ const Content = () => {
               <li>
                 Minimum investment for becoming a retail partner starts from
                 18.5 Lakh onwards, depending on the store format chosen.
+
               </li>
               <li>
                 Mini Mart requires approximately 600–1,000 sq ft and is suited
@@ -558,6 +560,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh, depending on the
+
                   store format chosen.
                 </p>
               </div>

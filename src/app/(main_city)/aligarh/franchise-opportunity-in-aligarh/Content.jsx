@@ -79,6 +79,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats and FOCO cost more.",
+
       },
     },
     {
@@ -151,6 +152,7 @@ const Content = () => {
               </li>
               <li>
                 Two ownership models and three store formats let you match the franchise to your capital, space and involvement. The brand indicates investment from about 18.5 Lakh for a Mini Mart.
+
               </li>
               <li>
                 The brand&apos;s own franchise inquiry form lists Aligarh among its cities. This signals active interest in expanding here.
@@ -290,6 +292,7 @@ const Content = () => {
               </li>
               <li>
                 The brand indicates about 18.5 Lakh to ₹20 lakh in total investment, depending on size, arrangement and location.
+
               </li>
             </ul>
 
@@ -528,6 +531,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats and FOCO cost more.
+
                 </p>
               </div>
 

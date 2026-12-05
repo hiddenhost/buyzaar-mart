@@ -7,6 +7,7 @@ export const metadata = {
   title: "Profitable Franchise in Bulandshahr | The Buyzaar Mart",
   description:
     "Looking for a profitable franchise in Bulandshahr? Start a Buyzaar Mart with total investment from 18.5 Lakh, 18–20% stated margin, POS billing and full support.",
+
   keywords: [
     "profitable franchise Bulandshahr",
     "profitable franchise in Bulandshahr",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Profitable Franchise in Bulandshahr | The Buyzaar Mart",
     description:
       "Looking for a profitable franchise in Bulandshahr? Start a Buyzaar Mart with total investment from 18.5 Lakh, 18–20% stated margin, POS billing and full support.",
+
     url: "https://www.thebuyzaarmart.com/bulandshahr/profitable-franchise-bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Profitable Franchise in Bulandshahr | The Buyzaar Mart",
     description:
       "Looking for a profitable franchise in Bulandshahr? Start a Buyzaar Mart with total investment from 18.5 Lakh, 18–20% stated margin, POS billing and full support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

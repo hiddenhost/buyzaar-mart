@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart FOCM Franchise Rampur | Company Managed",
   description:
     "Start a Buyzaar Mart FOCM franchise in Rampur: you own the store, the company manages operations. Total investment from 18.5 Lakh. Call +91 9217991727.",
+
   keywords: [
     "buyzaar mart focm franchise rampur",
     "focm franchise rampur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Buyzaar Mart FOCM Franchise Rampur | Company Managed",
     description:
       "Start a Buyzaar Mart FOCM franchise in Rampur: you own the store, the company manages operations. Total investment from 18.5 Lakh. Call +91 9217991727.",
+
     url: "https://www.thebuyzaarmart.com/rampur/buyzaar-mart-focm-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "Buyzaar Mart FOCM Franchise Rampur | Company Managed",
     description:
       "Start a Buyzaar Mart FOCM franchise in Rampur: you own the store, the company manages operations. Total investment from 18.5 Lakh. Call +91 9217991727.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

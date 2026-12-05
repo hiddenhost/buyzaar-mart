@@ -7,6 +7,7 @@ export const metadata = {
   title: "How to Apply for Buyzaar Mart Franchise in Gorakhpur",
   description:
     "Learn how to apply for a Buyzaar Mart franchise in Gorakhpur. Step-by-step process, FOCM & FOCO models, documents and support. Investment from 18.5 Lakh.",
+
   keywords: [
     "how to apply for Buyzaar Mart franchise Gorakhpur",
     "Buyzaar Mart franchise Gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "How to Apply for Buyzaar Mart Franchise in Gorakhpur",
     description:
       "Learn how to apply for a Buyzaar Mart franchise in Gorakhpur. Step-by-step process, FOCM & FOCO models, documents and support. Investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/how-to-apply-for-buyzaar-mart-franchise-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "How to Apply for Buyzaar Mart Franchise in Gorakhpur",
     description:
       "Learn how to apply for a Buyzaar Mart franchise in Gorakhpur. Step-by-step process, FOCM & FOCO models, documents and support. Investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

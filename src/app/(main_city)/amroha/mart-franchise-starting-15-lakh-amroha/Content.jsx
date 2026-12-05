@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Starting from 18.5 lakh in Amroha | Buyzaar Mart",
   description:
     "Open a mart franchise in Amroha from 18.5 Lakh total investment with Buyzaar Mart. Branded store, POS billing, managed supply, training and 18-20% gross margin.",
+
   url: "https://www.thebuyzaarmart.com/amroha/mart-franchise-starting-from-15-lakh-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -27,12 +28,14 @@ const localBusinessSchema = {
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Buyzaar Mart Franchise Formats Starting from 18.5 Lakh in Amroha",
+
     itemListElement: [
       {
         "@type": "Offer",
         name: "Mini Mart",
         description:
           "A 600 to 1000 sq ft mart franchise format for Amroha, starting from a total investment of 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -60,6 +63,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from a total of 18.5 Lakh, and a Mini Mart generally falls within 18.5 Lakh to ₹20 lakh depending on size and location.",
+
       },
     },
     {
@@ -137,6 +141,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Why a Mart Franchise Starting from 18.5 Lakh Fits Amroha
+
             </h2>
 
             <h3 className="font-medium text-gray-900">
@@ -146,6 +151,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 A mart franchise starting from a total of 18.5 Lakh lets you enter
+
                 a business that Amroha families already understand, because
                 everyone buys groceries, snacks, personal care and home care
                 products every week.
@@ -224,6 +230,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Total Investment for a Mart Franchise Starting from 18.5 Lakh
+
             </h2>
 
             <h3 className="font-medium text-gray-900">
@@ -235,6 +242,7 @@ const Content = () => {
                 The Buyzaar Mart franchise starts from a total investment of ₹15
                 lakh, and the brand&apos;s FAQ page says a Mini Mart of 600 to
                 1000 sq ft generally falls between 18.5 Lakh and ₹20 lakh in
+
                 total.
               </li>
               <li>
@@ -728,6 +736,7 @@ const Content = () => {
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, and a Mini Mart generally
                   falls within 18.5 Lakh to ₹20 lakh depending on size and
+
                   location.
                 </p>
               </div>
@@ -796,6 +805,7 @@ const Content = () => {
                 <li>
                   Start a Buyzaar Mart franchise in Amroha with a total
                   investment starting from 18.5 Lakh.
+
                 </li>
                 <li>
                   Get a branded neighbourhood store with POS billing, managed

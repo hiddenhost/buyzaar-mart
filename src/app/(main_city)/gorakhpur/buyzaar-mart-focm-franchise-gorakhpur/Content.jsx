@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart FOCM Franchise in Gorakhpur",
   description:
     "Own a Buyzaar Mart FOCM franchise in Gorakhpur. Franchise Owned, Company Managed model with full setup, supply chain, POS billing and ongoing support. Investment starts from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-focm-franchise-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -67,6 +68,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh, depending on store format and area.",
+
       },
     },
     {
@@ -155,6 +157,7 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Buyzaar Mart FOCM Franchise in Gorakhpur — Invest from 18.5 Lakh
+
             </h1>
 
             <p>
@@ -162,6 +165,7 @@ const Content = () => {
               Owned, Company Managed model provides full setup, supply chain,
               POS billing and ongoing support, with investment starting from
               18.5 Lakh.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -183,6 +187,7 @@ const Content = () => {
                 The Buyzaar Mart is a grocery and supermarket franchise network
                 with the promise &quot;Your Friendly Neighborhood Store&quot;,
                 and investment starts from 18.5 Lakh.
+
               </li>
               <li>
                 On its website, the brand highlights the FOCM model with full
@@ -407,6 +412,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The franchise investment starts from 18.5 Lakh.</li>
+
               <li>
                 The total depends on store type and area, and includes stock,
                 interior, software fee, franchise fee including 18% GST and
@@ -858,6 +864,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh, depending on store format
+
                   and area.
                 </p>
               </div>
@@ -950,6 +957,7 @@ const Content = () => {
                 <li>
                   Own a Buyzaar Mart FOCM franchise in Gorakhpur with
                   investment starting from 18.5 Lakh.
+
                 </li>
                 <li>
                   Receive support for store setup, supply chain, POS billing,

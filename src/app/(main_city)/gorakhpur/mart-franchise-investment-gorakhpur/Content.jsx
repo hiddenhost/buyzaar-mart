@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Investment in Gorakhpur | The Buyzaar Mart",
   description:
     "Mart franchise investment in Gorakhpur with The Buyzaar Mart. Compare Mini, Super and Hyper Mart formats, costs from 18.5 Lakh, POS technology and training support.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-investment-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from about 18.5 Lakh and generally goes up to ₹22 Lakh, depending on size and site.",
+
       },
     },
     {
@@ -220,6 +222,7 @@ const Content = () => {
               <li>
                 <span className="font-semibold">Investment:</span> Approximately
                 18.5 Lakh to ₹22 Lakh, depending on size, location, and the
+
                 condition of the premises.
               </li>
               <li>
@@ -579,6 +582,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from about 18.5 Lakh and generally goes up to ₹22
+
                   Lakh, depending on size and site.
                 </p>
               </div>
@@ -672,6 +676,7 @@ const Content = () => {
                 </li>
                 <li>
                   Mini Mart investment begins from approximately 18.5 Lakh,
+
                   subject to the final location, space, and store setup
                   requirements.
                 </li>

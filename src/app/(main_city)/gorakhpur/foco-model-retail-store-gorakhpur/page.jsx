@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCO Model Retail Store in Gorakhpur | Buyzaar Mart",
   description:
     "Own a FOCO model retail store in Gorakhpur from 18.5 Lakh. The Buyzaar Mart runs daily operations, POS billing & stock. Check store formats, returns & apply.",
+
   keywords: [
     "FOCO model retail store Gorakhpur",
     "FOCO retail store",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "FOCO Model Retail Store in Gorakhpur | Buyzaar Mart",
     description:
       "Own a FOCO model retail store in Gorakhpur from 18.5 Lakh. The Buyzaar Mart runs daily operations, POS billing & stock. Check store formats, returns & apply.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/foco-model-retail-store-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "FOCO Model Retail Store in Gorakhpur | Buyzaar Mart",
     description:
       "Own a FOCO model retail store in Gorakhpur from 18.5 Lakh. The Buyzaar Mart runs daily operations, POS billing & stock. Check store formats, returns & apply.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

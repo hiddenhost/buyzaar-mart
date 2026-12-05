@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart Franchise",
         description:
           "Daily needs store format for 600 to 1000 square feet starting from approximately 18.5 Lakh",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from approximately 18.5 Lakh for the Mini Mart format covering stock, interior, POS software, franchise fee with GST, and security deposit. Larger formats require higher investment.",
+
       },
     },
     {
@@ -159,6 +161,7 @@ const Content = () => {
               franchise brand from Noida, is stepping into that gap &mdash; and
               inviting entrepreneurs from Bareilly to be part of the revolution.
               With an investment starting from as low as 18.5 Lakh, a proven
+
               Franchise Owned Company Managed (FOCM) business model,
               partnerships with 50+ leading FMCG brands, and full operational
               and marketing support, The Buyzaar Mart offers Bareilly&apos;s
@@ -644,6 +647,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   Investment starts from approximately 18.5 Lakh for the Mini
+
                   Mart format (600&ndash;1000 sq ft), covering stock, interior,
                   POS software, franchise fee (with 18% GST), and security
                   deposit. Larger formats have higher investment requirements

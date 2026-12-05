@@ -35,6 +35,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The entry-level investment starts at approximately 18.5 Lakhs for the Mini Mart format, which requires a commercial space between 600 to 1,000 square feet. Costs scale up based on the larger Super Mart and Hyper Mart formats.",
+
       },
     },
     {
@@ -548,6 +549,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The entry-level investment starts at approximately 18.5 Lakhs
+
                   for the Mini Mart format, which requires a commercial space
                   between 600 to 1,000 square feet. Costs scale up based on the
                   larger Super Mart and Hyper Mart formats.

@@ -69,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment typically starts from approximately 18.5 Lakh for the Mini Mart format, with higher amounts required for larger formats.",
+
       },
     },
     {
@@ -298,6 +299,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment typically starts from approximately 18.5 Lakh for the Mini Mart format, with higher amounts required for larger formats.
+
                 </p>
               </div>
 

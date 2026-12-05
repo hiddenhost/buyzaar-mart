@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise Investment in Amroha | The Buyzaar Mart",
   description:
     "Grocery franchise investment in Amroha starts from 18.5 Lakh total with The Buyzaar Mart. Get branding, POS billing, managed supply, training and 18-20% gross margin.",
+
   url: "https://www.thebuyzaarmart.com/amroha/grocery-franchise-investment-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -33,6 +34,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A 600 to 1000 sq ft grocery franchise format for Amroha, starting from a total investment of 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -60,6 +62,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from a total of 18.5 Lakh, and a Mini Mart generally falls within 18.5 Lakh to ₹20 lakh depending on size and location.",
+
       },
     },
     {
@@ -197,6 +200,7 @@ const Content = () => {
                 investment of 18.5 Lakh, and the brand&apos;s FAQ page says a
                 Mini Mart of 600 to 1000 sq ft generally needs a total between
                 18.5 Lakh and ₹20 lakh.
+
               </li>
               <li>
                 The final total depends on store size, arrangement, location and
@@ -719,6 +723,7 @@ const Content = () => {
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, and a Mini Mart generally
                   falls within 18.5 Lakh to ₹20 lakh depending on size and
+
                   location.
                 </p>
               </div>
@@ -788,6 +793,7 @@ const Content = () => {
                 <li>
                   Start a Buyzaar Mart grocery franchise in Amroha with a total
                   investment starting from 18.5 Lakh.
+
                 </li>
                 <li>
                   Get branding, POS billing, managed supply, training and

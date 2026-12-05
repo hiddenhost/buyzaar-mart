@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Entry-level Mini Mart franchises typically start from around 18.5 Lakh, depending on store size and location.",
+
       },
     },
     {
@@ -233,6 +234,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart franchises typically start from around 18.5 Lakh to ₹20 Lakh for a 600–1,000 sq. ft. store.</li>
+
               <li>Costs cover the franchise fee, interior branding, opening inventory, POS software, licenses, and initial working capital for the first few months.</li>
               <li>Franchise owners can expect an average profit margin of around 18% to 20% on sales, depending on store size, location, and monthly volume.</li>
               <li>A security deposit is typically part of the agreement, separate from interior and stock costs.</li>
@@ -281,6 +283,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Entry-level Mini Mart franchises typically start from around 18.5 Lakh, depending on store size and location.
+
                 </p>
               </div>
 

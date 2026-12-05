@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "Grocery Store Franchise Registration in Moradabad | The Buyzaar Mart",
   description:
     "Register a grocery store franchise in Moradabad with The Buyzaar Mart. Explore Mini Mart, Super Mart & Hyper Mart formats, investment from 18.5 Lakh, and easy registration process.",
+
   url: "https://www.thebuyzaarmart.com/moradabad/grocery-store-franchise-registration-in-moradabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -61,6 +62,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart franchise starts from approximately 18.5 Lakh, depending on location and store size.",
+
       },
     },
     {

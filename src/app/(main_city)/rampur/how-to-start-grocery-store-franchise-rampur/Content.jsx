@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "How to Start a Grocery Franchise in Rampur | Buyzaar Mart",
   description:
     "Learn how to start a grocery store franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, training, POS billing and launch support.",
+
   url: "https://www.thebuyzaarmart.com/rampur/how-to-start-grocery-store-franchise-rampur",
   telephone: "+919217991727",
   address: {
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart (600–1000 sq ft)",
         description:
           "Compact grocery store with grocery and staples, personal care, beverages, homecare and hygiene, stationery, and snacks and biscuits. Total investment typically about 18.5 Lakh to ₹20 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -68,6 +70,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.",
+
       },
     },
     {
@@ -158,6 +161,7 @@ const Content = () => {
               </li>
               <li>
                 A Buyzaar Mart Mini Mart can be started with a total investment of about 18.5 Lakh to ₹20 Lakh, depending on store size, location and the work needed.
+
               </li>
               <li>
                 This guide walks you through each step, from checking your readiness to your launch day, so you know exactly what to expect.
@@ -211,6 +215,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Decide how much capital you can arrange as a total, because the Mini Mart total is about 18.5 Lakh to ₹20 Lakh and larger formats need more.
+
               </li>
               <li>
                 Confirm that you can manage rent, staff salaries, electricity and other daily running costs, which stay your responsibility under the FOCM model.
@@ -286,6 +291,7 @@ const Content = () => {
               </li>
               <li>
                 Total investment is typically about 18.5 Lakh to ₹20 Lakh.
+
               </li>
             </ul>
 
@@ -613,6 +619,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.
+
                 </p>
               </div>
 
@@ -680,6 +687,7 @@ const Content = () => {
                 </li>
                 <li>
                   Mini Mart total investment is typically about 18.5 Lakh to ₹20 Lakh, depending on store size and location.
+
                 </li>
                 <li>
                   Submit an inquiry on the website or call{" "}

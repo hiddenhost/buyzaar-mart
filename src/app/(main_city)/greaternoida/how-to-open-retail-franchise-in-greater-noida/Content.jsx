@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Retail Franchise in Greater Noida - Complete Guide by The Buyzaar Mart",
   description:
     "Learn how to open a retail franchise in Greater Noida with The Buyzaar Mart. Start from 18.5 Lakh with the FOCM model, company-managed operations, complete setup, supply chain, and marketing support.",
+
   url: "https://www.thebuyzaarmart.com/greater-noida/retail-business-franchise-in-greater-noida",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh, covering store setup, initial inventory, onboarding, and POS technology. The final amount varies by store format and location size.",
+
       },
     },
     {
@@ -139,6 +141,7 @@ const Content = () => {
 
             <p>
               With an investment entry point of 18.5 Lakh and a Franchise Owned
+
               Company Managed (FOCM) model that removes the operational burden
               from the investor, it is one of the most practical and accessible
               retail franchise pathways available in Greater Noida today.
@@ -303,6 +306,7 @@ const Content = () => {
             <p>
               Opening a retail franchise with The Buyzaar Mart in Greater Noida
               requires a minimum investment starting from 18.5 Lakh. This entry
+
               point makes the franchise accessible to a wide range of individual
               investors without requiring institutional financing or high net
               worth.
@@ -638,6 +642,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh, covering store
+
                   setup, initial inventory, onboarding, and POS technology. The
                   final amount varies by store format and location size.
                 </p>

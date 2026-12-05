@@ -45,6 +45,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise starts at 18.5 Lakh. Total investment varies by format, store size, and location.",
+
       },
     },
     {
@@ -548,6 +549,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The franchise starts at 18.5 Lakh. Total investment varies by
+
                   format, store size, and location. You can use the investment
                   calculator on{" "}
                   <a

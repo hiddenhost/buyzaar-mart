@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "FOCM Franchise Opportunity in Hapur | The Buyzaar Mart",
   description:
     "Explore the FOCM franchise opportunity in Hapur with The Buyzaar Mart. Own your store, we manage operations. Total investment from 18.5 Lakh. Apply now.",
+
   url: "https://www.thebuyzaarmart.com/hapur/focm-franchise-opportunity-hapur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -67,6 +68,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Total investment starts from 18.5 Lakh, depending on store format and area.",
+
       },
     },
     {
@@ -141,6 +143,7 @@ const Content = () => {
               <li>The Buyzaar Mart, &quot;Your Friendly Neighborhood Store&quot;, presents the FOCM (Franchise Owned Company Managed) opportunity in Hapur for entrepreneurs who want to own a supermarket with professional backing instead of building a retail business alone.</li>
               <li>You own the outlet, we run the system. The franchisee invests in the setup and owns the store, while The Buyzaar Mart manages branding, technology, training, supply chain guidance and performance systems.</li>
               <li>With total investment starting from 18.5 Lakh, this is an accessible way to enter organised grocery and supermarket retail in a growing NCR-belt town like Hapur.</li>
+
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -185,6 +188,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Total investment starts from 18.5 Lakh, which positions The Buyzaar Mart as a low-investment supermarket franchise compared with many larger national formats.</li>
+
               <li>The final total depends on store format and area. A Mini Mart, Super Mart and Hyper Mart will each carry a different total, and the franchise team confirms the exact figure for your Hapur property.</li>
               <li>Plan with the website calculator. You can select a store type and an area between 600 and 8,000 sq ft to see an estimate before speaking with the team.</li>
               <li>Download the brochure. The Franchise page offers a brochure so you can review the model and discuss your budget openly before applying.</li>
@@ -343,6 +347,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Total investment starts from 18.5 Lakh, depending on store format and area.
+
                 </p>
               </div>
 

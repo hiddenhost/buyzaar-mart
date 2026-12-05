@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise from 18.5 Lakh in Gorakhpur | Buyzaar Mart",
   description:
     "Start a grocery franchise in Gorakhpur from 18.5 Lakh with The Buyzaar Mart. Get 18–20% gross margin, POS, supply chain and launch support. Apply today.",
+
   keywords: [
     "grocery franchise starting from 18.5 lakh Gorakhpur",
     "grocery franchise in Gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Gorakhpur | Buyzaar Mart",
     description:
       "Start a grocery franchise in Gorakhpur from 18.5 Lakh with The Buyzaar Mart. Get 18–20% gross margin, POS, supply chain and launch support. Apply today.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/grocery-franchise-starting-from-15-lakh-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -47,6 +49,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Grocery Franchise from 18.5 Lakh in Gorakhpur | Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -57,6 +60,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Gorakhpur | Buyzaar Mart",
     description:
       "Start a grocery franchise in Gorakhpur from 18.5 Lakh with The Buyzaar Mart. Get 18–20% gross margin, POS, supply chain and launch support. Apply today.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

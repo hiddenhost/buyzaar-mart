@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Supermarket Franchise Opportunity in Aligarh | Buyzaar Mart",
   description:
     "Start a supermarket franchise in Aligarh with The Buyzaar Mart. Mini, Super and Hyper Mart formats from 18.5 Lakh, FOCM model, POS billing and full support.",
+
   url: "https://www.thebuyzaarmart.com/aligarh/supermarket-franchise-opportunity-aligarh",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -151,6 +152,7 @@ const Content = () => {
               </li>
               <li>
                 Three formats are available, so you can scale the store to your property. Mini Mart investment starts from 18.5 Lakh, with Super Mart and Hyper Mart for larger spaces.
+
               </li>
               <li>
                 The FOCM model keeps you as the owner while the company team manages daily operations. This suits investors who want a retail asset without running the floor.
@@ -196,6 +198,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The compact format fits colony lanes, society shops and neighbourhood units. It is the lowest-cost entry, typically between 18.5 Lakh and ₹20 lakh.
+
               </li>
               <li>
                 The range includes grocery and staples, snacks and biscuits, beverages, personal care, homecare and hygiene, and stationery. It focuses on fast, frequent purchases.
@@ -295,6 +298,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Mini Mart investment typically ranges from 18.5 Lakh to ₹20 lakh. Store size, interior needs and location decide the final amount.
+
               </li>
               <li>
                 The total includes stock, interior, software fee, franchise fee (including 18% GST) and security deposit. The calculator on the franchise page estimates the figure for your chosen format and area.

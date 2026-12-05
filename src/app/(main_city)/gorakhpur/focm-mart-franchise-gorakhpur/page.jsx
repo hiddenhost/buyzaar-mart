@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCM Mart Franchise Gorakhpur | The Buyzaar Mart",
   description:
     "Open a FOCM mart franchise in Gorakhpur with The Buyzaar Mart. You own the store, the company manages it. Start from 18.5 Lakh. Apply today!",
+
   keywords: [
     "focm mart franchise gorakhpur",
     "focm franchise gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "FOCM Mart Franchise Gorakhpur | The Buyzaar Mart",
     description:
       "Open a FOCM mart franchise in Gorakhpur with The Buyzaar Mart. You own the store, the company manages it. Start from 18.5 Lakh. Apply today!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/focm-mart-franchise-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "FOCM Mart Franchise Gorakhpur | The Buyzaar Mart",
     description:
       "Open a FOCM mart franchise in Gorakhpur with The Buyzaar Mart. You own the store, the company manages it. Start from 18.5 Lakh. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh depending on the model and store format.",
+
       },
     },
     {
@@ -389,6 +390,7 @@ const Content = () => {
 
             <p>
               The investment entry point starting from 18.5 Lakh is significantly lower than
+
               most national supermarket chains, making the opportunity accessible to a broader
               range of investors without compromising on brand quality or support.
             </p>
@@ -433,6 +435,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh depending on the model and
+
                   store format.
                 </p>
               </div>

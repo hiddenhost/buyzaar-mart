@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Retail Franchise Opportunity in Bulandshahr | The Buyzaar Mart",
   description:
     "Start a retail franchise in Bulandshahr with The Buyzaar Mart. Total investment from 18.5 Lakh, 18–20% stated margin, POS billing, training and full support.",
+
   url: "https://www.thebuyzaarmart.com/bulandshahr/retail-franchise-opportunity-bulandshahr",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A compact 600–1000 sq ft retail store for residential colonies, smaller markets and towns around Bulandshahr, with total investment typically about 18.5 Lakh to ₹20 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -67,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.",
+
       },
     },
     {
@@ -146,6 +149,7 @@ const Content = () => {
               <li>A retail franchise opportunity lets you open a store under an established name, with tested systems, supplier support and training, instead of building a retail business alone.</li>
               <li>The Buyzaar Mart offers a retail franchise opportunity in Bulandshahr under the FOCM model, where you own the store and the company manages operations, branding, technology and training.</li>
               <li>A Buyzaar Mart Mini Mart can be started with a total investment of about 18.5 Lakh to ₹20 Lakh, depending on store size, location and the work needed.</li>
+
               <li>This page explains the retail opportunity, the franchise model, store formats, support, locations and the steps to apply.</li>
             </ul>
 
@@ -196,6 +200,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">A Clear Total Investment</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>A good franchise states the total investment clearly. Buyzaar Mart gives about 18.5 Lakh to ₹20 Lakh as the total for a Mini Mart, and its website calculator helps estimate the total for your chosen format.</li>
+
             </ul>
 
             <h3 className="font-medium text-gray-900">Honest Return Expectations</h3>
@@ -237,6 +242,7 @@ const Content = () => {
               <li>A compact retail store suited to residential colonies, smaller markets and towns around Bulandshahr.</li>
               <li>Stocks grocery and staples, personal care, beverages, homecare and hygiene, stationery, and snacks and biscuits.</li>
               <li>Total investment is typically about 18.5 Lakh to ₹20 Lakh.</li>
+
             </ul>
 
             <h3 className="font-medium text-gray-900">Super Mart (1000–3000 sq ft)</h3>
@@ -434,6 +440,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.
+
                 </p>
               </div>
 

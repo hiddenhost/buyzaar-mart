@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh onwards, depending on the store format chosen.",
+
       },
     },
     {
@@ -218,6 +219,7 @@ const Content = () => {
               <li>
                 Minimum investment for a Buyzaar Mart grocery franchise in
                 Mathura starts from 18.5 Lakh onwards, depending on store format.
+
               </li>
               <li>
                 Investment is divided into stock, interior setup, POS/software
@@ -522,6 +524,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh onwards, depending on the
+
                   store format chosen.
                 </p>
               </div>

@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "How to Apply for Buyzaar Mart Franchise in Amroha",
   description:
     "Learn how to apply for a Buyzaar Mart franchise in Amroha in 8 simple steps. Documents, application form and total investment from 18.5 Lakh. Reply within 24 hours.",
+
   url: "https://www.thebuyzaarmart.com/amroha/how-to-apply-for-buyzaar-mart-franchise-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -68,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from a total of 18.5 Lakh, depending on the store format and area.",
+
       },
     },
     {
@@ -287,6 +289,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart supermarket franchise starts from a total
                 investment of 18.5 Lakh, and the final amount depends on the
+
                 store format and the area you choose for your Amroha outlet.
               </li>
               <li>
@@ -641,6 +644,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, depending on the store
+
                   format and area.
                 </p>
               </div>

@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "MiniMart Franchise",
         description:
           "Neighbourhood retail format for 600 to 1000 square feet starting from approximately 18.5 Lakh",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from approximately 18.5 Lakh for a MiniMart format, covering franchise fee, interior setup, POS technology, opening stock, and security deposit.",
+
       },
     },
     {
@@ -283,6 +285,7 @@ const Content = () => {
               <li>
                 <span className="font-semibold">Investment:</span> Starting from
                 approximately 18.5 Lakh, including franchise fee, interior setup,
+
                 POS technology, opening stock, and security deposit.
               </li>
               <li>
@@ -431,6 +434,7 @@ const Content = () => {
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       From 18.5 Lakh
+
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       ₹3L–₹8L
@@ -640,6 +644,7 @@ const Content = () => {
               </li>
               <li>
                 The entry investment is accessible, beginning around 18.5 Lakh
+
                 for MiniMart according to the brand&apos;s public materials.
               </li>
               <li>
@@ -666,6 +671,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The minimum investment starts at approximately 18.5 Lakh for a
+
                   MiniMart format, covering franchise fee, interior setup, POS
                   technology, opening stock, and security deposit.
                 </p>

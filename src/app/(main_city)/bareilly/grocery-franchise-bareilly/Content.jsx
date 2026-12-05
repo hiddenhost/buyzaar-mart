@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts at 18.5 Lakh, which covers store setup, inventory, POS systems, branding, and launch support. The exact investment may vary depending on store size and location.",
+
       },
     },
     {
@@ -294,6 +295,7 @@ const Content = () => {
             </h3>
             <p>
               Starting at 18.5 Lakh, The Buyzaar Mart franchise is accessible to
+
               a wide range of investors. Grocery retail is a high-frequency,
               low-ticket business &mdash; meaning customers return multiple
               times a week, ensuring consistent revenue and quick return on
@@ -510,6 +512,7 @@ const Content = () => {
                   Lowest investment threshold:
                 </span>{" "}
                 Starting at 18.5 Lakh, it is one of the most affordable
+
                 supermarket franchise opportunities in the country.
               </li>
               <li>
@@ -593,6 +596,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The minimum investment starts at 18.5 Lakh, which covers store
+
                   setup, inventory, POS systems, branding, and launch support.
                   The exact investment may vary depending on store size and
                   location.

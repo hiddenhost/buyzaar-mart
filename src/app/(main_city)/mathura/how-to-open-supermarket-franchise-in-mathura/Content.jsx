@@ -61,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh onwards and scales upward with carpet area and product range depth.",
+
       },
     },
     {
@@ -278,6 +279,7 @@ const Content = () => {
               <li>
                 Minimum investment for a Super Mart or Hyper Mart format under
                 The Buyzaar Mart franchise starts from 18.5 Lakh onwards, scaling
+
                 with carpet area.
               </li>
               <li>
@@ -614,6 +616,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh onwards and scales upward with
+
                   carpet area and product range depth.
                 </p>
               </div>

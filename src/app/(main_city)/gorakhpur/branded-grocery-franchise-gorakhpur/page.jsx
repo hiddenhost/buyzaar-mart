@@ -7,6 +7,7 @@ export const metadata = {
   title: "Branded Grocery Franchise in Gorakhpur | The Buyzaar Mart",
   description:
     "Start a branded grocery franchise in Gorakhpur with The Buyzaar Mart. Trusted brand, POS billing and stock take-back, from 18.5 Lakh. Apply today!",
+
   keywords: [
     "branded grocery franchise gorakhpur",
     "branded grocery franchise in gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Branded Grocery Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Start a branded grocery franchise in Gorakhpur with The Buyzaar Mart. Trusted brand, POS billing and stock take-back, from 18.5 Lakh. Apply today!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/branded-grocery-franchise-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Branded Grocery Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Start a branded grocery franchise in Gorakhpur with The Buyzaar Mart. Trusted brand, POS billing and stock take-back, from 18.5 Lakh. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

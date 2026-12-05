@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "FOCO Model Retail Store in Gorakhpur | The Buyzaar Mart",
   description:
     "Own a FOCO model retail store in Gorakhpur from 18.5 Lakh. The Buyzaar Mart runs daily operations, POS billing, inventory, and supply support.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/foco-model-retail-store-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -83,6 +84,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+
       },
     },
     {
@@ -153,6 +155,7 @@ const Content = () => {
                 You provide the capital and the premises, and the company operates
                 the store under its brand standards. Franchise investment starts
                 from 18.5 Lakh, and the stated return is about 10% revenue sharing
+
                 on monthly sales.
               </li>
               <li>
@@ -384,6 +387,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Buyzaar Mart franchise starts from 18.5 Lakh. A Mini Mart
+
                 generally falls in the ₹15–22 Lakh range, depending on size,
                 location, and the condition of the premises.
               </li>
@@ -636,6 +640,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from 18.5 Lakh, and a Mini Mart generally goes up to
+
                   ₹22 Lakh.
                 </p>
               </div>
@@ -701,6 +706,7 @@ const Content = () => {
                 </li>
                 <li>
                   Investment begins from approximately 18.5 Lakh, subject to the
+
                   selected format, premises, site assessment, and final agreement
                   terms.
                 </li>

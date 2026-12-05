@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Best Franchise Business in Faridabad - The Buyzaar Mart Supermarket Franchise",
   description:
     "Explore The Buyzaar Mart supermarket franchise in Faridabad. Start with investment from 18.5 Lakh, multiple store formats, professional support, and a scalable grocery retail business model.",
+
   url: "https://www.thebuyzaarmart.com/faridabad/best-franchise-business-faridabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The investment starts from 18.5 Lakh under the FOCM model, covering store setup, initial stock, POS system, and complete launch support.",
+
       },
     },
     {
@@ -493,6 +495,7 @@ const Content = () => {
               <li>
                 <strong>Low and transparent investment:</strong> Starting from
                 18.5 Lakh under the FOCM model, the brand is positioned as an
+
                 accessible organized grocery franchise option.
               </li>
               <li>
@@ -587,6 +590,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The investment starts from 18.5 Lakh under the FOCM model,
+
                   covering store setup, initial stock, POS system, and complete
                   launch support.
                 </p>

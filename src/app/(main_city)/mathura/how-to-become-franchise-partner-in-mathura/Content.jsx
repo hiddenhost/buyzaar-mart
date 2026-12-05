@@ -75,6 +75,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh onwards, depending on the store format chosen.",
+
       },
     },
     {
@@ -555,6 +556,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh onwards, depending
+
                   on the store format chosen.
                 </p>
               </div>

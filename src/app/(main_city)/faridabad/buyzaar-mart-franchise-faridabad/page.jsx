@@ -8,6 +8,7 @@ export const metadata = {
     "Buyzaar Mart Franchise in Faridabad | Grocery Store Franchise from 18.5 Lakh",
   description:
     "Start your successful grocery franchise in Faridabad with Buyzaar Mart. Low investment from 18.5 Lakh with complete business setup, training, supply chain & ongoing support. FOCM model with proven ROI.",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/faridabad/buyzaar-mart-franchise-faridabad",
@@ -17,6 +18,7 @@ export const metadata = {
       "Buyzaar Mart Franchise in Faridabad | Grocery Store Franchise from 18.5 Lakh",
     description:
       "Start your successful grocery franchise in Faridabad with Buyzaar Mart. Low investment from 18.5 Lakh with complete business setup, training, supply chain & ongoing support. FOCM model with proven ROI.",
+
     url: "https://www.thebuyzaarmart.com/faridabad/buyzaar-mart-franchise-faridabad",
     siteName: "The Buyzaar Mart",
     images: [
@@ -25,6 +27,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Buyzaar Mart Franchise in Faridabad | Grocery Store Franchise from 18.5 Lakh",
+
       },
     ],
     locale: "en_IN",
@@ -36,6 +39,7 @@ export const metadata = {
       "Buyzaar Mart Franchise in Faridabad | Grocery Store Franchise from 18.5 Lakh",
     description:
       "Start your successful grocery franchise in Faridabad with Buyzaar Mart. Low investment from 18.5 Lakh with complete business setup, training, supply chain & ongoing support. FOCM model with proven ROI.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

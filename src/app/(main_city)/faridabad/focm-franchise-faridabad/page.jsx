@@ -8,6 +8,7 @@ export const metadata = {
     "FOCM Franchise in Faridabad | The Buyzaar Mart – Franchise Owned Company Managed Model",
   description:
     "Explore The Buyzaar Mart's FOCM franchise opportunity in Faridabad. Own a supermarket, let us manage it. Starting from 18.5 Lakh with full setup, POS, training & marketing support. Apply today!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/faridabad/focm-franchise-faridabad",
@@ -17,6 +18,7 @@ export const metadata = {
       "FOCM Franchise in Faridabad | The Buyzaar Mart – Franchise Owned Company Managed Model",
     description:
       "Explore The Buyzaar Mart's FOCM franchise opportunity in Faridabad. Own a supermarket, let us manage it. Starting from 18.5 Lakh with full setup, POS, training & marketing support. Apply today!",
+
     url: "https://www.thebuyzaarmart.com/faridabad/focm-franchise-faridabad",
     siteName: "The Buyzaar Mart",
     images: [
@@ -36,6 +38,7 @@ export const metadata = {
       "FOCM Franchise in Faridabad | The Buyzaar Mart – Franchise Owned Company Managed Model",
     description:
       "Explore The Buyzaar Mart's FOCM franchise opportunity in Faridabad. Own a supermarket, let us manage it. Starting from 18.5 Lakh with full setup, POS, training & marketing support. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

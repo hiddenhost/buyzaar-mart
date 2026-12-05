@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Above 18.5 Lakh in Gorakhpur | Buyzaar Mart",
   description:
     "Planning a mart franchise above 18.5 Lakh in Gorakhpur? Explore Super Mart and Hyper Mart formats, investment heads, margins and support from The Buyzaar Mart.",
+
   keywords: [
     "mart franchise above 18.5 lakh Gorakhpur",
     "supermarket franchise Gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Mart Franchise Above 18.5 Lakh in Gorakhpur | Buyzaar Mart",
     description:
       "Planning a mart franchise above 18.5 Lakh in Gorakhpur? Explore Super Mart and Hyper Mart formats, investment heads, margins and support from The Buyzaar Mart.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-above-15-lakh-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -47,6 +49,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise Above 18.5 Lakh in Gorakhpur | Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -57,6 +60,7 @@ export const metadata = {
     title: "Mart Franchise Above 18.5 Lakh in Gorakhpur | Buyzaar Mart",
     description:
       "Planning a mart franchise above 18.5 Lakh in Gorakhpur? Explore Super Mart and Hyper Mart formats, investment heads, margins and support from The Buyzaar Mart.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

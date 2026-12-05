@@ -8,6 +8,7 @@ export const metadata = {
     "Retail Business Franchise in Greater Noida | The Buyzaar Mart – Start from 18.5 Lakh",
   description:
     "Launch your retail business franchise in Greater Noida with The Buyzaar Mart. FOCM model with company-managed operations, POS system, supply chain & full marketing support. Investment starts 18.5 Lakh. Apply now.",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/greaternoida/retail-business-franchise-greater-noida",
@@ -17,6 +18,7 @@ export const metadata = {
       "Retail Business Franchise in Greater Noida | The Buyzaar Mart – Start from 18.5 Lakh",
     description:
       "Launch your retail business franchise in Greater Noida with The Buyzaar Mart. FOCM model with company-managed operations, POS system, supply chain & full marketing support. Investment starts 18.5 Lakh. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/greaternoida/retail-business-franchise-greater-noida",
     siteName: "The Buyzaar Mart",
     images: [
@@ -25,6 +27,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Retail Business Franchise in Greater Noida | The Buyzaar Mart – Start from 18.5 Lakh",
+
       },
     ],
     locale: "en_IN",
@@ -36,6 +39,7 @@ export const metadata = {
       "Retail Business Franchise in Greater Noida | The Buyzaar Mart – Start from 18.5 Lakh",
     description:
       "Launch your retail business franchise in Greater Noida with The Buyzaar Mart. FOCM model with company-managed operations, POS system, supply chain & full marketing support. Investment starts 18.5 Lakh. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise from 18.5 Lakh in Mathura | Buyzaar Mart",
   description:
     "Start a grocery franchise in Mathura from 18.5 Lakh with The Buyzaar Mart. See what your investment covers, extra costs to plan and how to apply. Enquire today.",
+
   keywords: [
     "grocery franchise starting from 18.5 lakh Mathura",
     "grocery franchise in Mathura",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Mathura | Buyzaar Mart",
     description:
       "Start a grocery franchise in Mathura from 18.5 Lakh with The Buyzaar Mart. See what your investment covers, extra costs to plan and how to apply. Enquire today.",
+
     url: "https://www.thebuyzaarmart.com/mathura/grocery-franchise-starting-from-15-lakh-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -47,6 +49,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Grocery Franchise from 18.5 Lakh in Mathura | Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -57,6 +60,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Mathura | Buyzaar Mart",
     description:
       "Start a grocery franchise in Mathura from 18.5 Lakh with The Buyzaar Mart. See what your investment covers, extra costs to plan and how to apply. Enquire today.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

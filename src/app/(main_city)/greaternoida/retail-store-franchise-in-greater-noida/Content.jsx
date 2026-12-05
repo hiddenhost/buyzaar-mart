@@ -553,6 +553,7 @@ const Content = () => {
                 Noida, whether owned or on lease.
               </li>
               <li>Investment readiness of 18.5 Lakh to ₹22 Lakh.</li>
+
               <li>
                 Willingness to maintain Buyzaar Mart brand and operational
                 standards.

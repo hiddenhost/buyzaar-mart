@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "FOCM Franchise Opportunity in Gorakhpur | The Buyzaar Mart",
   description:
     "Explore the FOCM franchise opportunity in Gorakhpur from 18.5 Lakh. Own the store while The Buyzaar Mart manages operations, POS billing, training, inventory, and retail systems.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/focm-franchise-opportunity-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "FOCM Mini Mart",
         description:
           "A Franchise Owned, Company Managed Mini Mart format for Gorakhpur residential catchments, with investment generally ranging from 18.5 Lakh to ₹22 Lakh depending on size, location, and premises condition.",
+
       },
       {
         "@type": "Offer",
@@ -83,6 +85,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+
       },
     },
     {
@@ -151,6 +154,7 @@ const Content = () => {
               </li>
               <li>
                 Franchise investment starts from 18.5 Lakh, and the model is
+
                 positioned for professionals, first-time entrepreneurs, and
                 investors who want structured ownership without carrying the full
                 operational burden.
@@ -181,6 +185,7 @@ const Content = () => {
               <li>
                 <span className="font-semibold">Entry investment:</span> Starting
                 from 18.5 Lakh, with a Mini Mart generally in the ₹15–22 Lakh range
+
                 depending on size, location, and premises condition.
               </li>
               <li>
@@ -644,6 +649,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from 18.5 Lakh, and a Mini Mart generally goes up to
+
                   ₹22 Lakh.
                 </p>
               </div>
@@ -710,6 +716,7 @@ const Content = () => {
                 </li>
                 <li>
                   Franchise investment begins from approximately 18.5 Lakh, subject
+
                   to the selected format, site conditions, premises, and final
                   agreement terms.
                 </li>

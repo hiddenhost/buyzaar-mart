@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Best Franchise Investment in Kanpur 2025 - The Buyzaar Mart",
   description:
     "Explore why The Buyzaar Mart is one of the best franchise investments in Kanpur in 2025. Learn about the FOCM model, investment from 18.5 Lakh, company support, and grocery retail growth potential.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/retail-chain-franchise-kanpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -51,6 +52,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise investment starts from 18.5 Lakh. The exact investment depends on the chosen store format such as Mini Mart, Super Mart, or Hyper Mart.",
+
       },
     },
     {
@@ -277,6 +279,7 @@ const Content = () => {
               <li>
                 <strong>Low investment, high potential:</strong> Starting from
                 18.5 Lakh, the entry point is lower than many larger branded
+
                 supermarket formats.
               </li>
               <li>
@@ -448,6 +451,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The franchise investment starts from 18.5 Lakh. The final
+
                   amount depends on the selected format, such as Mini Mart,
                   Super Mart, or Hyper Mart.
                 </p>

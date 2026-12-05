@@ -79,6 +79,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats cost more.",
+
       },
     },
     {
@@ -330,6 +331,7 @@ const Content = () => {
               </li>
               <li>
                 The brand indicates a total investment of about 18.5 Lakh to ₹20 lakh, depending on size, arrangement and location.
+
               </li>
             </ul>
 
@@ -509,6 +511,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats cost more.
+
                 </p>
               </div>
 

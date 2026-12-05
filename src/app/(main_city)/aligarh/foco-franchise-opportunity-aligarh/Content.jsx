@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "FOCO Franchise Opportunity in Aligarh | The Buyzaar Mart",
   description:
     "Explore the FOCO franchise opportunity in Aligarh with The Buyzaar Mart. Invest from 18.5 Lakh in a company-operated grocery retail store and receive returns through a revenue-sharing or fixed-return structure as defined in the franchise agreement.",
+
   url: "https://www.thebuyzaarmart.com/aligarh/foco-franchise-opportunity-aligarh",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart FOCO Franchise",
         description:
           "A company-operated Mini Mart franchise in Aligarh for residential colonies and dense neighbourhoods, with investment approximately ranging from 18.5 Lakh to ₹22 lakh.",
+
       },
       {
         "@type": "Offer",
@@ -67,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Mini Mart starts from 18.5 Lakh to ₹22 lakh, Super Mart from about ₹26.63 lakh, and Hyper Mart about ₹90 lakh.",
+
       },
     },
     {
@@ -166,6 +169,7 @@ const Content = () => {
               </li>
               <li>
                 The franchise starts from 18.5 Lakh and is available in Mini
+
                 Mart, Super Mart and Hyper Mart formats.
               </li>
               <li>
@@ -385,6 +389,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Investment: Approximately 18.5 Lakh to ₹22 lakh.</li>
+
               <li>Best for: Residential colonies and dense neighbourhoods.</li>
               <li>
                 Why choose it: The most accessible entry point for first-time
@@ -666,6 +671,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Low entry point: Franchise investment starts from 18.5 Lakh.</li>
+
               <li>
                 Two models: FOCO and FOCM give you a choice based on your time
                 and goals.
@@ -705,6 +711,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Mini Mart starts from 18.5 Lakh to ₹22 lakh, Super Mart from
+
                   about ₹26.63 lakh, and Hyper Mart about ₹90 lakh.
                 </p>
               </div>

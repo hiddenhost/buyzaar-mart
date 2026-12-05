@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart FOCO Franchise Gorakhpur | Invest from ₹15L",
   description:
     "Own a Buyzaar Mart FOCO franchise in Gorakhpur. Franchise Owned, Company Operated model with POS billing, supply chain, launch support, and investment from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-foco-franchise-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -67,6 +68,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh, depending on store format and area.",
+
       },
     },
     {
@@ -172,6 +174,7 @@ const Content = () => {
                 The Buyzaar Mart is a grocery and supermarket franchise brand
                 with the promise &quot;Your Friendly Neighborhood Store&quot;,
                 and investment starts from 18.5 Lakh.
+
               </li>
               <li>
                 Gorakhpur is a growing city of eastern Uttar Pradesh, where
@@ -393,6 +396,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The franchise investment starts from 18.5 Lakh.</li>
+
               <li>
                 The final amount depends on store type and area, and includes
                 stock, interior, software fee, franchise fee including 18% GST,
@@ -814,6 +818,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh, depending on store format
+
                   and area.
                 </p>
               </div>
@@ -903,6 +908,7 @@ const Content = () => {
                 </li>
                 <li>
                   Start with an investment from 18.5 Lakh, depending on the
+
                   format and location.
                 </li>
                 <li>

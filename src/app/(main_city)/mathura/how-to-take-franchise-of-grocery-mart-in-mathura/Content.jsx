@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise starts from 18.5 Lakh, depending on the format you choose.",
+
       },
     },
     {
@@ -166,6 +167,7 @@ const Content = () => {
               <li>The Buyzaar Mart is a neighbourhood grocery and FMCG franchise designed around how families in Uttar Pradesh and North India actually shop every week.</li>
               <li>The range covers groceries, staples, personal care, beverages, homecare, hygiene, stationery and snacks under one roof, so customers can finish most of their shopping in a single visit.</li>
               <li>Investment starts from 18.5 Lakh, and the final figure depends on the store format you choose and your location.</li>
+
               <li>Franchise partners earn an effective gross margin of 18 to 20% on sales through the brand&apos;s sourcing model, without depending on uncertain performance slabs.</li>
             </ul>
 
@@ -377,6 +379,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The franchise starts from 18.5 Lakh, depending on the format you choose.
+
                 </p>
               </div>
 

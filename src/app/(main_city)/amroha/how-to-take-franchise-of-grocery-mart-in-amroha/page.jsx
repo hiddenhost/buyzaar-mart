@@ -7,6 +7,7 @@ export const metadata = {
   title: "Take a Grocery Mart Franchise in Amroha | Buyzaar Mart",
   description:
     "Learn how to take a grocery mart franchise in Amroha with Buyzaar Mart. Total investment from 18.5 Lakh, full setup support, training and easy application steps.",
+
   keywords: [
     "how to take franchise of grocery mart in Amroha",
     "grocery mart franchise Amroha",
@@ -40,6 +41,7 @@ export const metadata = {
     title: "Take a Grocery Mart Franchise in Amroha | Buyzaar Mart",
     description:
       "Learn how to take a grocery mart franchise in Amroha with Buyzaar Mart. Total investment from 18.5 Lakh, full setup support, training and easy application steps.",
+
     url: "https://www.thebuyzaarmart.com/amroha/how-to-take-franchise-of-grocery-mart-in-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,6 +60,7 @@ export const metadata = {
     title: "Take a Grocery Mart Franchise in Amroha | Buyzaar Mart",
     description:
       "Learn how to take a grocery mart franchise in Amroha with Buyzaar Mart. Total investment from 18.5 Lakh, full setup support, training and easy application steps.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

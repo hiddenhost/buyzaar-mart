@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise from 18.5 Lakh in Rampur | The Buyzaar Mart",
   description:
     "Start a grocery franchise in Rampur from 18.5 Lakh with The Buyzaar Mart. Full setup, POS, supply chain, training and marketing support. Apply today.",
+
   url: "https://www.thebuyzaarmart.com/rampur/grocery-franchise-starting-from-15-lakh-rampur",
   telephone: "+919217991727",
   address: {
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart (600 to 1,000 sq ft)",
         description:
           "Focused categories such as grocery and staples, snacks and biscuits, beverages, personal care, home care and hygiene, and stationery. Total investment starts from 18.5 Lakh and generally ranges between 18.5 Lakh and ₹20 lakh.",
+
       },
       {
         "@type": "Offer",
@@ -60,6 +62,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Buyzaar Mart Mini Store starts from 18.5 Lakh in total and generally ranges up to ₹20 lakh, depending on size, layout and location.",
+
       },
     },
     {
@@ -138,11 +141,13 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Grocery Franchise Starting from 18.5 Lakh in Rampur: Own a Branded Neighbourhood Supermarket
+
             </h1>
 
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Why a Grocery Franchise Starting from 18.5 Lakh Works in Rampur
+
             </h2>
 
 
@@ -155,6 +160,7 @@ const Content = () => {
               </li>
               <li>
                 Starting from 18.5 Lakh, a Buyzaar Mart franchise lets a first-time entrepreneur enter organised retail without building a brand, supplier network or software system from scratch.
+
               </li>
               <li>
                 The business works for working professionals, local traders, landowners and families who want an asset they can grow and pass on, in line with the Buyzaar idea of “Ownership &amp; Legacy”.
@@ -185,12 +191,14 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Total Investment: Grocery Franchise Starting from 18.5 Lakh
+
             </h2>
 
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The total investment for a Buyzaar Mart Mini Store of 600 to 1,000 sq ft starts from 18.5 Lakh and generally ranges between 18.5 Lakh and ₹20 lakh, depending on store size, layout, location and the work needed at the premises.
+
               </li>
               <li>
                 Larger Super Mart and Hyper Mart formats need a higher total investment, which the franchise team shares after reviewing the site and the store size you plan to open.
@@ -216,6 +224,7 @@ const Content = () => {
               </li>
               <li>
                 This is the format where the grocery franchise starting from 18.5 Lakh fits, making it the most practical entry point for first-time retail owners in Rampur.
+
               </li>
             </ul>
 
@@ -472,6 +481,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Buyzaar Mart Mini Store starts from 18.5 Lakh in total and generally ranges up to ₹20 lakh, depending on size, layout and location.
+
                 </p>
               </div>
 
@@ -554,6 +564,7 @@ const Content = () => {
             <div className="mt-12 rounded-r-lg border-l-4 border-green-500 bg-green-50 p-8">
               <h2 className="mb-4 text-xl font-medium text-gray-900 sm:text-2xl">
                 Start Your Grocery Franchise in Rampur from 18.5 Lakh
+
               </h2>
 
 
@@ -563,6 +574,7 @@ const Content = () => {
                 </li>
                 <li>
                   Mini Store total investment generally ranges between 18.5 Lakh and ₹20 lakh, depending on store size, layout and location.
+
                 </li>
                 <li>
                   Submit an inquiry on thebuyzaarmart.com or call{" "}

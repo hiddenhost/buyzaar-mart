@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Best Franchise Under 10 Lakh in Greater Noida - The Buyzaar Mart Mini Mart & Super Mart Opportunity",
   description:
     "Explore The Buyzaar Mart low-investment franchise opportunity in Greater Noida with Mini Mart and Super Mart formats under the FOCM model, brand support, supply chain support, and investment starting from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/greater-noida/best-franchise-under-10-lakh-in-greater-noida",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Buyzaar Mart franchise investment starts from 18.5 Lakh for the Mini Mart format, which is the most compact and accessible format.",
+
       },
     },
     {
@@ -390,6 +392,7 @@ const Content = () => {
                     </td>
                     <td className="border border-gray-200 px-4 py-3 font-semibold text-gray-900">
                       Starts from 18.5 Lakh
+
                     </td>
                     <td className="border border-gray-200 px-4 py-3 font-semibold text-gray-900">
                       Higher than Mini Mart, based on size and scope

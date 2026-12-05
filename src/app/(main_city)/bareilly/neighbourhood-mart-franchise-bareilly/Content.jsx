@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart Franchise",
         description:
           "Neighbourhood grocery franchise format for 600 to 1000 square feet starting from approximately 18.5 Lakh",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from approximately 18.5 Lakh for a Mini Mart covering stock, interior, software fee, franchise fee inclusive of GST, and security deposit.",
+
       },
     },
     {
@@ -312,6 +314,7 @@ const Content = () => {
               manageable investment and build their footprint in the local
               market. The investment for a Mini Mart starts from approximately
               18.5 Lakh, making it one of the most affordable organized grocery
+
               franchise opportunities in India.
             </p>
 
@@ -620,6 +623,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The minimum investment starts from approximately 18.5 Lakh for
+
                   a Mini Mart (600&ndash;1000 sq ft), covering stock, interior,
                   software fee, franchise fee (inclusive of 18% GST), and
                   security deposit.

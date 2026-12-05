@@ -83,6 +83,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment is approximately 18.5 Lakh and above for a Mini Mart format. The final amount varies by location and store size.",
+
       },
     },
     {
@@ -275,6 +276,7 @@ const Content = () => {
               </li>
               <li>
                 Franchise investment starts from approximately 18.5 Lakh, structured
+
                 to be accessible for a range of investors rather than requiring
                 institutional-level capital.
               </li>
@@ -398,7 +400,7 @@ const Content = () => {
               <li>
                 Based on The Buyzaar Mart&apos;s standard cost structure applied in
                 comparable Uttar Pradesh cities, a Mini Mart-format FOCO investment
-                can require approximately ₹15.25 lakh to ₹25 lakh.
+                can require approximately ₹18.5 to ₹26 Lakh.
               </li>
               <li>
                 These are illustrative figures — actual costs depend on the
@@ -573,6 +575,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Approximately 18.5 Lakh and above for a Mini Mart format, varying
+
                   by location and store size.
                 </p>
               </div>

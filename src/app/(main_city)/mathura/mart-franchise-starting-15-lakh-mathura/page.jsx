@@ -8,6 +8,7 @@ export const metadata = {
   title: "Mart Franchise Starting at 18.5 Lakh in Mathura | Buyzaar Mart",
   description:
     "Explore a mart franchise starting at 18.5 Lakh in Mathura. See the Mini Mart layout, range, daily operations and support from The Buyzaar Mart. Enquire today.",
+
   keywords: [
     "mart franchise starting 18.5 lakh Mathura",
     "mart franchise in Mathura",
@@ -40,6 +41,7 @@ export const metadata = {
     title: "Mart Franchise Starting at 18.5 Lakh in Mathura | Buyzaar Mart",
     description:
       "Explore a mart franchise starting at 18.5 Lakh in Mathura. See the Mini Mart layout, range, daily operations and support from The Buyzaar Mart. Enquire today.",
+
     url: "https://www.thebuyzaarmart.com/mathura/mart-franchise-starting-15-lakh-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -48,6 +50,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise Starting at 18.5 Lakh in Mathura | Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -58,6 +61,7 @@ export const metadata = {
     title: "Mart Franchise Starting at 18.5 Lakh in Mathura | Buyzaar Mart",
     description:
       "Explore a mart franchise starting at 18.5 Lakh in Mathura. See the Mini Mart layout, range, daily operations and support from The Buyzaar Mart. Enquire today.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

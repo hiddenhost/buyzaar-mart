@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCM Model Franchise in Gorakhpur | The Buyzaar Mart",
   description:
     "Explore the FOCM model franchise in Gorakhpur from 18.5 Lakh. You own the store; The Buyzaar Mart manages operations with POS & training. Apply now!",
+
   keywords: [
     "FOCM model franchise Gorakhpur",
     "FOCM franchise Gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "FOCM Model Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Explore the FOCM model franchise in Gorakhpur from 18.5 Lakh. You own the store; The Buyzaar Mart manages operations with POS & training. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/focm-model-franchise-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "FOCM Model Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Explore the FOCM model franchise in Gorakhpur from 18.5 Lakh. You own the store; The Buyzaar Mart manages operations with POS & training. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

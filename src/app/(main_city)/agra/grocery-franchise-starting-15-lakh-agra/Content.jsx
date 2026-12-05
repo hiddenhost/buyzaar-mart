@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise Starting 18.5 Lakh Agra",
   description:
     "Grocery franchise page for Agra starting at 18.5 Lakh, covering the Mini Mart format, investment details, zero-royalty model, support, and application process.",
+
   url: "https://www.thebuyzaarmart.com/agra/grocery-franchise-starting-15-lakh-agra",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -56,6 +57,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What does the 18.5 Lakh investment get me?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Access to the Mini Mart format (600–1,000 sqft), including setup, initial inventory, and billing systems.",
@@ -64,6 +66,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "Is 18.5 Lakh the total cost, or are there additional expenses?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "It covers the core investment; rental and some operational costs are separate.",
@@ -135,11 +138,13 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Why a 18.5 Lakh Entry Point Matters for Investors
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>A lower entry investment changes who can realistically consider franchise ownership, opening the door to a much broader group of people.</li>
               <li>A 18.5 Lakh starting investment is significantly more accessible than many larger-format retail franchises.</li>
+
               <li>It allows salaried employees and first-time investors to enter organized retail without stretching their finances excessively.</li>
               <li>Lower investment also means a comparatively shorter path to recovering the initial capital.</li>
               <li>It reduces financial risk for someone testing the franchise model before considering expansion.</li>
@@ -160,6 +165,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               The Store Format Behind the 18.5 Lakh Price Point
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -175,6 +181,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Agra's lower real estate and operating costs compared to metro cities make a 18.5 Lakh entry point especially practical.</li>
+
               <li>The city's expanding residential sectors offer suitable, budget-friendly locations for a Mini Mart format.</li>
               <li>Organised grocery retail penetration remains relatively low in many Agra localities, reducing direct competition.</li>
               <li>A compact, neighborhood-focused store aligns well with Agra's growing colonies and gated communities.</li>
@@ -195,6 +202,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               What Costs Are Not Included in the 18.5 Lakh Figure
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -250,6 +258,7 @@ const Content = () => {
 
             <p>
               A compact, 18.5 Lakh-range store performs best in the right kind of locality — typically residential and walkable.
+
             </p>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -294,11 +303,13 @@ const Content = () => {
               <li>A lower investment does not eliminate the importance of choosing a strong location.</li>
               <li>Profit-sharing terms and cost deductions should be reviewed thoroughly before signing.</li>
               <li>Rental costs, which are separate from the 18.5 Lakh figure, should be factored into your overall budget.</li>
+
               <li>Confirm the exact area and format details, since investment scales slightly within the 600–1,000 sqft range.</li>
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Is a 18.5 Lakh Grocery Franchise a Good Starting Point in Agra
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -316,6 +327,7 @@ const Content = () => {
             <div className="mt-4 space-y-4">
               <div>
                 <h3 className="font-medium text-gray-900">Q1. What does the 18.5 Lakh investment get me?</h3>
+
                 <p className="mt-2">
                   Access to the Mini Mart format (600–1,000 sqft), including setup, initial inventory, and billing systems.
                 </p>
@@ -323,6 +335,7 @@ const Content = () => {
 
               <div>
                 <h3 className="font-medium text-gray-900">Q2. Is 18.5 Lakh the total cost, or are there additional expenses?</h3>
+
                 <p className="mt-2">
                   It covers the core investment; rental and some operational costs are separate.
                 </p>

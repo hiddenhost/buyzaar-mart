@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart format starts from approximately 18.5 Lakh, depending on location and size.",
+
       },
     },
     {
@@ -199,6 +200,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: approximately 600 to 1,000 sq. ft.</li>
               <li>Approximate investment: 18.5 Lakh to ₹25 lakh, depending on location, size, and store condition.</li>
+
               <li>Best suited for: residential colonies, housing societies, and neighbourhood-level markets.</li>
               <li>Product focus: daily essentials — groceries, packaged food, dairy, beverages, personal care, and household basics.</li>
               <li>The most accessible starting point for first-time entrepreneurs, homemakers, or those with a smaller commercial space.</li>
@@ -357,6 +359,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">Q1. How much investment is needed to start a grocery store?</h3>
                 <p className="mt-2">A Mini Mart format starts from approximately 18.5 Lakh, depending on location and size.</p>
+
               </div>
 
               <div>

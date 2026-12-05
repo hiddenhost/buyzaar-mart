@@ -35,6 +35,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment for a Mini Mart (600-1000 sq ft) starts at 18.5 Lakh, making it India's most affordable grocery franchise option.",
+
       },
     },
     {

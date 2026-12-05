@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Store Franchise in Kanpur | The Buyzaar Mart — Invest from 18.5 Lakh",
   description:
     "Start your own grocery store franchise in Kanpur with The Buyzaar Mart. Trusted FOCM model, 18.5 Lakh investment, full setup support, supply chain & marketing included. Apply now!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/kanpur/grocery-store-franchise-in-kanpur",
@@ -15,6 +16,7 @@ export const metadata = {
     title: "Grocery Store Franchise in Kanpur | The Buyzaar Mart — Invest from 18.5 Lakh",
     description:
       "Start your own grocery store franchise in Kanpur with The Buyzaar Mart. Trusted FOCM model, 18.5 Lakh investment, full setup support, supply chain & marketing included. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/kanpur/grocery-store-franchise-in-kanpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -33,6 +35,7 @@ export const metadata = {
     title: "Grocery Store Franchise in Kanpur | The Buyzaar Mart — Invest from 18.5 Lakh",
     description:
       "Start your own grocery store franchise in Kanpur with The Buyzaar Mart. Trusted FOCM model, 18.5 Lakh investment, full setup support, supply chain & marketing included. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

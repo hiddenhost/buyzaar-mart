@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise Investment in Gorakhpur | Buyzaar Mart",
   description:
     "Plan your grocery franchise investment in Gorakhpur with The Buyzaar Mart. Mini Mart from 18.5 Lakh, POS, training & inventory support. Apply now!",
+
   keywords: [
     "grocery franchise investment Gorakhpur",
     "grocery franchise in Gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Grocery Franchise Investment in Gorakhpur | Buyzaar Mart",
     description:
       "Plan your grocery franchise investment in Gorakhpur with The Buyzaar Mart. Mini Mart from 18.5 Lakh, POS, training & inventory support. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/grocery-franchise-investment-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Grocery Franchise Investment in Gorakhpur | Buyzaar Mart",
     description:
       "Plan your grocery franchise investment in Gorakhpur with The Buyzaar Mart. Mini Mart from 18.5 Lakh, POS, training & inventory support. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

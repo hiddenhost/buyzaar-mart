@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Branded Grocery Franchise Hapur | The Buyzaar Mart",
   description:
     "Start a branded grocery franchise in Hapur with The Buyzaar Mart. 50+ FMCG brand partners, uniform store identity, local marketing and training. Total investment from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/hapur/branded-grocery-franchise-hapur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -69,6 +70,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart typically ranges from 18.5 Lakh to ₹20 lakh in total, depending on size and location.",
+
       },
     },
     {
@@ -265,6 +267,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>For a Mini Mart of 600–1,000 sq ft, the brand states that the total investment may range from 18.5 Lakh to ₹20 lakh.</li>
+
               <li>The final total depends on store size, arrangement, location and the work needed on site. Larger formats and the FOCO model need a larger total, and the website calculator gives an estimate for your area.</li>
             </ul>
 
@@ -366,6 +369,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart typically ranges from 18.5 Lakh to ₹20 lakh in total, depending on size and location.
+
                 </p>
               </div>
 

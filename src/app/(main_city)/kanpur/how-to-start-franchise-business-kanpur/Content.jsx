@@ -35,6 +35,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment for a Mini Mart franchise in Kanpur typically starts around 18.5 Lakhs and may go higher depending on store size, setup, stock, and location requirements.",
+
       },
     },
     {

@@ -7,6 +7,7 @@ export const metadata = {
   title: "Low Investment Franchise in Faridabad | The Buyzaar Mart",
   description:
     "Start your own grocery supermarket franchise in Faridabad with The Buyzaar Mart. Low investment starting 18.5 Lakh, full brand support, POS system & supply chain. Apply now!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/faridabad/low-investment-franchise-faridabad",
@@ -15,6 +16,7 @@ export const metadata = {
     title: "Low Investment Franchise in Faridabad | The Buyzaar Mart",
     description:
       "Start your own grocery supermarket franchise in Faridabad with The Buyzaar Mart. Low investment starting 18.5 Lakh, full brand support, POS system & supply chain. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/faridabad/low-investment-franchise-faridabad",
     siteName: "The Buyzaar Mart",
     images: [
@@ -33,6 +35,7 @@ export const metadata = {
     title: "Low Investment Franchise in Faridabad | The Buyzaar Mart",
     description:
       "Start your own grocery supermarket franchise in Faridabad with The Buyzaar Mart. Low investment starting 18.5 Lakh, full brand support, POS system & supply chain. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

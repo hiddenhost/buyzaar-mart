@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Investment in Gorakhpur | The Buyzaar Mart",
   description:
     "Mart franchise investment in Gorakhpur with The Buyzaar Mart. Compare Mini, Super & Hyper Mart formats, costs from 18.5 Lakh, POS & training. Apply now!",
+
   keywords: [
     "mart franchise investment Gorakhpur",
     "mart franchise in Gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Mart Franchise Investment in Gorakhpur | The Buyzaar Mart",
     description:
       "Mart franchise investment in Gorakhpur with The Buyzaar Mart. Compare Mini, Super & Hyper Mart formats, costs from 18.5 Lakh, POS & training. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-investment-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Mart Franchise Investment in Gorakhpur | The Buyzaar Mart",
     description:
       "Mart franchise investment in Gorakhpur with The Buyzaar Mart. Compare Mini, Super & Hyper Mart formats, costs from 18.5 Lakh, POS & training. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

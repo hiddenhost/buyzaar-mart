@@ -6,6 +6,7 @@ const seoMeta = {
   title: "Grocery Franchise Opportunity Gorakhpur | The Buyzaar Mart",
   description:
     "Explore a grocery franchise opportunity in Gorakhpur with The Buyzaar Mart. Start from 18.5 Lakh with 18–20% gross margin, full setup & support. Apply now!",
+
 };
 
 const localBusinessSchema = {
@@ -66,6 +67,7 @@ const faqItems = [
     question: "What is the minimum investment?",
     answer:
       "A single unit starts from 18.5 Lakh, depending on format, area, stock and interiors.",
+
   },
   {
     question: "Do I need grocery retail experience?",
@@ -119,6 +121,7 @@ const sections = [
       "The Buyzaar Mart offers a complete grocery and supermarket franchise with Mini Mart, Super Mart and Hyper Mart formats.",
       "Partners get store setup, supply chain, POS technology, training and marketing support under one franchise agreement.",
       "The investment starts from 18.5 Lakh, and the brand indicates an effective gross margin of 18–20% on sales.",
+
       "No retail experience is needed, which makes this opportunity open to first-time business owners, professionals and investors.",
     ],
   },
@@ -302,6 +305,7 @@ const sections = [
         title: "Investment Structure",
         items: [
           "The investment starts from 18.5 Lakh for a single unit and depends on the format and area.",
+
           "It includes stock, interior, software fee, franchise fee including 18% GST and security deposit.",
           "An investment calculator on the franchise page shows the estimate for your chosen size.",
           "Rent for the premises is paid by the franchise partner.",

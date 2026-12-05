@@ -8,6 +8,7 @@ const pageTitle =
 const pageDescription =
   "Apply for The Buyzaar Mart franchise in Mathura. Grocery & supermarket business opportunity from 18.5 Lakh with FOCM model, full setup, supply chain & support.";
 
+
 const contentSections = [
   {
     title: "Why Choose Mathura for a Buyzaar Mart Franchise",
@@ -34,6 +35,7 @@ const contentSections = [
     title: "Investment Required to Open a Buyzaar Mart Franchise in Mathura",
     points: [
       "Minimum investment to start a Buyzaar Mart franchise begins from 18.5 Lakh onwards, depending on store size and format.",
+
       "Investment is broadly divided into stock, interior setup, software or POS fee, franchise fee inclusive of 18% GST, and a refundable security deposit.",
       "Store interior and shelving costs vary based on whether the outlet is a Mini Mart, Super Mart, or Hyper Mart format.",
       "Franchise fee covers brand licensing, training, and onboarding support from The Buyzaar Mart's central team.",
@@ -173,6 +175,7 @@ const faqs = [
       "What is the minimum investment to apply for a Buyzaar Mart franchise in Mathura?",
     answer:
       "The minimum investment starts from 18.5 Lakh, depending on the store format and size chosen.",
+
   },
   {
     question: "Which franchise model does Buyzaar Mart follow?",
@@ -352,6 +355,7 @@ const Content = () => {
                 <li>
                   Apply for a grocery and supermarket business opportunity in
                   Mathura with investment starting from 18.5 Lakh onwards.
+
                 </li>
                 <li>
                   Get support for property evaluation, documentation, FSSAI and

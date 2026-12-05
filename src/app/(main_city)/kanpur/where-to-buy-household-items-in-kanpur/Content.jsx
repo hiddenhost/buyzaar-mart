@@ -34,6 +34,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level format starting around 18.5 Lakh, best for compact residential pockets in Kanpur.",
+
       },
       {
         "@type": "Offer",
@@ -103,6 +104,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes, franchise options are available under FOCM and FOCO models, starting around 18.5 Lakh.",
+
       },
     },
     {
@@ -389,6 +391,7 @@ const Content = () => {
 
               <li>
                 The starting investment for a Mini Mart format begins at around 18.5 Lakh, covering important components such as the franchise fee, interior setup, POS technology, and opening inventory, making it a comparatively accessible option for entrepreneurs entering the organized retail sector for where to buy household items in Kanpur.
+
               </li>
 
 
@@ -477,6 +480,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Yes, franchise options are available under FOCM and FOCO models, starting around 18.5 Lakh for where to buy household items business in Kanpur.
+
                 </p>
               </div>
 

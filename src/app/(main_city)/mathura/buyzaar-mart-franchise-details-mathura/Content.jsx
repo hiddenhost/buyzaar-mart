@@ -251,6 +251,7 @@ const Content = () => {
               <li>
                 <span className="font-semibold">Minimum Investment:</span>{" "}
                 Starts from 18.5 Lakh onwards, scaling with store format and
+
                 carpet area.
               </li>
               <li>

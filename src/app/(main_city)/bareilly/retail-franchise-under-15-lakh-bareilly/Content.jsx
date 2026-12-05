@@ -50,9 +50,10 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "Is there a Buyzaar Mart franchise available around 18.5 Lakh?",
+
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, the Mini Mart format starts at approximately ₹15.25 lakhs entry-level investment.",
+        text: "Yes, the Mini Mart format starts at approximately 18.5s entry-level investment.",
       },
     },
     {
@@ -168,6 +169,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               What to Expect from a Retail Franchise Around 18.5 Lakh
+
             </h2>
 
             <p>
@@ -191,7 +193,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Requires 600 to 1,000 sq. ft. of retail space.</li>
-              <li>Entry-level investment starts at approximately ₹15.25 lakhs.</li>
+              <li>Entry-level investment starts at approximately 18.5s.</li>
               <li>Includes standardized store branding, shelving, and interior setup.</li>
               <li>Comes with centralized billing and inventory management systems.</li>
               <li>Backed by supplier coordination that ensures consistent product availability.</li>
@@ -286,6 +288,7 @@ const Content = () => {
 
             <p>
               A retail franchise around the 18.5 Lakh mark offers an accessible entry point into Bareilly&apos;s growing organized retail sector, combining a manageable investment with the benefits of a standardized, brand-backed business model. Buyzaar Mart&apos;s Mini Mart format is designed to suit exactly this need — compact, cost-effective, and well-matched to Bareilly&apos;s expanding residential localities. With the right location and consistent operations, this investment bracket offers a practical, lower-risk way to start a retail business with strong long-term potential.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -296,9 +299,10 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">
                   Is there a Buyzaar Mart franchise available around 18.5 Lakh?
+
                 </h3>
                 <p className="mt-2">
-                  Yes, the Mini Mart format starts at approximately ₹15.25 lakhs entry-level investment.
+                  Yes, the Mini Mart format starts at approximately 18.5s entry-level investment.
                 </p>
               </div>
 

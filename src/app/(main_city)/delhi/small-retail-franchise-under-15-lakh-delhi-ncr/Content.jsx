@@ -61,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. The Buyzaar Mart Mini Mart format starts from approximately 18.5 Lakh, staying close to that figure with a compact store size and cost-efficient location.",
+
       },
     },
     {
@@ -69,6 +70,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Around 600–1,000 sq ft, with the lower end of that range keeping costs closest to 18.5 Lakh.",
+
       },
     },
     {
@@ -109,6 +111,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. Many franchisees start with a Mini Mart under 18.5 Lakh and later expand to a Super Mart, Hyper Mart, or additional outlets.",
+
       },
     },
   ],
@@ -180,12 +183,14 @@ const Content = () => {
             <ul className="list-disc pl-5 space-y-2">
               <li>
                 A budget of 18.5 Lakh is the starting investment point for The Buyzaar Mart&apos;s Mini Mart format — not a compromise format, but the brand&apos;s structured entry-level store.
+
               </li>
               <li>
                 At this investment level, you get a fully branded, FSSAI-licensed store with POS technology, trained staff, and ongoing company support — not just a signboard and a product list.
               </li>
               <li>
                 The key to staying at or near the 18.5 Lakh mark is choosing a compact store size, a cost-efficient location, and a lean initial inventory calibrated tightly to your specific catchment.
+
               </li>
               <li>
                 This entry point is designed specifically for first-time investors, working professionals, and residents who want to start small and prove the model before scaling further.
@@ -204,6 +209,7 @@ const Content = () => {
               </li>
               <li>
                 Total investment: Starts from approximately 18.5 Lakh and typically stays in the ₹15–22 lakh range depending on exact size, location, and existing fit-out condition of the premises.
+
               </li>
               <li>
                 What&apos;s covered: Franchise fee (inclusive of 18% GST), interior setup and store assets, POS and inventory technology, opening stock, and the security deposit.
@@ -294,12 +300,14 @@ const Content = () => {
               </li>
               <li>
                 Gurgaon — residential lane-facing shops in established sectors: Lower-rent internal lanes within larger sectors, rather than premium main-road locations, help keep the total investment closer to the 18.5 Lakh mark.
+
               </li>
             </ul>
 
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Factors That Keep Your Investment Close to 18.5 Lakh
+
             </h2>
 
 
@@ -342,6 +350,7 @@ const Content = () => {
               </li>
               <li>
                 Many franchisees start with a single Mini Mart under 18.5 Lakh, build operational confidence and local trust, and later scale to a Super Mart, Hyper Mart, or additional outlets across NCR.
+
               </li>
             </ul>
 
@@ -404,6 +413,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Yes. The Buyzaar Mart Mini Mart format starts from approximately 18.5 Lakh, staying close to that figure with a compact store size and cost-efficient location.
+
                 </p>
               </div>
 
@@ -414,6 +424,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Around 600–1,000 sq ft, with the lower end of that range keeping costs closest to 18.5 Lakh.
+
                 </p>
               </div>
 
@@ -464,6 +475,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Yes. Many franchisees start with a Mini Mart under 18.5 Lakh and later expand to a Super Mart, Hyper Mart, or additional outlets.
+
                 </p>
               </div>
             </div>

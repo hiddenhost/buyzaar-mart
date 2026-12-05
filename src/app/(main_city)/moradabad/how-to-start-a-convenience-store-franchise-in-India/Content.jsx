@@ -57,6 +57,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment typically starts from approximately 18.5 Lakh for a compact Mini Mart format, with higher amounts for larger formats.",
+
       },
     },
     {
@@ -213,6 +214,7 @@ const Content = () => {
               </li>
               <li>
                 Investment often starts from around 18.5 Lakh, making the model
+
                 accessible to first-time entrepreneurs, salaried professionals,
                 and small business owners.
               </li>
@@ -287,6 +289,7 @@ const Content = () => {
               <li>
                 Total investment for a convenience store franchise in India
                 typically starts from approximately 18.5 Lakh for a compact Mini
+
                 Mart.
               </li>
               <li>
@@ -644,6 +647,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment typically starts from approximately 18.5 Lakh for a
+
                   compact Mini Mart format, with higher amounts for larger
                   formats.
                 </p>

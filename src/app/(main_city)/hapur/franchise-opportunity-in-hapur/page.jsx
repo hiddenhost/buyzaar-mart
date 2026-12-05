@@ -7,6 +7,7 @@ export const metadata = {
   title: "Franchise Opportunity in Hapur | The Buyzaar Mart",
   description:
     "Explore a franchise opportunity in Hapur with The Buyzaar Mart. Supermarket franchise with POS, supply chain and full support. Total investment from 18.5 Lakh.",
+
   keywords: [
     "franchise opportunity in Hapur",
     "franchise opportunity Hapur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Franchise Opportunity in Hapur | The Buyzaar Mart",
     description:
       "Explore a franchise opportunity in Hapur with The Buyzaar Mart. Supermarket franchise with POS, supply chain and full support. Total investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/hapur/franchise-opportunity-in-hapur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Franchise Opportunity in Hapur | The Buyzaar Mart",
     description:
       "Explore a franchise opportunity in Hapur with The Buyzaar Mart. Supermarket franchise with POS, supply chain and full support. Total investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

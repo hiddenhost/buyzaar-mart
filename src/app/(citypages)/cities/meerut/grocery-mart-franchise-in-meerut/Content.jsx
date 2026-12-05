@@ -196,6 +196,7 @@ const Content = () => {
                 </h3>
                 <p className="text-sm">
                   Average monthly sales can range from ₹6–18.5 Lakh, depending on location and store performance.
+
                 </p>
               </div>
 

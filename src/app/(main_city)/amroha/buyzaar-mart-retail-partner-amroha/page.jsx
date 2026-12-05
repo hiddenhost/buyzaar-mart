@@ -8,6 +8,7 @@ export const metadata = {
     "Buyzaar Mart Retail Partner in Amroha | Supermarket Franchise Partner",
   description:
     "Become a Buyzaar Mart retail partner in Amroha. FOCM and FOCO models, POS, training and full support. Total investment starts from 18.5 Lakh. Get a reply within 24 hours.",
+
   keywords: [
     "buyzaar mart retail partner amroha",
     "buyzaar mart retail partner",
@@ -42,6 +43,7 @@ export const metadata = {
       "Buyzaar Mart Retail Partner in Amroha | Supermarket Franchise Partner",
     description:
       "Become a Buyzaar Mart retail partner in Amroha. FOCM and FOCO models, POS, training and full support. Total investment starts from 18.5 Lakh. Get a reply within 24 hours.",
+
     url: "https://www.thebuyzaarmart.com/amroha/buyzaar-mart-retail-partner-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -61,6 +63,7 @@ export const metadata = {
       "Buyzaar Mart Retail Partner in Amroha | Supermarket Franchise Partner",
     description:
       "Become a Buyzaar Mart retail partner in Amroha. FOCM and FOCO models, POS, training and full support. Total investment starts from 18.5 Lakh. Get a reply within 24 hours.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

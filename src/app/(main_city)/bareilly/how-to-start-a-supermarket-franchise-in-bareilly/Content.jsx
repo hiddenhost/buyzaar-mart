@@ -224,6 +224,7 @@ const Content = () => {
             <p>
               The total investment for a Buyzaar Mart supermarket franchise in Bareilly typically ranges between 18.5 Lakhs to ₹80 lakhs, depending on store size, location, and the extent of interior work required.
 
+
               This is an indicative range — the exact figure should be confirmed directly with the Buyzaar Mart franchise team based on your specific store format and city location.
 
               Setting up a supermarket franchise involves several categories of investment that should be planned for in advance.

@@ -38,6 +38,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment for a Buyzaar Mart franchise starts at 18.5 Lakh. This includes brand licensing, store setup support, POS system integration, and initial supply chain setup. Franchisees are responsible for securing and paying rent for their store location, for which the company provides location selection guidance.",
+
       },
     },
     {
@@ -264,6 +265,7 @@ const Content = () => {
 
             <p>
               The Buyzaar Mart franchise package, starting at 18.5 Lakh, is
+
               designed to give franchisees a complete, ready-to-operate business:
             </p>
 
@@ -389,6 +391,7 @@ const Content = () => {
             <p>
               Starting a grocery or supermarket retail franchise in Delhi-NCR
               with The Buyzaar Mart requires a minimum investment of 18.5 Lakh.
+
               This is significantly lower than independent supermarket setups,
               which can require ₹30 to ₹60 Lakh when factoring in branding,
               technology, and supply chain infrastructure.
@@ -539,6 +542,7 @@ const Content = () => {
                   </h3>
                   <p className="mt-2">
                     The minimum investment starts from 18.5 Lakh and includes store setup,
+
                     branding, POS integration, and initial operational support. The
                     franchisee is responsible for arranging the retail space.
                   </p>

@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment typically starts from approximately 18.5 Lakh for the Mini Mart format, with higher amounts for larger formats.",
+
       },
     },
     {
@@ -282,6 +283,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart Mini Mart format starts from approximately
                 18.5 Lakh.
+
               </li>
               <li>
                 This entry point makes the category accessible to a broader
@@ -660,6 +662,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment typically starts from approximately 18.5 Lakh for
+
                   the Mini Mart format, with higher amounts for larger formats.
                 </p>
               </div>

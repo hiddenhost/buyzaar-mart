@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "FOCO Franchise Opportunity in Gorakhpur | The Buyzaar Mart",
   description:
     "Explore the FOCO franchise opportunity in Gorakhpur from 18.5 Lakh. Own the store while The Buyzaar Mart operates it with staff, POS billing, inventory, and supply support.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/foco-franchise-opportunity-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "FOCO Mini Mart",
         description:
           "A Franchise Owned, Company Operated Mini Mart format for Gorakhpur residential catchments, generally requiring 600 to 1,000 sq. ft. and starting from 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -83,6 +85,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+
       },
     },
     {
@@ -173,6 +176,7 @@ const Content = () => {
               <li>
                 <span className="font-semibold">Entry investment:</span> Starting
                 from 18.5 Lakh, with a Mini Mart generally in the ₹15–22 Lakh range
+
                 depending on size, location, and premises condition.
               </li>
               <li>
@@ -612,6 +616,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from 18.5 Lakh, and a Mini Mart generally goes up to
+
                   ₹22 Lakh.
                 </p>
               </div>
@@ -677,6 +682,7 @@ const Content = () => {
                 </li>
                 <li>
                   Investment begins from approximately 18.5 Lakh, subject to the
+
                   selected format, premises, location assessment, and final
                   agreement terms.
                 </li>

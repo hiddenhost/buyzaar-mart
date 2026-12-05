@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Opportunity Hapur | Buyzaar Mart FOCM & FOCO",
   description:
     "Explore a mart franchise opportunity in Hapur with The Buyzaar Mart. FOCM and FOCO models, Mini, Super and Hyper Mart formats, total investment from 18.5 Lakh. Apply today.",
+
   url: "https://www.thebuyzaarmart.com/hapur/mart-franchise-opportunity-hapur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -61,6 +62,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from 18.5 Lakh total, depending on model, format and area. Use the website calculator for an estimate.",
+
       },
     },
     {
@@ -288,6 +290,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Buyzaar Mart franchises are available with a total investment starting from 18.5 Lakh. The final total depends on your model, store format and area, and larger formats naturally need a larger total.</li>
+
               <li>The investment calculator on the website estimates your total for your chosen format and area, and the franchise team confirms the current figure during consultation, so you can plan with clarity.</li>
             </ul>
 
@@ -379,6 +382,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from 18.5 Lakh total, depending on model, format and area. Use the website calculator for an estimate.
+
                 </p>
               </div>
 

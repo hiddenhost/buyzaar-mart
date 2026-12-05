@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart Convenience Store",
         description:
           "A compact convenience store franchise format spanning approximately 600 to 1,000 square feet, with total investment typically starting from around 18.5 Lakh.",
+
       },
     ],
   },
@@ -47,6 +48,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart format typically costs between approximately 18.5 Lakh and ₹22 lakh, depending on store size, location, and fit-out condition.",
+
       },
     },
     {
@@ -272,6 +274,7 @@ const Content = () => {
               </li>
               <li>
                 Total investment typically starts from around 18.5 Lakh.
+
               </li>
               <li>
                 The investment can extend up to roughly ₹22 lakh.
@@ -607,6 +610,7 @@ const Content = () => {
                 <p className="mt-2">
                   The Mini Mart format typically costs between approximately
                   18.5 Lakh and ₹22 lakh, depending on store size, location, and
+
                   fit-out condition.
                 </p>
               </div>

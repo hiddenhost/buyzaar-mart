@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart format typically starts from 18.5 Lakh to ₹20 lakh, depending on store size and location.",
+
       },
     },
     {
@@ -536,6 +537,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 A Mini Mart franchise typically starts from 18.5 Lakh to ₹20
+
                 lakh.
               </li>
               <li>
@@ -784,6 +786,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart format typically starts from 18.5 Lakh to ₹20
+
                   lakh, depending on store size and location.
                 </p>
               </div>

@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart Franchise Rampur | Supermarket Franchise",
   description:
     "Start a Buyzaar Mart franchise in Rampur with managed supply chain, POS billing and launch support. Total investment from 18.5 Lakh. Call +91 9217991727.",
+
   keywords: [
     "buyzaar mart franchise rampur",
     "the buyzaar mart franchise",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Rampur | Supermarket Franchise",
     description:
       "Start a Buyzaar Mart franchise in Rampur with managed supply chain, POS billing and launch support. Total investment from 18.5 Lakh. Call +91 9217991727.",
+
     url: "https://www.thebuyzaarmart.com/rampur/buyzaar-mart-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Rampur | Supermarket Franchise",
     description:
       "Start a Buyzaar Mart franchise in Rampur with managed supply chain, POS billing and launch support. Total investment from 18.5 Lakh. Call +91 9217991727.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

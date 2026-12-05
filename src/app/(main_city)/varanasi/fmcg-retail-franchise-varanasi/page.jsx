@@ -7,6 +7,7 @@ export const metadata = {
   title: "FMCG Retail Franchise in Varanasi | Price & Investment Details",
   description:
     "Start an FMCG retail franchise in Varanasi with The Buyzaar Mart. Check store formats (Mini Mart 18.5 Lakh onwards), total investment price, and how to apply.",
+
   keywords: [
     "FMCG retail franchise Varanasi",
     "Buyzaar Mart Varanasi",
@@ -36,6 +37,7 @@ export const metadata = {
     title: "FMCG Retail Franchise in Varanasi | Price & Investment Details",
     description:
       "Start an FMCG retail franchise in Varanasi with The Buyzaar Mart. Check store formats (Mini Mart 18.5 Lakh onwards), total investment price, and how to apply.",
+
     url: "https://www.thebuyzaarmart.com/varanasi/fmcg-retail-franchise-varanasi",
     siteName: "The Buyzaar Mart",
     images: [
@@ -54,6 +56,7 @@ export const metadata = {
     title: "FMCG Retail Franchise in Varanasi | Price & Investment Details",
     description:
       "Start an FMCG retail franchise in Varanasi with The Buyzaar Mart. Check store formats (Mini Mart 18.5 Lakh onwards), total investment price, and how to apply.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

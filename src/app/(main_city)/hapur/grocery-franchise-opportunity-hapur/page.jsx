@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise Opportunity in Hapur | Buyzaar Mart",
   description:
     "Explore a grocery franchise opportunity in Hapur with The Buyzaar Mart. Wide range, POS billing, supply chain and full support. Total investment from 18.5 Lakh.",
+
   keywords: [
     "grocery franchise opportunity Hapur",
     "grocery franchise Hapur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Grocery Franchise Opportunity in Hapur | Buyzaar Mart",
     description:
       "Explore a grocery franchise opportunity in Hapur with The Buyzaar Mart. Wide range, POS billing, supply chain and full support. Total investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/hapur/grocery-franchise-opportunity-hapur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Grocery Franchise Opportunity in Hapur | Buyzaar Mart",
     description:
       "Explore a grocery franchise opportunity in Hapur with The Buyzaar Mart. Wide range, POS billing, supply chain and full support. Total investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

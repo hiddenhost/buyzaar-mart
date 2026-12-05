@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCM Franchise in Prayagraj | The Buyzaar Mart",
   description:
     "Looking for an FOCM franchise in Prayagraj? The Buyzaar Mart offers a company-managed grocery franchise starting at 18.5 Lakh with full setup & support. Apply now!",
+
   keywords: [
     "FOCM franchise Prayagraj",
     "Buyzaar Mart franchise",
@@ -27,6 +28,7 @@ export const metadata = {
     title: "FOCM Franchise in Prayagraj | The Buyzaar Mart",
     description:
       "Looking for an FOCM franchise in Prayagraj? The Buyzaar Mart offers a company-managed grocery franchise starting at 18.5 Lakh with full setup & support. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/prayagraj/focm-franchise-prayagraj",
     siteName: "The Buyzaar Mart",
     images: [
@@ -45,6 +47,7 @@ export const metadata = {
     title: "FOCM Franchise in Prayagraj | The Buyzaar Mart",
     description:
       "Looking for an FOCM franchise in Prayagraj? The Buyzaar Mart offers a company-managed grocery franchise starting at 18.5 Lakh with full setup & support. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

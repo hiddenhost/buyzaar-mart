@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "How to Apply for Buyzaar Mart Franchise in Gorakhpur",
   description:
     "Learn how to apply for a Buyzaar Mart franchise in Gorakhpur. Step-by-step process, FOCM and FOCO models, documents, support, and investment from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/how-to-apply-for-buyzaar-mart-franchise-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -75,6 +76,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh, depending on store size and format.",
+
       },
     },
     {
@@ -164,6 +166,7 @@ const Content = () => {
                 The Buyzaar Mart is a grocery and supermarket franchise brand
                 with the promise &quot;Your Friendly Neighborhood Store&quot;,
                 and investment starts from 18.5 Lakh.
+
               </li>
               <li>
                 Gorakhpur is a busy city of eastern Uttar Pradesh with a large
@@ -192,6 +195,7 @@ const Content = () => {
               <li>
                 Fix the amount you are comfortable investing, keeping in mind
                 that the franchise starts from 18.5 Lakh.
+
               </li>
               <li>
                 Remember that the total depends on store format and area, and
@@ -792,6 +796,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh, depending on store size and
+
                   format.
                 </p>
               </div>

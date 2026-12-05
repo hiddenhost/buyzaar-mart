@@ -7,6 +7,7 @@ export const metadata = {
   title: "Best Franchise to Open in Hapur | The Buyzaar Mart",
   description:
     "Looking for the best franchise to open in Hapur? The Buyzaar Mart offers a supermarket franchise with full support. Total investment from 18.5 Lakh. Apply now.",
+
   keywords: [
     "best franchise to open in Hapur",
     "best franchise in Hapur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Best Franchise to Open in Hapur | The Buyzaar Mart",
     description:
       "Looking for the best franchise to open in Hapur? The Buyzaar Mart offers a supermarket franchise with full support. Total investment from 18.5 Lakh. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/hapur/best-franchise-to-open-in-hapur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Best Franchise to Open in Hapur | The Buyzaar Mart",
     description:
       "Looking for the best franchise to open in Hapur? The Buyzaar Mart offers a supermarket franchise with full support. Total investment from 18.5 Lakh. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

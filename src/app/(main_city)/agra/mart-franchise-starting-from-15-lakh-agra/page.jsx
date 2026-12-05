@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Starting From 18.5 Lakh in Agra | Buyzaar Mart",
   description:
     "Start a branded mart franchise in Agra with investment beginning at 18.5 Lakh. Explore Buyzaar Mart's Mini Mart format, costs, and application process.",
+
   keywords: [
     "mart franchise 18.5 lakh Agra",
     "low investment franchise Agra",
@@ -27,6 +28,7 @@ export const metadata = {
     title: "Mart Franchise Starting From 18.5 Lakh in Agra | Buyzaar Mart",
     description:
       "Start a branded mart franchise in Agra with investment beginning at 18.5 Lakh. Explore Buyzaar Mart's Mini Mart format, costs, and application process.",
+
     url: "https://www.thebuyzaarmart.com/agra/mart-franchise-starting-from-15-lakh-agra",
     siteName: "The Buyzaar Mart",
     images: [
@@ -35,6 +37,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise Starting From 18.5 Lakh in Agra | Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -45,6 +48,7 @@ export const metadata = {
     title: "Mart Franchise Starting From 18.5 Lakh in Agra | Buyzaar Mart",
     description:
       "Start a branded mart franchise in Agra with investment beginning at 18.5 Lakh. Explore Buyzaar Mart's Mini Mart format, costs, and application process.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart Franchise",
         description:
           "A compact neighborhood grocery store format spread across approximately 600 to 1,000 square feet, with investment typically starting from around 18.5 Lakh.",
+
       },
     ],
   },
@@ -47,6 +48,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The total investment typically ranges from approximately 18.5 Lakh to ₹22 lakh, depending on store size, location, and fit-out condition.",
+
       },
     },
     {
@@ -268,6 +270,7 @@ const Content = () => {
               <li>
                 The total investment for a Mini Mart franchise in Moradabad
                 typically starts from approximately 18.5 Lakh.
+
               </li>
               <li>
                 The investment can extend up to around ₹22 lakh depending on

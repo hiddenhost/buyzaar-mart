@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise Business Opportunity Mathura | Buyzaar",
   description:
     "Start a grocery franchise business in Mathura with The Buyzaar Mart. Invest from 18.5 Lakh, earn an 18-20% margin with POS, supply chain and full support. Apply.",
+
   keywords: [
     "grocery franchise business opportunity Mathura",
     "grocery franchise Mathura",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Grocery Franchise Business Opportunity Mathura | Buyzaar",
     description:
       "Start a grocery franchise business in Mathura with The Buyzaar Mart. Invest from 18.5 Lakh, earn an 18-20% margin with POS, supply chain and full support. Apply.",
+
     url: "https://www.thebuyzaarmart.com/mathura/grocery-franchise-business-opportunity-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Grocery Franchise Business Opportunity Mathura | Buyzaar",
     description:
       "Start a grocery franchise business in Mathura with The Buyzaar Mart. Invest from 18.5 Lakh, earn an 18-20% margin with POS, supply chain and full support. Apply.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Household Store Franchise in Kanpur - The Buyzaar Mart",
   description:
     "Household store franchise in Kanpur with The Buyzaar Mart. Start a supermarket and household goods store with 18.5 Lakh investment under the FOCM model, with inventory assurance, setup support, and hyper-local marketing.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/household-store-franchise-in-kanpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise starts from 18.5 Lakh. The total investment varies depending on the store format, such as the Mini Mart, Super Mart, or Hyper Mart.",
+
       },
     },
     {
@@ -129,6 +131,7 @@ const Content = () => {
               aggressively across North India, offers exactly that &mdash; a
               proven supermarket and household goods franchise model starting
               from just 18.5 Lakh. Whether you are a first-time entrepreneur, a
+
               retired professional, or someone looking for a side business with
               real income potential, The Buyzaar Mart franchise is built for
               people like you.
@@ -380,6 +383,7 @@ const Content = () => {
             <p>
               One of the biggest advantages of The Buyzaar Mart franchise is its
               relatively low entry point. Starting from 18.5 Lakh, this makes it
+
               one of the most accessible organised retail franchise
               opportunities in Uttar Pradesh.
             </p>
@@ -547,6 +551,7 @@ const Content = () => {
                 Mart franchise in Kanpur?
               </strong>{" "}
               The franchise starts from 18.5 Lakh. The total investment varies
+
               depending on the store format, such as the Mini Mart.
             </p>
 

@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "The Buyzaar Mart - How to Start a Mart Franchise in Lucknow",
   description:
     "Learn how to start a mart franchise in Lucknow with The Buyzaar Mart. Explore FOCM and FOCO models, Mini Mart, Super Mart, and Hyper Mart formats, investment from 18.5 Lakh, and full company support.",
+
   url: "https://www.thebuyzaarmart.com/lucknow/how-to-start-a-mart-franchise-in-lucknow",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "You can start a Buyzaar Mart franchise from 18.5 Lakh onwards, depending on the store format and location. The FOCO model requires a higher investment because of the larger store size and longer tenure.",
+
       },
     },
     {
@@ -446,6 +448,7 @@ const Content = () => {
               its affordability. Unlike larger retail concepts that may require
               much bigger capital outlays, Buyzaar Mart allows entry from as low
               as 18.5 Lakh, making it an accessible organised retail franchise
+
               opportunity in Lucknow.
             </p>
 
@@ -607,6 +610,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   You can start a Buyzaar Mart franchise from 18.5 Lakh onwards,
+
                   depending on the store format and location. The FOCO model
                   requires a higher investment due to larger store size and
                   longer tenure.

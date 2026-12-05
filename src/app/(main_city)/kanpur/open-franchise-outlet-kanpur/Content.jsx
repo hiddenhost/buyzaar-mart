@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Open a Franchise Outlet in Kanpur — The Buyzaar Mart",
   description:
     "Open a franchise outlet in Kanpur with The Buyzaar Mart. Explore Mini Mart, Super Mart, and Hyper Mart formats, investment from 18.5 Lakh, FOCM and FOCO models, and full brand support.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/open-franchise-outlet-kanpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh for a Mini Mart. The total investment depends on the store format, size, and whether you choose the FOCM or FOCO model.",
+
       },
     },
     {
@@ -426,6 +428,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh for a Mini Mart. The total
+
                   depends on the format, store size, and whether you choose the
                   FOCM or FOCO model.
                 </p>

@@ -155,6 +155,7 @@ const Content = () => {
 
             <p>
               With investment starting from around 18.5 Lakh, a franchise structure designed
+
               for first-time investors, and a brand philosophy rooted in community,
               transparency, and value, The Buyzaar Mart presents a strong franchise business
               opportunity in Lucknow.
@@ -349,6 +350,7 @@ const Content = () => {
               The Mini Mart is the entry-level format, suitable for smaller residential
               locations, colony lanes, or housing society markets. It is ideal for investors
               starting with approximately 18.5 Lakh to ₹25 lakh and generally fits spaces of
+
               around 600 to 1000 square feet.
             </p>
 
@@ -594,6 +596,7 @@ const Content = () => {
                 The Buyzaar Mart gives you the opportunity to become that store in your own
                 locality. With a proven brand, an investor-friendly model, operational
                 support, and investment starting from around 18.5 Lakh, this is a practical
+
                 path toward building a business asset and a local legacy.
               </p>
 

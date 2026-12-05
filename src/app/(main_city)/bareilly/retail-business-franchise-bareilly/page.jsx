@@ -8,6 +8,7 @@ export const metadata = {
     "Retail Business Franchise in Bareilly – The Buyzaar Mart | Start Mini Mart from 18.5 Lakh",
   description:
     "Start a retail business franchise in Bareilly with The Buyzaar Mart. Full Mini Mart investment breakdown, FOCM model, 18–20% gross margins & 50+ FMCG brands. Apply now from 18.5 Lakh!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/bareilly/retail-business-franchise-in-bareilly",
@@ -17,6 +18,7 @@ export const metadata = {
       "Retail Business Franchise in Bareilly – The Buyzaar Mart | Start Mini Mart from 18.5 Lakh",
     description:
       "Start a retail business franchise in Bareilly with The Buyzaar Mart. Full Mini Mart investment breakdown, FOCM model, 18–20% gross margins & 50+ FMCG brands. Apply now from 18.5 Lakh!",
+
     url:
       "https://www.thebuyzaarmart.com/bareilly/retail-business-franchise-in-bareilly",
     siteName: "The Buyzaar Mart",
@@ -26,6 +28,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Retail Business Franchise in Bareilly – The Buyzaar Mart | Start Mini Mart from 18.5 Lakh",
+
       },
     ],
     locale: "en_IN",
@@ -37,6 +40,7 @@ export const metadata = {
       "Retail Business Franchise in Bareilly – The Buyzaar Mart | Start Mini Mart from 18.5 Lakh",
     description:
       "Start a retail business franchise in Bareilly with The Buyzaar Mart. Full Mini Mart investment breakdown, FOCM model, 18–20% gross margins & 50+ FMCG brands. Apply now from 18.5 Lakh!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

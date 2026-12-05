@@ -7,6 +7,7 @@ export const metadata = {
   title: "Franchise Business Investment in Mathura | The Buyzaar Mart",
   description:
     "Start a franchise business investment in Mathura with The Buyzaar Mart. Proven grocery retail model from 18.5 Lakh, FOCM and FOCO options, and full business support.",
+
   keywords: [
     "franchise business investment Mathura",
     "franchise business opportunity Mathura",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Franchise Business Investment in Mathura | The Buyzaar Mart",
     description:
       "Start a franchise business investment in Mathura with The Buyzaar Mart. Proven grocery retail model from 18.5 Lakh, FOCM and FOCO options, and full business support.",
+
     url: "https://www.thebuyzaarmart.com/mathura/franchise-business-investment-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "Franchise Business Investment in Mathura | The Buyzaar Mart",
     description:
       "Start a franchise business investment in Mathura with The Buyzaar Mart. Proven grocery retail model from 18.5 Lakh, FOCM and FOCO options, and full business support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

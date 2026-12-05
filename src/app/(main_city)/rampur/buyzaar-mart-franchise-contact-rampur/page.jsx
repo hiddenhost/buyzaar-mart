@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart Franchise Contact Rampur | Apply Now",
   description:
     "Contact the Buyzaar Mart franchise team for Rampur. Call +91 9217991727, email or apply online. Total investment from 18.5 Lakh with full support.",
+
   keywords: [
     "buyzaar mart franchise contact rampur",
     "buyzaar mart franchise rampur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Contact Rampur | Apply Now",
     description:
       "Contact the Buyzaar Mart franchise team for Rampur. Call +91 9217991727, email or apply online. Total investment from 18.5 Lakh with full support.",
+
     url: "https://www.thebuyzaarmart.com/rampur/buyzaar-mart-franchise-contact-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Contact Rampur | Apply Now",
     description:
       "Contact the Buyzaar Mart franchise team for Rampur. Call +91 9217991727, email or apply online. Total investment from 18.5 Lakh with full support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

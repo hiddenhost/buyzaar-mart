@@ -8,6 +8,7 @@ export const metadata = {
   title: "Grocery Franchise from 18.5 Lakh in Rampur | The Buyzaar Mart",
   description:
     "Start a grocery franchise in Rampur from 18.5 Lakh with The Buyzaar Mart. Full setup, POS, supply chain, training and marketing support. Apply today.",
+
   keywords: [
     "grocery franchise rampur",
     "grocery franchise starting from 18.5 lakh",
@@ -40,6 +41,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Rampur | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Rampur from 18.5 Lakh with The Buyzaar Mart. Full setup, POS, supply chain, training and marketing support. Apply today.",
+
     url: "https://www.thebuyzaarmart.com/rampur/grocery-franchise-starting-from-15-lakh-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -48,6 +50,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Grocery Franchise from 18.5 Lakh in Rampur | The Buyzaar Mart",
+
       },
     ],
     locale: "en_IN",
@@ -58,6 +61,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Rampur | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Rampur from 18.5 Lakh with The Buyzaar Mart. Full setup, POS, supply chain, training and marketing support. Apply today.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

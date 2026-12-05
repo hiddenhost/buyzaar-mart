@@ -7,6 +7,7 @@ export const metadata = {
   title: "How to Open Retail Store Franchise in Gorakhpur | Buyzaar Mart",
   description:
     "Learn how to open a retail store franchise in Gorakhpur with The Buyzaar Mart. Cost from 18.5 Lakh, licences, funding, agreement checks and setup steps.",
+
   keywords: [
     "how to open a retail store franchise in gorakhpur",
     "retail store franchise in gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "How to Open Retail Store Franchise in Gorakhpur | Buyzaar Mart",
     description:
       "Learn how to open a retail store franchise in Gorakhpur with The Buyzaar Mart. Cost from 18.5 Lakh, licences, funding, agreement checks and setup steps.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/how-to-open-a-retail-store-franchise-in-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "How to Open Retail Store Franchise in Gorakhpur | Buyzaar Mart",
     description:
       "Learn how to open a retail store franchise in Gorakhpur with The Buyzaar Mart. Cost from 18.5 Lakh, licences, funding, agreement checks and setup steps.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

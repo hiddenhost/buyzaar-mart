@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.",
+
       },
     },
     {
@@ -254,6 +255,7 @@ const Content = () => {
               </li>
               <li>
                 Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹22 lakh
+
               </li>
               <li>
                 Best fit in Gurgaon: Housing society retail units across Dwarka Expressway sectors, inner colony lanes in Palam Vihar and South City, DLF Phase society market units, Sushant Lok inner residential shops, and Sector 56–58 colony-facing commercial spaces
@@ -429,6 +431,7 @@ const Content = () => {
                 <ul >
                   <li>
                     A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.
+
                   </li>
                 </ul>
               </div>

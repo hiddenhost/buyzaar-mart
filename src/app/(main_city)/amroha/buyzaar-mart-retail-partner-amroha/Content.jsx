@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart Retail Partner in Amroha",
   description:
     "Become a Buyzaar Mart retail partner in Amroha. FOCM and FOCO models, POS, training and full support. Total investment starts from 18.5 Lakh. Get a reply within 24 hours.",
+
   url: "https://www.thebuyzaarmart.com/amroha/buyzaar-mart-retail-partner-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -68,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from a total of 18.5 Lakh, depending on the store format and area.",
+
       },
     },
     {
@@ -319,6 +321,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart supermarket franchise starts from a total
                 investment of 18.5 Lakh, and the final amount depends on the
+
                 store format and the area you choose for your Amroha outlet.
               </li>
               <li>
@@ -619,6 +622,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, depending on the store
+
                   format and area.
                 </p>
               </div>

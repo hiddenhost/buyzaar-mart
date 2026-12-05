@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Convenience Store Franchise in Greater Noida | The Buyzaar Mart FOCM Model",
   description:
     "Explore The Buyzaar Mart convenience store franchise in Greater Noida with a structured FOCM model, low entry investment from 18.5 Lakh, store setup support, supply chain systems, and ongoing operational assistance.",
+
   url: "https://www.thebuyzaarmart.com/greaternoida/convenience-store-franchise-greater-noida",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh and generally covers store setup, initial stock, and franchise onboarding. The exact amount depends on the chosen store format such as Mini Mart, Super Mart, or Hyper Mart.",
+
       },
     },
     {
@@ -133,6 +135,7 @@ const Content = () => {
 
             <p>
               With entry investment starting from around 18.5 Lakh, the brand is
+
               positioned for local entrepreneurs, business owners, and first-time
               investors across Uttar Pradesh and NCR who want to participate in
               India&apos;s organized retail growth story.
@@ -350,6 +353,7 @@ const Content = () => {
 
             <p>
               With investment starting from around 18.5 Lakh, the franchise is
+
               positioned as more accessible than many large organized retail
               formats that demand significantly higher capital.
             </p>
@@ -518,6 +522,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh and generally
+
                   covers store setup, initial stock, and franchise onboarding
                   costs. The final requirement depends on the store format, such
                   as Mini Mart, Super Mart, or Hyper Mart.

@@ -83,6 +83,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The investment is approximately 18.5 Lakh and above for a Mini Mart, varying by location and store size.",
+
       },
     },
     {
@@ -384,7 +385,7 @@ const Content = () => {
               <li>
                 Based on The Buyzaar Mart&apos;s standard cost structure applied in
                 comparable Uttar Pradesh cities, a Mini Mart-format FOCM investment
-                can require approximately ₹15.25 lakh to ₹25 lakh.
+                can require approximately ₹18.5 to ₹26 Lakh.
               </li>
               <li>
                 These figures are illustrative because actual costs depend on the
@@ -553,6 +554,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Approximately 18.5 Lakh and above for a Mini Mart, varying by
+
                   location and store size.
                 </p>
               </div>

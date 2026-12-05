@@ -227,6 +227,7 @@ const Content = () => {
               interior fit-outs, technology infrastructure, initial inventory,
               and working capital. Depending on store size, investment in Delhi
               can range from 18.5 Lakhs for compact convenience stores to over ₹1
+
               Crore for massive hypermarkets.
             </p>
 

@@ -343,6 +343,7 @@ const Content = () => {
                 </h3>
                 <p className="text-sm">
                   Investment ranges from 18.5 Lakhs for Mini Mart to ₹75+ lakhs for Hyper Mart. The most popular Super Mart format requires ₹42-50 lakhs covering complete setup, initial inventory, training, and technology systems.
+
                 </p>
               </div>
 
@@ -388,6 +389,7 @@ const Content = () => {
                 </h3>
                 <p className="text-sm">
                   We combine affordable entry points (starting 18.5 Lakhs), proven systems tested across 50+ locations, comprehensive end-to-end support, advanced technology integration, and genuine partnership approach. Plus, we offer unlimited ongoing training—not just initial setup assistance.
+
                 </p>
               </div>
             </div>

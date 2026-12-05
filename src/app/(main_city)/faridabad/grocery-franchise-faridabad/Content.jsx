@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise in Faridabad - The Buyzaar Mart",
   description:
     "Own a grocery franchise in Faridabad with The Buyzaar Mart from 18.5 Lakh. Explore FOCM and FOCO models, store setup, POS, supply chain, marketing support, and launch assistance.",
+
   url: "https://www.thebuyzaarmart.com/faridabad/grocery-franchise-faridabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise starts at 18.5 Lakh, covering store setup, branding, POS, inventory, training, and launch marketing support.",
+
       },
     },
     {
@@ -145,6 +147,7 @@ const Content = () => {
 
             <p>
               With a franchise starting at just 18.5 Lakh, two flexible
+
               franchise models — FOCM and FOCO — and comprehensive end-to-end
               support, The Buyzaar Mart is one of the most complete and
               accessible grocery franchise opportunities available in Faridabad
@@ -597,6 +600,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The franchise starts at 18.5 Lakh, covering store setup,
+
                   branding, POS, inventory, training, and launch marketing
                   support.
                 </p>

@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise for Working Professionals in Gurugram | Buyzaar Mart",
   description:
     "Own a grocery franchise in Gurugram as a working professional. Buyzaar Mart's FOCM model handles daily operations. Investment from 18.5 Lakh. Apply now!",
+
   keywords: [
     "grocery franchise for working professionals Gurugram",
     "Buyzaar Mart Gurugram",
@@ -27,6 +28,7 @@ export const metadata = {
     title: "Grocery Franchise for Working Professionals in Gurugram | Buyzaar Mart",
     description:
       "Own a grocery franchise in Gurugram as a working professional. Buyzaar Mart's FOCM model handles daily operations. Investment from 18.5 Lakh. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/gurgaon/grocery-franchise-for-working-professional-gurugram",
     siteName: "The Buyzaar Mart",
     images: [
@@ -45,6 +47,7 @@ export const metadata = {
     title: "Grocery Franchise for Working Professionals in Gurugram | Buyzaar Mart",
     description:
       "Own a grocery franchise in Gurugram as a working professional. Buyzaar Mart's FOCM model handles daily operations. Investment from 18.5 Lakh. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

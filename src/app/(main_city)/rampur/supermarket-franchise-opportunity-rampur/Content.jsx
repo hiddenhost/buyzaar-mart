@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "Supermarket Franchise Opportunity in Rampur | The Buyzaar Mart",
   description:
     "Start a supermarket franchise in Rampur with The Buyzaar Mart from 18.5 Lakh total investment. FOCM and FOCO models, POS, training, supply chain and full support. Apply today.",
+
   url: "https://www.thebuyzaarmart.com/rampur/supermarket-franchise-opportunity-rampur",
   telephone: "+919217991727",
   address: {
@@ -60,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from a total of 18.5 Lakh, and the final figure depends on the store format and area you select.",
+
       },
     },
     {
@@ -233,6 +235,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Buyzaar Mart supermarket franchise starts from a total investment of 18.5 Lakh, with the final amount depending on the store format and the area you choose for your Rampur outlet.
+
               </li>
               <li>
                 The total covers stock, interior setup, software, the franchise fee including GST and the security deposit, so you can plan your capital with a clear overall picture instead of surprise costs later.
@@ -471,6 +474,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, and the final figure depends on the store format and area you select.
+
                 </p>
               </div>
 
@@ -552,6 +556,7 @@ const Content = () => {
               <ul className="mb-4 list-disc space-y-2 pl-6 text-gray-800">
                 <li>
                   The Buyzaar Mart offers a supermarket franchise opportunity in Rampur, starting from 18.5 Lakh total investment.
+
                 </li>
                 <li>
                   Choose FOCM or FOCO, with POS, training, supply chain and full launch support.

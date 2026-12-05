@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart Franchise Apply in Rampur | Apply Now",
   description:
     "Apply for a Buyzaar Mart franchise in Rampur. Know the documents, application steps and support. Total investment from 18.5 Lakh. Submit your inquiry today.",
+
   keywords: [
     "Buyzaar Mart franchise apply Rampur",
     "apply for Buyzaar Mart franchise",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Apply in Rampur | Apply Now",
     description:
       "Apply for a Buyzaar Mart franchise in Rampur. Know the documents, application steps and support. Total investment from 18.5 Lakh. Submit your inquiry today.",
+
     url: "https://www.thebuyzaarmart.com/rampur/buyzaar-mart-franchise-apply-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Apply in Rampur | Apply Now",
     description:
       "Apply for a Buyzaar Mart franchise in Rampur. Know the documents, application steps and support. Total investment from 18.5 Lakh. Submit your inquiry today.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

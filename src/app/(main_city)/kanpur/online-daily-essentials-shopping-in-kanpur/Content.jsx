@@ -99,6 +99,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes, franchise opportunities are open under FOCM and FOCO models starting around 18.5 Lakh.",
+
       },
     },
     {
@@ -372,6 +373,7 @@ const Content = () => {
 
               <li>
                 Starting investment begins around 18.5 Lakh for a Mini Mart format,
+
                 covering franchise fee, interiors, POS technology, and opening stock.
               </li>
 
@@ -443,6 +445,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Yes, franchise opportunities are open under FOCM and FOCO models starting around 18.5 Lakh.
+
                 </p>
               </div>
 

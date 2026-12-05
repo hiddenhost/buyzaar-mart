@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "How to Open a Mart Franchise in Rampur | Buyzaar Mart",
   description:
     "Learn how to open a mart franchise in Rampur with Buyzaar Mart: models, space, steps, documents and total investment from 18.5 Lakh. Call +91 9217991727.",
+
   url: "https://www.thebuyzaarmart.com/rampur/how-to-open-mart-franchise-in-rampur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -75,6 +76,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "FOCM starts from 18.5 Lakh, and an illustrative 2,000 sq ft FOCO store is about ₹61.5 lakh, so confirm your exact figure.",
+
       },
     },
     {
@@ -275,6 +277,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Buyzaar Mart FOCM franchise starts from a total investment of 18.5 Lakh, and the FAQ page mentions roughly ₹15–20 lakh for a Mini Mart of 600–1000 sq ft.
+
               </li>
               <li>
                 The final figure depends on store size, layout, location and the work required at the premises.
@@ -720,6 +723,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   FOCM starts from 18.5 Lakh, and an illustrative 2,000 sq ft FOCO store is about ₹61.5 lakh, so confirm your exact figure.
+
                 </p>
               </div>
 

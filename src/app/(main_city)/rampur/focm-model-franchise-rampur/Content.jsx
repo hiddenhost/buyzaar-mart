@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart (600–1,000 sq ft)",
         description:
           "Compact entry format with a total investment typically between 18.5 Lakh and ₹20 lakh, covering personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits.",
+
       },
       {
         "@type": "Offer",
@@ -68,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.",
+
       },
     },
     {
@@ -142,6 +144,7 @@ const Content = () => {
               </li>
               <li>
                 A Buyzaar Mart Mini Mart typically needs a total investment of 18.5 Lakh to ₹20 lakh, depending on store size, location and the work required in the premises.
+
               </li>
               <li>
                 This page explains the FOCM model step by step, so you can understand what you own, what the company does, which costs you manage and how to start in Rampur.
@@ -332,6 +335,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 For a Mini Mart of 600 to 1,000 sq ft, the total investment typically ranges from 18.5 Lakh to ₹20 lakh.
+
               </li>
               <li>
                 Super Mart and Hyper Mart formats need a higher total, and the exact figure is calculated for your carpet area and location.
@@ -584,6 +588,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.
+
                 </p>
               </div>
 
@@ -641,6 +646,7 @@ const Content = () => {
                 </li>
                 <li>
                   A Mini Mart typically needs a total investment of 18.5 Lakh to ₹20 lakh, depending on store size and setup.
+
                 </li>
                 <li>
                   Submit an inquiry on thebuyzaarmart.com or call{" "}

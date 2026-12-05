@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart FOCM Franchise Rampur | Company Managed",
   description:
     "Start a Buyzaar Mart FOCM franchise in Rampur: you own the store, the company manages operations. Total investment from 18.5 Lakh. Call +91 9217991727.",
+
   url: "https://www.thebuyzaarmart.com/rampur/c",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -69,6 +70,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The total investment starts from 18.5 Lakh and varies with store size, so confirm the exact figure for your space.",
+
       },
     },
     {
@@ -156,6 +158,7 @@ const Content = () => {
               </li>
               <li>
                 The Buyzaar Mart franchise starts from a total investment of 18.5 Lakh, and the final amount depends on your store format, layout and location.
+
               </li>
               <li>
                 The website mentions an effective gross margin of 18–20%, which is a gross figure and not a promise of net profit.
@@ -254,6 +257,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The franchise starts from a total investment of 18.5 Lakh, and the FAQ page mentions roughly ₹15–20 lakh for a Mini Mart of 600–1000 sq ft.
+
               </li>
               <li>
                 The final figure depends on store size, layout, location and the work required at the premises.
@@ -662,6 +666,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The total investment starts from 18.5 Lakh and varies with store size, so confirm the exact figure for your space.
+
                 </p>
               </div>
 

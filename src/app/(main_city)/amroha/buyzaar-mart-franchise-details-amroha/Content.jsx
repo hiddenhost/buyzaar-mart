@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart Franchise in Amroha",
   description:
     "Start a Buyzaar Mart supermarket franchise in Amroha from 18.5 Lakh total investment. 18-20% gross margin, full setup, POS, training and support. Apply today.",
+
   url: "https://www.thebuyzaarmart.com/amroha/buyzaar-mart-franchise-details-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -60,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart starts from 18.5 Lakh and generally ranges up to ₹20 lakh, depending on size and location.",
+
       },
     },
     {
@@ -385,6 +387,7 @@ const Content = () => {
               <li>
                 The total investment for a Mini Mart franchise starts from ₹15
                 lakh and generally stays within 18.5 Lakh to ₹20 lakh, depending
+
                 on store size, interior work and location.
               </li>
               <li>
@@ -659,6 +662,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart starts from 18.5 Lakh and generally ranges up to ₹20
+
                   lakh, depending on size and location.
                 </p>
               </div>
@@ -742,6 +746,7 @@ const Content = () => {
                 <li>
                   Start a branded supermarket franchise in Amroha with a total
                   investment starting from 18.5 Lakh.
+
                 </li>
                 <li>
                   Choose between FOCM and FOCO models based on your preferred

@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart Franchise",
         description:
           "Neighbourhood retail format for 600 to 1000 square feet starting from approximately 18.5 Lakh",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from approximately 18.5 Lakh for the Mini Mart format covering franchise fee, refundable security deposit, interior setup, POS software, and opening stock.",
+
       },
     },
     {
@@ -157,6 +159,7 @@ const Content = () => {
               supermarket franchise brand from Noida that presents a retail
               franchise opportunity in Bareilly through a FOCM model, an entry
               investment starting around 18.5 Lakh, partnerships with 50+ FMCG
+
               brands, and an end-to-end support ecosystem.
             </p>
 
@@ -345,6 +348,7 @@ const Content = () => {
               franchise investors in Bareilly. Compact and efficient, it is
               designed for residential neighbourhood catchments and starts from
               approximately 18.5 Lakh.
+
             </p>
 
             <h3 className="font-medium text-gray-900">
@@ -543,6 +547,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The minimum investment starts from approximately 18.5 Lakh for
+
                   the Mini Mart format, covering franchise fee, refundable
                   security deposit, interior setup, POS software, and opening
                   stock.

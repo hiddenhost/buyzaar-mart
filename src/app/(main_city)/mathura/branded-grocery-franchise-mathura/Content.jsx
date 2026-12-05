@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Branded Grocery Franchise in Mathura | The Buyzaar Mart",
   description:
     "Start a branded grocery franchise in Mathura with The Buyzaar Mart. Invest from 18.5 Lakh, earn an 18-20% margin with brand support, POS and training.",
+
   url: "https://www.thebuyzaarmart.com/mathura/branded-grocery-franchise-mathura",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -166,6 +167,7 @@ const Content = () => {
               </li>
               <li>
                 Investment starts from 18.5 Lakh for a Mini Mart, with an
+
                 effective gross margin of 18-20% depending on location, size and
                 sales volume.
               </li>
@@ -395,6 +397,7 @@ const Content = () => {
               </li>
               <li>
                 Total investment usually ranges from 18.5 Lakh to ₹20 lakh,
+
                 depending on size, layout and site work.
               </li>
             </ul>

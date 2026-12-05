@@ -7,6 +7,7 @@ export const metadata = {
   title: "Branded Grocery Franchise Hapur | The Buyzaar Mart",
   description:
     "Start a branded grocery franchise in Hapur with The Buyzaar Mart. 50+ FMCG brand partners, uniform store identity, local marketing and training. Total investment from 18.5 Lakh.",
+
   keywords: [
     "branded grocery franchise hapur",
     "grocery franchise hapur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Branded Grocery Franchise Hapur | The Buyzaar Mart",
     description:
       "Start a branded grocery franchise in Hapur with The Buyzaar Mart. 50+ FMCG brand partners, uniform store identity, local marketing and training. Total investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/hapur/branded-grocery-franchise-hapur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "Branded Grocery Franchise Hapur | The Buyzaar Mart",
     description:
       "Start a branded grocery franchise in Hapur with The Buyzaar Mart. 50+ FMCG brand partners, uniform store identity, local marketing and training. Total investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size and location.",
+
       },
     },
     {
@@ -152,6 +153,7 @@ const Content = () => {
               </li>
               <li>
                 The Buyzaar Mart indicates about 18.5 Lakh to ₹20 lakh for a Mini Mart of 600–1,000 sq ft. The final amount depends on size, arrangement and location.
+
               </li>
               <li>
                 The investment calculator on the franchise page splits the cost into stock, interior, software fee, franchise fee including 18% GST, and security deposit.
@@ -488,6 +490,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size and location.
+
                 </p>
               </div>
 

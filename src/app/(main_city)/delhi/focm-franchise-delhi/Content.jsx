@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         '@type': 'Answer',
         text: 'Starts from approximately 18.5 Lakhs depending on format and location. Get a personalized calculation.',
+
       },
     },
     {
@@ -454,6 +455,7 @@ const Content = () => {
               be accessible. Typical ranges start from around
               {' '}
               18.5 Lakhs onwards (contact for exact personalized quote). Components
+
               include:
             </p>
             <ul className="ml-4 list-inside list-disc space-y-2">
@@ -1428,6 +1430,7 @@ const Content = () => {
                   A2: Starts from approximately
                   {' '}
                   18.5 Lakhs depending on
+
                   format and location. Get a personalized calculation.
                 </p>
               </div>

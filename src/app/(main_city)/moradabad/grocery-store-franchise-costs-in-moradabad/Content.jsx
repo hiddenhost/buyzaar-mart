@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart franchise starts from approximately 18.5 Lakh, depending on location and store size.",
+
       },
     },
     {
@@ -198,6 +199,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Store size: approximately 600 to 1,000 sq. ft.</li>
               <li>Approximate total investment: 18.5 Lakh to ₹25 lakh, depending on locality, size, and store condition.</li>
+
               <li>Best suited for: residential colonies, housing societies, and neighbourhood markets in Moradabad.</li>
               <li>Lower inventory and interior cost compared to larger formats, making it the most accessible entry point for first-time investors.</li>
               <li>Ideal for homemakers, salaried professionals, or small business owners with limited starting capital.</li>
@@ -369,6 +371,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart franchise starts from approximately 18.5 Lakh, depending on location and store size.
+
                 </p>
               </div>
 

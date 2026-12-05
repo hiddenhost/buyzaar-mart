@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart Franchise Apply Gorakhpur | From 18.5 Lakh",
   description:
     "Apply for a Buyzaar Mart franchise in Gorakhpur. Investment from 18.5 Lakh, FOCM/FOCO models, POS billing and full launch support. Apply now.",
+
   keywords: [
     "Buyzaar Mart franchise apply Gorakhpur",
     "Buyzaar Mart franchise Gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Apply Gorakhpur | From 18.5 Lakh",
     description:
       "Apply for a Buyzaar Mart franchise in Gorakhpur. Investment from 18.5 Lakh, FOCM/FOCO models, POS billing and full launch support. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-franchise-apply-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -47,6 +49,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Buyzaar Mart Franchise Apply Gorakhpur | From 18.5 Lakh",
+
       },
     ],
     locale: "en_IN",
@@ -57,6 +60,7 @@ export const metadata = {
     title: "Buyzaar Mart Franchise Apply Gorakhpur | From 18.5 Lakh",
     description:
       "Apply for a Buyzaar Mart franchise in Gorakhpur. Investment from 18.5 Lakh, FOCM/FOCO models, POS billing and full launch support. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

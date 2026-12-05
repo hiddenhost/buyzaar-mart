@@ -83,6 +83,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Franchise investment starts from around 18.5 Lakh, depending on the chosen format and business model.",
+
       },
     },
     {
@@ -241,6 +242,7 @@ const Content = () => {
 
             <p>
               Franchise opportunities in Kanpur start from approximate 18.5 Lakh, depending on the format and business model chosen.
+
             </p>
 
             <p>
@@ -391,6 +393,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Franchise investment starts from around 18.5 Lakh, depending on the chosen format and business model.
+
                 </p>
               </div>
 

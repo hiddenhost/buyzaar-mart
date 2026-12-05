@@ -7,6 +7,7 @@ export const metadata = {
   title: "How to Invest in Grocery Franchise Gorakhpur | Buyzaar Mart",
   description:
     "Planning to invest in a grocery franchise in Gorakhpur? Know cost from 18.5 Lakh, margins, risks and the step-by-step process with The Buyzaar Mart.",
+
   keywords: [
     "how to invest in grocery franchise gorakhpur",
     "grocery franchise investment in gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "How to Invest in Grocery Franchise Gorakhpur | Buyzaar Mart",
     description:
       "Planning to invest in a grocery franchise in Gorakhpur? Know cost from 18.5 Lakh, margins, risks and the step-by-step process with The Buyzaar Mart.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/how-to-invest-in-grocery-franchise-in-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "How to Invest in Grocery Franchise Gorakhpur | Buyzaar Mart",
     description:
       "Planning to invest in a grocery franchise in Gorakhpur? Know cost from 18.5 Lakh, margins, risks and the step-by-step process with The Buyzaar Mart.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

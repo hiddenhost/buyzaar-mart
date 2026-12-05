@@ -44,6 +44,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level grocery franchise format requiring at least 600 sq ft of carpet area, with indicated investment of about 18.5 Lakh to ₹20 lakh.",
+
       },
       {
         "@type": "Offer",
@@ -95,6 +96,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. FOCO needs at least 2,000 sq ft.",
+
       },
     },
     {
@@ -281,6 +283,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The brand indicates about 18.5 Lakh to ₹20 lakh for a Mini Mart of 600–1,000 sq ft, depending on size, arrangement and location. At least 600 sq ft of carpet area is required.
+
               </li>
               <li>
                 The investment covers stock, interiors, software fee, franchise fee including 18% GST, and security deposit.
@@ -521,6 +524,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. FOCO needs at least 2,000 sq ft.
+
                 </p>
               </div>
 

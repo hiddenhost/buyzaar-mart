@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹15L",
   description:
     "Own a Buyzaar Mart FOCM franchise in Gorakhpur. Franchise Owned, Company Managed model with full setup, supply chain, POS and support. Investment from 18.5 Lakh.",
+
   keywords: [
     "Buyzaar Mart FOCM franchise Gorakhpur",
     "FOCM franchise Gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹15L",
     description:
       "Own a Buyzaar Mart FOCM franchise in Gorakhpur. Franchise Owned, Company Managed model with full setup, supply chain, POS and support. Investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-focm-franchise-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹15L",
     description:
       "Own a Buyzaar Mart FOCM franchise in Gorakhpur. Franchise Owned, Company Managed model with full setup, supply chain, POS and support. Investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

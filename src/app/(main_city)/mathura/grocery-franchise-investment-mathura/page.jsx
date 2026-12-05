@@ -8,6 +8,7 @@ export const metadata = {
   title: "Grocery Franchise Investment in Mathura | The Buyzaar Mart",
   description:
     "Start a grocery franchise in Mathura with The Buyzaar Mart. Investment from 18.5 Lakh, FOCM/FOFO models, FSSAI-compliant supply chain, and full launch support.",
+
   keywords: [
     "grocery franchise investment Mathura",
     "grocery store franchise Mathura",
@@ -40,6 +41,7 @@ export const metadata = {
     title: "Grocery Franchise Investment in Mathura | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Mathura with The Buyzaar Mart. Investment from 18.5 Lakh, FOCM/FOFO models, FSSAI-compliant supply chain, and full launch support.",
+
     url: "https://www.thebuyzaarmart.com/mathura/grocery-franchise-investment-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,6 +60,7 @@ export const metadata = {
     title: "Grocery Franchise Investment in Mathura | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Mathura with The Buyzaar Mart. Investment from 18.5 Lakh, FOCM/FOFO models, FSSAI-compliant supply chain, and full launch support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

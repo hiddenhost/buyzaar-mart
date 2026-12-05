@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise from 18.5 Lakh in Mathura | The Buyzaar Mart",
   description:
     "The Buyzaar Mart offers grocery franchise opportunities in Mathura starting from 18.5 Lakh with Mini Mart, Super Mart, and Hyper Mart formats, FOCM support, centralized procurement, technology-enabled operations, and full franchise partner support.",
+
   url: "https://www.thebuyzaarmart.com/mathura/grocery-franchise-from-15-lakh-in-mathura",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level grocery franchise format for dense residential colonies and smaller neighbourhood pockets in Mathura, starting from 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -59,11 +61,13 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Buyzaar Mart franchise starts from 18.5 Lakh, depending on the format you choose.",
+
       },
     },
     {
       "@type": "Question",
       name: "Is 18.5 Lakh the total cost for every store?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "No. The final cost depends on format, size and location, so confirm your figure with the franchise team.",
@@ -146,6 +150,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Why a 18.5 Lakh Grocery Franchise Makes Sense in Mathura
+
             </h2>
 
             <h3 className="font-medium text-gray-900">A Need-Based Business</h3>
@@ -172,6 +177,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The Buyzaar Mart franchise starts from 18.5 Lakh, which is the entry point for the smaller store format rather than a fixed price for every store.</li>
+
               <li>Your final investment depends on the format, shop size, interiors and the opening stock your location needs.</li>
               <li>The website investment calculator estimates your cost for a Mini Mart, Super Mart or Hyper Mart, so you can plan with clearer numbers before applying.</li>
               <li>Ask the franchise team for a written summary of what your specific figure includes, so there are no surprises later.</li>
@@ -225,6 +231,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Which Format Fits a 18.5 Lakh Budget
+
             </h2>
 
             <h3 className="font-medium text-gray-900">Mini Mart (600 to 1,000 sq ft)</h3>
@@ -248,6 +255,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               How to Make a 18.5 Lakh Store Work in Mathura
+
             </h2>
 
             <h3 className="font-medium text-gray-900">Choose the Location Carefully</h3>
@@ -413,12 +421,14 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Buyzaar Mart franchise starts from 18.5 Lakh, depending on the format you choose.
+
                 </p>
               </div>
 
               <div>
                 <h3 className="font-medium text-gray-900">
                   Is 18.5 Lakh the total cost for every store?
+
                 </h3>
                 <p className="mt-2">
                   No. The final cost depends on format, size and location, so confirm your figure with the franchise team.
@@ -474,6 +484,7 @@ const Content = () => {
             <div className="mt-12 rounded-r-lg border-l-4 border-green-500 bg-green-50 p-8">
               <h2 className="mb-4 text-xl font-medium text-gray-900 sm:text-2xl">
                 Start Your Grocery Franchise Journey in Mathura from 18.5 Lakh
+
               </h2>
 
               <ul className="list-disc space-y-2 pl-6">

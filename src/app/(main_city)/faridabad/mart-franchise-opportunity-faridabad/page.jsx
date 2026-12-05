@@ -6,6 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title:
     "Mart Franchise Opportunity in Faridabad | The Buyzaar Mart – Start from 18.5 Lakh",
+
   description:
     "Looking for a mart franchise opportunity in Faridabad? Join The Buyzaar Mart – India's trusted grocery & supermarket franchise with FOCM/FOCO models, full setup support, POS system, and hassle-free inventory management. Apply now!",
   alternates: {
@@ -15,6 +16,7 @@ export const metadata = {
   openGraph: {
     title:
       "Mart Franchise Opportunity in Faridabad | The Buyzaar Mart – Start from 18.5 Lakh",
+
     description:
       "Looking for a mart franchise opportunity in Faridabad? Join The Buyzaar Mart – India's trusted grocery & supermarket franchise with FOCM/FOCO models, full setup support, POS system, and hassle-free inventory management. Apply now!",
     url: "https://www.thebuyzaarmart.com/faridabad/mart-franchise-opportunity-faridabad",
@@ -25,6 +27,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise Opportunity in Faridabad | The Buyzaar Mart – Start from 18.5 Lakh",
+
       },
     ],
     locale: "en_IN",
@@ -34,6 +37,7 @@ export const metadata = {
     card: "summary_large_image",
     title:
       "Mart Franchise Opportunity in Faridabad | The Buyzaar Mart – Start from 18.5 Lakh",
+
     description:
       "Looking for a mart franchise opportunity in Faridabad? Join The Buyzaar Mart – India's trusted grocery & supermarket franchise with FOCM/FOCO models, full setup support, POS system, and hassle-free inventory management. Apply now!",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],

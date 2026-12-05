@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh for the Mini Mart format under the FOCM model. The Super Mart under the FOCO model requires a higher investment depending on store size.",
+
       },
     },
     {
@@ -303,6 +304,7 @@ const Content = () => {
               operations fully while the franchise owner holds the investment. The investment
               for a Mini Mart is structured to remain accessible and affordable, starting from
               18.5 Lakh, making it one of the most competitively priced organised retail
+
               franchise opportunities available in Lucknow today.
             </p>
 
@@ -443,6 +445,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh for the Mini Mart format under
+
                   the FOCM model. The Super Mart under the FOCO model requires a higher
                   investment depending on store size.
                 </p>

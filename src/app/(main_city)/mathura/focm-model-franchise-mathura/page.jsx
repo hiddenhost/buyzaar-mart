@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCM Model Franchise in Mathura | The Buyzaar Mart",
   description:
     "Understand the FOCM, Franchise Owned Company Managed, model with The Buyzaar Mart in Mathura — company-managed operations, investor visibility, and opportunities from 18.5 Lakh onwards.",
+
   keywords: [
     "focm model franchise Mathura",
     "franchise owned company managed",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "FOCM Model Franchise in Mathura | The Buyzaar Mart",
     description:
       "Understand the FOCM, Franchise Owned Company Managed, model with The Buyzaar Mart in Mathura — company-managed operations, investor visibility, and opportunities from 18.5 Lakh onwards.",
+
     url: "https://www.thebuyzaarmart.com/mathura/focm-model-franchise-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "FOCM Model Franchise in Mathura | The Buyzaar Mart",
     description:
       "Understand the FOCM, Franchise Owned Company Managed, model with The Buyzaar Mart in Mathura — company-managed operations, investor visibility, and opportunities from 18.5 Lakh onwards.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

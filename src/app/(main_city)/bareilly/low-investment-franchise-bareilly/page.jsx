@@ -8,6 +8,7 @@ export const metadata = {
     "Low Investment Franchise in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
   description:
     "Start a low investment franchise in Bareilly with The Buyzaar Mart. Mini Mart from 18.5 Lakh, FOCM model, 18–20% gross margins, 50+ FMCG brands & complete support. Apply today!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/bareilly/low-investment-franchise-in-bareilly",
@@ -17,6 +18,7 @@ export const metadata = {
       "Low Investment Franchise in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
     description:
       "Start a low investment franchise in Bareilly with The Buyzaar Mart. Mini Mart from 18.5 Lakh, FOCM model, 18–20% gross margins, 50+ FMCG brands & complete support. Apply today!",
+
     url:
       "https://www.thebuyzaarmart.com/bareilly/low-investment-franchise-in-bareilly",
     siteName: "The Buyzaar Mart",
@@ -26,6 +28,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Low Investment Franchise in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
+
       },
     ],
     locale: "en_IN",
@@ -37,6 +40,7 @@ export const metadata = {
       "Low Investment Franchise in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
     description:
       "Start a low investment franchise in Bareilly with The Buyzaar Mart. Mini Mart from 18.5 Lakh, FOCM model, 18–20% gross margins, 50+ FMCG brands & complete support. Apply today!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

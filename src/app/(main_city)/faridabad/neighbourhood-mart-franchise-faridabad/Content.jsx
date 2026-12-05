@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Neighbourhood Mart Franchise in Faridabad - The Buyzaar Mart",
   description:
     "Own a neighbourhood mart franchise in Faridabad with The Buyzaar Mart from 18.5 Lakh. Explore FOCM and FOCO models, POS, CRM, inventory assurance, local marketing, and launch support.",
+
   url: "https://www.thebuyzaarmart.com/faridabad/neighbourhood-mart-franchise-faridabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise starts at 18.5 Lakh, covering store setup, branding, POS system, initial inventory, staff training, and launch marketing.",
+
       },
     },
     {
@@ -139,6 +141,7 @@ const Content = () => {
 
             <p>
               With a franchise starting at just 18.5 Lakh, two flexible
+
               franchise models — FOCM and FOCO — and a full suite of setup,
               operational, and marketing support, The Buyzaar Mart offers
               Faridabad entrepreneurs one of the most accessible and
@@ -554,6 +557,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The franchise starts at 18.5 Lakh, covering store setup,
+
                   branding, POS system, initial inventory, staff training, and
                   launch marketing.
                 </p>

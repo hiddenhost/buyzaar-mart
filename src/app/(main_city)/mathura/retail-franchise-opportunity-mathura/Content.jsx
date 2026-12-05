@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Retail Franchise Opportunity in Mathura | The Buyzaar Mart",
   description:
     "Start a retail franchise in Mathura with The Buyzaar Mart. Investment from 18.5 Lakh, 18-20% margin, full setup, POS, supply chain and training.",
+
   url: "https://www.thebuyzaarmart.com/mathura/retail-franchise-opportunity-mathura",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -166,6 +167,7 @@ const Content = () => {
               </li>
               <li>
                 Investment starts from 18.5 Lakh for a Mini Mart, with an
+
                 effective gross margin of 18-20% depending on location, store
                 size and sales volume.
               </li>
@@ -293,6 +295,7 @@ const Content = () => {
               </li>
               <li>
                 Total investment typically ranges from 18.5 Lakh to ₹20 lakh,
+
                 depending on size, layout and site work.
               </li>
             </ul>

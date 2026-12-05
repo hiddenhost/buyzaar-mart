@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Supermarket Franchise at 18.5 lakh in Varanasi | The Buyzaar Mart",
   description:
     "Buyzaar Mart offers a supermarket franchise starting at approximately 18.5 Lakh in Varanasi with the Mini Mart format, billing software, inventory management, and full franchise support.",
+
   url: "https://www.thebuyzaarmart.com/varanasi/supermarket-franchise-starting-at-15-lakh-varanasi",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level supermarket format for residential colonies and compact neighbourhood locations in Varanasi, starting around 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -56,6 +58,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What does a 18.5 Lakh supermarket franchise from Buyzaar Mart include?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "It generally includes the Mini Mart format, covering initial stock, interior, billing software, and security deposit.",
@@ -72,6 +75,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What is the profit margin of a 18.5 Lakh supermarket franchise?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Net profit margin typically ranges between 5% and 8%, depending on location, product mix, and operating efficiency.",
@@ -88,6 +92,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "Does the 18.5 Lakh investment include the billing system?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes, the billing and inventory management software is included under the software fee as part of the franchise package.",
@@ -96,6 +101,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "Which areas in Varanasi are best for a 18.5 Lakh supermarket franchise?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Residential colonies, areas near educational institutions, and mid-density local markets are generally well suited for this format.",
@@ -135,6 +141,7 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Buyzaar Mart Supermarket Franchise at 18.5 Lakh
+
             </h1>
 
             <p>
@@ -147,6 +154,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Why a 18.5 Lakh Supermarket Franchise Makes Sense in Varanasi
+
             </h2>
 
             <p>
@@ -159,6 +167,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               What a 18.5 Lakh Supermarket Franchise Includes
+
             </h2>
 
             <p>
@@ -174,7 +183,7 @@ const Content = () => {
             </h2>
 
             <p>
-              Buyzaar Mart offers three franchise formats, each suited to a different scale of investment. The Mini Mart, spanning 600 to 1000 sq. ft., is the format available starting around ₹15.25 lakh. It is best suited for residential colonies and compact neighbourhood locations, and being the lowest investment format, it is ideal for first-time franchise owners, with a focused product range covering daily essentials and fast-moving items.
+              Buyzaar Mart offers three franchise formats, each suited to a different scale of investment. The Mini Mart, spanning 600 to 1000 sq. ft., is the format available starting around 18.5. It is best suited for residential colonies and compact neighbourhood locations, and being the lowest investment format, it is ideal for first-time franchise owners, with a focused product range covering daily essentials and fast-moving items.
             </p>
 
             <p>
@@ -183,6 +192,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Benefits of Starting a Supermarket Franchise at 18.5 Lakh
+
             </h2>
 
             <p>
@@ -203,6 +213,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Profit Potential of a 18.5 Lakh Supermarket Franchise
+
             </h2>
 
             <p>
@@ -227,6 +238,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Steps to Start a 18.5 Lakh Supermarket Franchise in Varanasi
+
             </h2>
 
             <p>
@@ -247,6 +259,7 @@ const Content = () => {
 
             <p>
               A supermarket franchise starting at approximately 18.5 Lakh offers an accessible and practical entry point into organized retail in Varanasi. The Mini Mart format from Buyzaar Mart combines low investment with brand support, a ready billing system, and structured operations. With the right location and consistent management, this format can deliver steady profitability and serve as a strong foundation for future expansion into larger store formats. For entrepreneurs looking to start a retail business in Varanasi without a large capital outlay, a 18.5 Lakh supermarket franchise with Buyzaar Mart presents a practical and scalable opportunity.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -257,6 +270,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">
                   Q1. What does a 18.5 Lakh supermarket franchise from Buyzaar Mart include?
+
                 </h3>
                 <p className="mt-2">
                   It generally includes the Mini Mart format, covering initial stock, interior, billing software, and security deposit.
@@ -275,6 +289,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">
                   Q3. What is the profit margin of a 18.5 Lakh supermarket franchise?
+
                 </h3>
                 <p className="mt-2">
                   Net profit margin typically ranges between 5% and 8%, depending on location, product mix, and operating efficiency.
@@ -293,6 +308,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">
                   Q5. Does the 18.5 Lakh investment include the billing system?
+
                 </h3>
                 <p className="mt-2">
                   Yes, the billing and inventory management software is included under the software fee as part of the franchise package.
@@ -302,6 +318,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">
                   Q6. Which areas in Varanasi are best for a 18.5 Lakh supermarket franchise?
+
                 </h3>
                 <p className="mt-2">
                   Residential colonies, areas near educational institutions, and mid-density local markets are generally well suited for this format.
@@ -321,6 +338,7 @@ const Content = () => {
             <div className="mt-12 rounded-r-lg border-l-4 border-green-500 bg-green-50 p-8">
               <h2 className="mb-4 text-xl font-medium text-gray-900 sm:text-2xl">
                 Start Your 18.5 Lakh Supermarket Journey in Varanasi
+
               </h2>
 
               <p className="mb-4 text-gray-800">

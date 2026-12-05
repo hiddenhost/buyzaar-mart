@@ -8,6 +8,7 @@ export const metadata = {
     "Mart Franchise Opportunity in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
   description:
     "Explore the best mart franchise opportunity in Bareilly with The Buyzaar Mart. Full Mini Mart investment breakdown, FOCM model, 18–20% margins & 50+ FMCG brands. Apply now at 18.5 Lakh!",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/bareilly/mart-franchise-opportunity-in-bareilly",
@@ -17,6 +18,7 @@ export const metadata = {
       "Mart Franchise Opportunity in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
     description:
       "Explore the best mart franchise opportunity in Bareilly with The Buyzaar Mart. Full Mini Mart investment breakdown, FOCM model, 18–20% margins & 50+ FMCG brands. Apply now at 18.5 Lakh!",
+
     url: "https://www.thebuyzaarmart.com/bareilly/mart-franchise-opportunity-in-bareilly",
     siteName: "The Buyzaar Mart",
     images: [
@@ -25,6 +27,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise Opportunity in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
+
       },
     ],
     locale: "en_IN",
@@ -36,6 +39,7 @@ export const metadata = {
       "Mart Franchise Opportunity in Bareilly – The Buyzaar Mart | Mini Mart from 18.5 Lakh",
     description:
       "Explore the best mart franchise opportunity in Bareilly with The Buyzaar Mart. Full Mini Mart investment breakdown, FOCM model, 18–20% margins & 50+ FMCG brands. Apply now at 18.5 Lakh!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

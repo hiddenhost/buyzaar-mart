@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise in Kanpur - The Buyzaar Mart",
   description:
     "Start a grocery franchise in Kanpur with The Buyzaar Mart. Investment starts from 18.5 Lakh with FOCM model, store setup support, POS system, and operational assistance.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/how-much-earn-from-grocery-franchise-kanpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh, which covers franchise fee, store setup, POS system, and opening stock. The exact amount varies depending on the store format.",
+
       },
     },
     {
@@ -286,6 +288,7 @@ const Content = () => {
             <p>
               Starting a grocery franchise in Kanpur with The Buyzaar Mart
               requires minimum investment starting from 18.5 Lakh. Under the
+
               FOCM model, the investment generally includes several structured
               components.
             </p>
@@ -322,6 +325,7 @@ const Content = () => {
             <p>
               The total investment for a Mini Mart format in Kanpur would
               typically fall in the range of 18.5 Lakh to ₹25 Lakh depending on
+
               store size and locality. Super Mart formats may require ₹25 Lakh
               to ₹40 Lakh or more, including stock and setup.
             </p>
@@ -345,6 +349,7 @@ const Content = () => {
               A well-located Mini Mart in Kanpur can attract around 150 to 300
               customers per day. With an average bill size of ₹350 to ₹500 per
               customer, monthly revenue may range from 18.5 Lakh to ₹30 Lakh.
+
             </p>
 
             <p>
@@ -395,6 +400,7 @@ const Content = () => {
             <ul className="ml-4 list-inside list-disc space-y-2">
               <li>
                 <strong>Low Entry Investment:</strong> Starting from 18.5 Lakh,
+
                 the model is accessible to a wider pool of local investors.
               </li>
               <li>
@@ -513,6 +519,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh, which generally
+
                   covers franchise fee, store setup, POS system, and opening
                   stock. The final amount depends on the chosen format such as
                   Mini Mart, Super Mart, or Hyper Mart.

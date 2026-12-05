@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A retail franchise format requiring approximately 600 to 1,000 square feet, with total investment generally starting from around 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart offers the lowest entry cost, with total investment typically starting from around 18.5 Lakh.",
+
       },
     },
     {
@@ -312,6 +314,7 @@ const Content = () => {
               </li>
               <li>
                 Total investment generally starts from around 18.5 Lakh.
+
               </li>
               <li>
                 The Mini Mart is the most accessible format for first-time
@@ -631,6 +634,7 @@ const Content = () => {
                 <p className="mt-2">
                   The Mini Mart offers the lowest entry cost, with total
                   investment typically starting from around 18.5 Lakh.
+
                 </p>
               </div>
 

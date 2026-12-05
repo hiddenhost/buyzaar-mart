@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "FOCM Franchise Opportunity in Rampur | The Buyzaar Mart",
   description:
     "Explore the FOCM franchise opportunity in Rampur with The Buyzaar Mart. Own your store, with company-managed systems, training and launch support. Total investment from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/rampur/focm-franchise-opportunity-rampur",
   telephone: "+919217991727",
   address: {
@@ -68,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.",
+
       },
     },
     {
@@ -266,6 +268,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Buyzaar Mart franchise starts from 18.5 Lakh as a total investment. For a Mini Mart of 600–1000 sq ft, the FAQ page says the total might range between 18.5 Lakh and ₹20 Lakh.
+
               </li>
               <li>
                 The final amount depends on store size, layout, location and the work your premises need, so larger formats need a larger total.
@@ -534,6 +537,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.
+
                 </p>
               </div>
 
@@ -591,6 +595,7 @@ const Content = () => {
                 </li>
                 <li>
                   Total investment starts from 18.5 Lakh, with a Mini Mart typically ranging between 18.5 Lakh and ₹20 Lakh.
+
                 </li>
                 <li>
                   Submit an inquiry on thebuyzaarmart.com or call{" "}

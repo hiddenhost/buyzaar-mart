@@ -107,6 +107,7 @@ const faqSchema = {
             acceptedAnswer: {
                 "@type": "Answer",
                 text: "It varies by area, broadly starting around 18.5 Lakh and scaling with store size and location.",
+
             },
         },
         {
@@ -411,6 +412,7 @@ const Content = () => {
                                 </h3>
                                 <p className="mt-2">
                                     It varies by area, broadly starting around 18.5 Lakh and scaling with store size and location.
+
                                 </p>
                             </div>
 

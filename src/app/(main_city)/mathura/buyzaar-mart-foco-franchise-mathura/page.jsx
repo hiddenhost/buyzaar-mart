@@ -7,6 +7,7 @@ export const metadata = {
   title: "Buyzaar Mart FOCO Franchise in Mathura | Company-Operated Retail Model",
   description:
     "Invest in a Buyzaar Mart FOCO franchise in Mathura — company-operated retail model, low involvement, 18.5 Lakh investment, and full operational support.",
+
   keywords: [
     "Buyzaar Mart FOCO franchise Mathura",
     "FOCO franchise model India",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "Buyzaar Mart FOCO Franchise in Mathura | Company-Operated Retail Model",
     description:
       "Invest in a Buyzaar Mart FOCO franchise in Mathura — company-operated retail model, low involvement, 18.5 Lakh investment, and full operational support.",
+
     url: "https://www.thebuyzaarmart.com/mathura/buyzaar-mart-foco-franchise-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "Buyzaar Mart FOCO Franchise in Mathura | Company-Operated Retail Model",
     description:
       "Invest in a Buyzaar Mart FOCO franchise in Mathura — company-operated retail model, low involvement, 18.5 Lakh investment, and full operational support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

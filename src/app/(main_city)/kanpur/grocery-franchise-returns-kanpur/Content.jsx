@@ -35,6 +35,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Public brand materials indicate Mini Mart entry investment typically starts around 18.5 Lakh, while larger formats such as Hyper Mart require significantly higher capital depending on size, stock, and commercial arrangement.",
+
       },
     },
     {
@@ -230,6 +231,7 @@ const Content = () => {
               Your draft positions the Mini Mart as a cost-efficient entry point
               for Kanpur investors under the FOCM model, with total investment
               commonly framed in the range of 18.5 Lakh to ₹22 Lakh depending on
+
               store size and locality conditions.
             </p>
 
@@ -435,6 +437,7 @@ const Content = () => {
                 <p className="mt-2">
                   Public materials indicate Mini Mart investment typically
                   starts around 18.5 Lakh. Larger formats such as Hyper Mart
+
                   require much higher capital depending on size, stock, and
                   commercial structure.
                 </p>

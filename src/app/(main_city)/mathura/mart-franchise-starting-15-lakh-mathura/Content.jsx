@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Starting at 18.5 Lakh in Mathura | The Buyzaar Mart",
   description:
     "The Buyzaar Mart offers a mart franchise starting at 18.5 Lakh in Mathura with Mini Mart format, FOCM support, centralized procurement, technology-enabled operations, and full franchise partner support.",
+
   url: "https://www.thebuyzaarmart.com/mathura/mart-franchise-starting-15-lakh-mathura",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -49,6 +50,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Buyzaar Mart franchise starts from 18.5 Lakh, depending on the format you choose.",
+
       },
     },
     {
@@ -127,16 +129,19 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Mart Franchise Starting at 18.5 Lakh in Mathura: Store Blueprint
+
             </h1>
 
 
             <p>
               A mart franchise starting at 18.5 Lakh in Mathura is a compact, neighbourhood-focused store designed to serve daily household needs with modern billing, clean layout and dependable stock.
+
             </p>
 
 
             <p>
               The Buyzaar Mart franchise begins at 18.5 Lakh, and the smaller Mini Mart format is built for residential colonies and neighbourhood pockets where families shop close to home.
+
             </p>
 
 
@@ -152,6 +157,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               What a 18.5 Lakh Mart Franchise Looks Like
+
             </h2>
 
 
@@ -366,6 +372,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Choosing a Location for a 18.5 Lakh Mart
+
             </h2>
 
 
@@ -484,6 +491,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Buyzaar Mart franchise starts from 18.5 Lakh, depending on the format you choose.
+
                 </p>
               </div>
 

@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise Opportunity in Aligarh | The Buyzaar Mart",
   description:
     "Start a grocery franchise business in Aligarh with The Buyzaar Mart. FOCM model, investment from 18.5 Lakh, setup, supply chain and POS support. Apply now.",
+
   keywords: [
     "grocery franchise business opportunity aligarh",
     "grocery franchise in aligarh",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Grocery Franchise Opportunity in Aligarh | The Buyzaar Mart",
     description:
       "Start a grocery franchise business in Aligarh with The Buyzaar Mart. FOCM model, investment from 18.5 Lakh, setup, supply chain and POS support. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/aligarh/grocery-franchise-business-opportunity-aligarh",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Grocery Franchise Opportunity in Aligarh | The Buyzaar Mart",
     description:
       "Start a grocery franchise business in Aligarh with The Buyzaar Mart. FOCM model, investment from 18.5 Lakh, setup, supply chain and POS support. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

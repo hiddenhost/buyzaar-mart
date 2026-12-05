@@ -6,6 +6,7 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "Buyzaar Mart Retail Partner Gorakhpur | From 18.5 Lakh",
+
   description:
     "Become a Buyzaar Mart retail partner in Gorakhpur. Own a branded supermarket with FOCM and FOCO models, POS billing, supply chain, and launch support.",
   url: "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-retail-partner-gorakhpur",
@@ -75,6 +76,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Investment starts from 18.5 Lakh, depending on store format and size.",
+
       },
     },
     {
@@ -139,6 +141,7 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Buyzaar Mart Retail Partner Gorakhpur | From 18.5 Lakh
+
             </h1>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -156,6 +159,7 @@ const Content = () => {
                 The Buyzaar Mart is a grocery and supermarket franchise network
                 built around the promise &quot;Your Friendly Neighborhood
                 Store&quot;, with investment starting from 18.5 Lakh.
+
               </li>
               <li>
                 Gorakhpur is a fast-growing city of eastern Uttar Pradesh,
@@ -386,6 +390,7 @@ const Content = () => {
               <li>
                 Your investment depends on the format and area, and starts from
                 18.5 Lakh.
+
               </li>
               <li>
                 The calculator on thebuyzaarmart.com estimates stock, interior,
@@ -842,6 +847,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Investment starts from 18.5 Lakh, depending on store format
+
                   and size.
                 </p>
               </div>
@@ -900,6 +906,7 @@ const Content = () => {
               <ul className="list-disc space-y-2 pl-6 text-gray-800">
                 <li>
                   Start your retail partnership from an investment of 18.5 Lakh.
+
                 </li>
                 <li>
                   Choose the FOCM or FOCO model according to your involvement

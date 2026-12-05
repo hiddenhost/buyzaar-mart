@@ -35,6 +35,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A mart franchise format of approximately 600–1,000 sq. ft. with a starting cost of approximately 18.5 Lakh to ₹20 lakh.",
+
       },
       {
         "@type": "Offer",
@@ -62,6 +63,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart format typically starts from approximately 18.5 Lakh, covering interiors, opening stock, and initial setup essentials.",
+
       },
     },
     {
@@ -227,6 +229,7 @@ const Content = () => {
               <li>
                 Mini Mart (approximately 600–1,000 sq. ft.): the most accessible
                 format, with a starting cost of approximately 18.5 Lakh to ₹20
+
                 lakh, covering interiors, opening stock, and setup essentials.
               </li>
               <li>

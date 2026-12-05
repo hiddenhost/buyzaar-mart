@@ -8,6 +8,7 @@ export const metadata = {
     "Mart Franchise in Greater Noida | The Buyzaar Mart Opportunity 18.5 Lakh+",
   description:
     "Discover mart franchise opportunities in Greater Noida with The Buyzaar Mart. Low investment supermarket franchise from 18.5 Lakh. Full training, supply chain & ongoing support. Apply now for your business success.",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/greaternoida/mart-franchise-opportunity-greater-noida",
@@ -17,6 +18,7 @@ export const metadata = {
       "Mart Franchise in Greater Noida | The Buyzaar Mart Opportunity 18.5 Lakh+",
     description:
       "Discover mart franchise opportunities in Greater Noida with The Buyzaar Mart. Low investment supermarket franchise from 18.5 Lakh. Full training, supply chain & ongoing support. Apply now for your business success.",
+
     url: "https://www.thebuyzaarmart.com/greaternoida/mart-franchise-opportunity-greater-noida",
     siteName: "The Buyzaar Mart",
     images: [
@@ -25,6 +27,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         alt: "Mart Franchise in Greater Noida | The Buyzaar Mart Opportunity 18.5 Lakh+",
+
       },
     ],
     locale: "en_IN",
@@ -36,6 +39,7 @@ export const metadata = {
       "Mart Franchise in Greater Noida | The Buyzaar Mart Opportunity 18.5 Lakh+",
     description:
       "Discover mart franchise opportunities in Greater Noida with The Buyzaar Mart. Low investment supermarket franchise from 18.5 Lakh. Full training, supply chain & ongoing support. Apply now for your business success.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

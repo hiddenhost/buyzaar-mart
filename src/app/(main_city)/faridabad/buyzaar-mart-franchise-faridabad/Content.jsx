@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart Franchise in Faridabad - The Buyzaar Mart",
   description:
     "Start a Buyzaar Mart franchise in Faridabad with investment starting from 18.5 Lakh. Explore the FOCM model, training, technology, supply support, and complete launch assistance.",
+
   url: "https://www.thebuyzaarmart.com/faridabad/buyzaar-mart-franchise-faridabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -117,6 +118,7 @@ const Content = () => {
               Faridabad? The Buyzaar Mart franchise represents one of India&apos;s
               most accessible pathways to entrepreneurship in the retail grocery
               sector. With an initial investment starting at just 18.5 Lakh, this
+
               FOCM (Franchise Owned, Company Managed) model removes many common
               franchise challenges while providing broad operational support.
             </p>

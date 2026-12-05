@@ -32,6 +32,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level grocery store franchise format approximately 600–1,000 sq. ft., with a starting investment of approximately 18.5 Lakh to ₹20 lakh, covering interiors, opening stock, and initial setup in Bulandshahr.",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +60,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart format typically starts from approximately 18.5 Lakh, covering interiors, opening stock, and initial setup essentials.",
+
       },
     },
     {
@@ -164,6 +166,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart (approximately 600–1,000 sq. ft.): the most accessible format, with a starting investment of approximately 18.5 Lakh to ₹20 lakh, covering interiors, opening stock, and initial setup.</li>
+
               <li>Super Mart (approximately 1,001–3,000 sq. ft.): requires a higher investment due to a larger footprint, wider product range, and additional staffing needs.</li>
               <li>Hyper Mart (approximately 3,001 sq. ft. and above): involves the highest investment, often calculated on a per-square-foot basis for interiors and opening stock, along with a separate franchise fee component.</li>
               <li>Interior costs are typically calculated on a per-square-foot basis, covering shelving, flooring, signage, and store branding elements.</li>
@@ -297,6 +300,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Mini Mart format typically starts from approximately 18.5 Lakh, covering interiors, opening stock, and initial setup essentials.
+
                 </p>
               </div>
 

@@ -395,6 +395,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It varies by format and area; broadly starts around 18.5 Lakh and scales up for larger formats.
+
                 </p>
               </div>
 

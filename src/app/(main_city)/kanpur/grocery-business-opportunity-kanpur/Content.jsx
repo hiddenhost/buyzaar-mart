@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Business Opportunity in Kanpur - The Buyzaar Mart",
   description:
     "Explore the grocery business opportunity in Kanpur with The Buyzaar Mart. Learn about the FOCM model, store formats, 18.5 Lakh entry point, brand support, and franchise launch process.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/grocery-store-franchise-in-kanpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from approximately 18.5 Lakh for a Mini Mart format. The final amount depends on the store size, selected format, and setup requirements.",
+
       },
     },
     {
@@ -385,6 +387,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from approximately 18.5 Lakh for
+
                   a Mini Mart. The final cost depends on format, store size, and
                   setup requirements.
                 </p>

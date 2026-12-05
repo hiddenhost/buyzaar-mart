@@ -8,6 +8,7 @@ export const metadata = {
   title: "How to Open a Retail Store Franchise in Rampur | Buyzaar Mart",
   description:
     "Learn how to open a retail store franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, POS billing, training and full launch support.",
+
   keywords: [
     "how to open a retail store franchise in Rampur",
     "retail store franchise Rampur",
@@ -43,6 +44,7 @@ export const metadata = {
     title: "How to Open a Retail Store Franchise in Rampur | Buyzaar Mart",
     description:
       "Learn how to open a retail store franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, POS billing, training and full launch support.",
+
     url: "https://www.thebuyzaarmart.com/rampur/how-to-open-a-retail-store-franchise-in-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -61,6 +63,7 @@ export const metadata = {
     title: "How to Open a Retail Store Franchise in Rampur | Buyzaar Mart",
     description:
       "Learn how to open a retail store franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, POS billing, training and full launch support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

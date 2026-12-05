@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCM Franchise Opportunity in Hapur | The Buyzaar Mart",
   description:
     "Explore the FOCM franchise opportunity in Hapur with The Buyzaar Mart. Own your store, we manage operations. Total investment from 18.5 Lakh. Apply now.",
+
   keywords: [
     "FOCM franchise opportunity Hapur",
     "FOCM franchise Hapur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "FOCM Franchise Opportunity in Hapur | The Buyzaar Mart",
     description:
       "Explore the FOCM franchise opportunity in Hapur with The Buyzaar Mart. Own your store, we manage operations. Total investment from 18.5 Lakh. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/hapur/focm-franchise-opportunity-hapur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "FOCM Franchise Opportunity in Hapur | The Buyzaar Mart",
     description:
       "Explore the FOCM franchise opportunity in Hapur with The Buyzaar Mart. Own your store, we manage operations. Total investment from 18.5 Lakh. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

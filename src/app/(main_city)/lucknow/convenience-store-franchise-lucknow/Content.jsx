@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from approximately 18.5 Lakh for a Mini Mart format. The Super Mart and Hyper Mart formats require higher investment depending on store size and location.",
+
       },
     },
     {
@@ -542,6 +543,7 @@ const Content = () => {
               </li>
               <li>
                 Starting investment from 18.5 Lakh for a Mini Mart makes it accessible for
+
                 first-time franchise investors.
               </li>
               <li>
@@ -570,6 +572,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from approximately 18.5 Lakh for a Mini Mart
+
                   format. The Super Mart and Hyper Mart formats require higher investment
                   depending on store size and location.
                 </p>

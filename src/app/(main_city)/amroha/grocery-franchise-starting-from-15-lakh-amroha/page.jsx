@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Franchise from 18.5 Lakh in Amroha | Buyzaar Mart",
   description:
     "Start a grocery franchise in Amroha from 18.5 Lakh total investment with Buyzaar Mart. Get branding, POS billing, supply support, training and 18-20% gross margin.",
+
   keywords: [
     "grocery franchise starting from 18.5 lakh Amroha",
     "grocery franchise 18.5 lakh",
@@ -40,6 +41,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Amroha | Buyzaar Mart",
     description:
       "Start a grocery franchise in Amroha from 18.5 Lakh total investment with Buyzaar Mart. Get branding, POS billing, supply support, training and 18-20% gross margin.",
+
     url: "https://www.thebuyzaarmart.com/amroha/grocery-franchise-starting-from-15-lakh-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,6 +60,7 @@ export const metadata = {
     title: "Grocery Franchise from 18.5 Lakh in Amroha | Buyzaar Mart",
     description:
       "Start a grocery franchise in Amroha from 18.5 Lakh total investment with Buyzaar Mart. Get branding, POS billing, supply support, training and 18-20% gross margin.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

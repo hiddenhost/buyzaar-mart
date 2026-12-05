@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise in Bulandshahr | The Buyzaar Mart",
   description:
     "The Buyzaar Mart offers grocery franchise opportunities in Bulandshahr with Mini Mart, Super Mart, and Hyper Mart formats, FOCM/FOCO support, centralized procurement, technology-enabled operations, and full franchise partner support starting from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/bulandshahr/grocery-franchise-starting-from-15-lakh-bulandshahr",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level grocery franchise format (600–1,000 sq. ft.) designed for residential colonies and neighbourhood markets in Bulandshahr, starting from 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes — 18.5 Lakh is the approximate starting investment for the Mini Mart format, covering interiors, opening stock, and setup essentials for a 600–1,000 sq. ft. store.",
+
       },
     },
     {
@@ -139,6 +142,7 @@ const Content = () => {
 
             <p>
               Bulandshahr, part of the Delhi NCR and Meerut division, is emerging as one of the most promising retail markets in western Uttar Pradesh. With a fast-growing population, expanding residential colonies, and rising demand for organized shopping, the city offers a strong opportunity for entrepreneurs looking to enter the grocery retail sector. The Buyzaar Mart brings its proven franchise model to Bulandshahr, with entry-level investment starting from just 18.5 Lakh.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -172,11 +176,13 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Investment Starting From 18.5 Lakh
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The entry-level Mini Mart format is designed for investors who want to start with a manageable budget.</li>
               <li>A Mini Mart typically covers around 600 to 1,000 sq. ft. and starts from approximately 18.5 Lakh, making it one of the more accessible organized retail formats available today.</li>
+
               <li>This investment generally covers store interiors, opening stock, POS software setup, branding elements, and initial launch support.</li>
               <li>Entrepreneurs looking for a larger footprint can explore the Super Mart or Hyper Mart formats, which involve higher investment based on store size and location.</li>
               <li>The structured investment approach means franchise partners know what they are signing up for before committing, reducing uncertainty common in independent retail setups.</li>
@@ -298,6 +304,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Yes, 18.5 Lakh is the approximate starting investment for the Mini Mart format, covering interiors, opening stock, and setup essentials for a 600–1,000 sq. ft. store.
+
                 </p>
               </div>
 

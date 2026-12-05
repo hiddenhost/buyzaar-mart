@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCM Franchise Model in Bulandshahr | The Buyzaar Mart",
   description:
     "Explore the FOCM franchise model in Bulandshahr with The Buyzaar Mart. Own a Mini Mart, Super Mart or Hyper Mart from 18.5 Lakh with full company-managed support.",
+
   keywords: [
     "FOCM model Bulandshahr",
     "FOCM franchise Bulandshahr",
@@ -41,6 +42,7 @@ export const metadata = {
     title: "FOCM Franchise Model in Bulandshahr | The Buyzaar Mart",
     description:
       "Explore the FOCM franchise model in Bulandshahr with The Buyzaar Mart. Own a Mini Mart, Super Mart or Hyper Mart from 18.5 Lakh with full company-managed support.",
+
     url: "https://www.thebuyzaarmart.com/bulandshahr/focm-model-franchise-bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,6 +61,7 @@ export const metadata = {
     title: "FOCM Franchise Model in Bulandshahr | The Buyzaar Mart",
     description:
       "Explore the FOCM franchise model in Bulandshahr with The Buyzaar Mart. Own a Mini Mart, Super Mart or Hyper Mart from 18.5 Lakh with full company-managed support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

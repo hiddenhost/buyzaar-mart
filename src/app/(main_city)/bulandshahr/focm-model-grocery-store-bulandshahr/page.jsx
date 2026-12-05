@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCM Model Grocery Store in Bulandshahr | The Buyzaar Mart",
   description:
     "Start a FOCM model grocery store in Bulandshahr with The Buyzaar Mart. Own a branded supermarket from 18.5 Lakh while the company manages daily grocery operations.",
+
   keywords: [
     "FOCM grocery store Bulandshahr",
     "grocery store Bulandshahr",
@@ -40,6 +41,7 @@ export const metadata = {
     title: "FOCM Model Grocery Store in Bulandshahr | The Buyzaar Mart",
     description:
       "Start a FOCM model grocery store in Bulandshahr with The Buyzaar Mart. Own a branded supermarket from 18.5 Lakh while the company manages daily grocery operations.",
+
     url: "https://www.thebuyzaarmart.com/bulandshahr/focm-model-grocery-store-bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,6 +60,7 @@ export const metadata = {
     title: "FOCM Model Grocery Store in Bulandshahr | The Buyzaar Mart",
     description:
       "Start a FOCM model grocery store in Bulandshahr with The Buyzaar Mart. Own a branded supermarket from 18.5 Lakh while the company manages daily grocery operations.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

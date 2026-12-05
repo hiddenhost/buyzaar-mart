@@ -20,6 +20,7 @@ const contentSections = [
   },
   {
     title: "What Changes When Your Budget Goes Above 18.5 Lakh?",
+
     points: [
       "Larger floor area: The brand&apos;s calculator accepts areas from 600 to 8,000 sq ft. More area means more shelves, interiors, fixtures, equipment, and opening stock, so the total investment rises accordingly.",
       "Wider product range: Bigger formats add categories such as dairy, fruits and vegetables, gifts and toys, and frozen ready-to-eat items.",
@@ -171,6 +172,7 @@ const faqs = [
     question: "Can I open a mart franchise above 18.5 Lakh in Gorakhpur?",
     answer:
       "Yes. 18.5 Lakh is the advertised starting point, and larger formats cost more. Use the investment calculator and discuss your property with the franchise team for an estimate.",
+
   },
   {
     question: "Which format suits a higher budget?",
@@ -294,6 +296,7 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Mart Franchise Above 18.5 Lakh in Gorakhpur: Super Mart, Hyper
+
               Mart &amp; Bigger Store Options
             </h1>
 
@@ -301,6 +304,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart advertises its grocery and supermarket
                 franchise from 18.5 Lakh, which is the entry point for a branded
+
                 store.
               </li>
               <li>

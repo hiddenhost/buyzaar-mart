@@ -51,6 +51,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh for a Mini Mart format under the FOCM model. Larger formats and the FOCO model require higher investment depending on store size and location.",
+
       },
     },
     {
@@ -464,6 +465,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh for a Mini Mart
+
                   format under the FOCM model. Larger formats and the FOCO model
                   require higher investment depending on store size and
                   location.

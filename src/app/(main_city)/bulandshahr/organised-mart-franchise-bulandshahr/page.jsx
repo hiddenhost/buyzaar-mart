@@ -7,6 +7,7 @@ export const metadata = {
   title: "Organised Mart Franchise in Bulandshahr | The Buyzaar Mart",
   description:
     "Start an organised mart franchise in Bulandshahr with The Buyzaar Mart. Total investment from 18.5 Lakh, POS billing, trained staff, 18–20% stated margin and support.",
+
   keywords: [
     "organised mart franchise Bulandshahr",
     "organized mart franchise Bulandshahr",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Organised Mart Franchise in Bulandshahr | The Buyzaar Mart",
     description:
       "Start an organised mart franchise in Bulandshahr with The Buyzaar Mart. Total investment from 18.5 Lakh, POS billing, trained staff, 18–20% stated margin and support.",
+
     url: "https://www.thebuyzaarmart.com/bulandshahr/organised-mart-franchise-bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Organised Mart Franchise in Bulandshahr | The Buyzaar Mart",
     description:
       "Start an organised mart franchise in Bulandshahr with The Buyzaar Mart. Total investment from 18.5 Lakh, POS billing, trained staff, 18–20% stated margin and support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

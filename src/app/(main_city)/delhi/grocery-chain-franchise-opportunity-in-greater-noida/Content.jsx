@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.",
+
       },
     },
     {
@@ -225,6 +226,7 @@ const Content = () => {
               </li>
               <li>
                 Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹22 lakh
+
               </li>
               <li>
                 Best for: Compact residential sectors, newer possession societies, and first-time investors
@@ -459,6 +461,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.
+
                 </p>
               </div>
 

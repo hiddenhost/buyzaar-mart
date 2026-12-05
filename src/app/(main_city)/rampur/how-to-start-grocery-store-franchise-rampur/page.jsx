@@ -8,6 +8,7 @@ export const metadata = {
   title: "How to Start a Grocery Franchise in Rampur | Buyzaar Mart",
   description:
     "Learn how to start a grocery store franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, training, POS billing and launch support.",
+
   keywords: [
     "how to start grocery store franchise Rampur",
     "grocery store franchise Rampur",
@@ -43,6 +44,7 @@ export const metadata = {
     title: "How to Start a Grocery Franchise in Rampur | Buyzaar Mart",
     description:
       "Learn how to start a grocery store franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, training, POS billing and launch support.",
+
     url: "https://www.thebuyzaarmart.com/rampur/how-to-start-grocery-store-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -61,6 +63,7 @@ export const metadata = {
     title: "How to Start a Grocery Franchise in Rampur | Buyzaar Mart",
     description:
       "Learn how to start a grocery store franchise in Rampur with The Buyzaar Mart. Total investment from 18.5 Lakh, training, POS billing and launch support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

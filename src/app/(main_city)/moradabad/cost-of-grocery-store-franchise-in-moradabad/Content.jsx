@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Grocery Franchise Cost in Moradabad | The Buyzaar Mart",
   description:
     "Complete grocery franchise cost breakdown for Moradabad with The Buyzaar Mart. Investment starts from approximate 18.5 Lakhs, with complete setup, launch, and operational support.",
+
   url: "https://www.thebuyzaarmart.com/moradabad/cost-of-grocery-store-franchise-in-moradabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A grocery franchise format spread across approximately 600 to 1000 square feet, suitable for dense residential colonies and narrow commercial lanes in Moradabad. Investment generally starts from around 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -322,6 +324,7 @@ const Content = () => {
               <li>
                 Total investment for the Mini Mart generally starts from around
                 18.5 Lakh.
+
               </li>
               <li>
                 The Super Mart format, spanning roughly 1,001 to 3,000 square

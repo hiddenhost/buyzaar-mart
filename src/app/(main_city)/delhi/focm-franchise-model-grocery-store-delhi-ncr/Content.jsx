@@ -75,6 +75,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.",
+
       },
     },
     {
@@ -259,6 +260,7 @@ const Content = () => {
               </li>
               <li>
                 Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹22 lakh
+
               </li>
               <li>
                 Best for: First-time FOCM investors, compact residential lanes, colony markets, and newer possession societies
@@ -486,6 +488,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.
+
                 </p>
               </div>
 

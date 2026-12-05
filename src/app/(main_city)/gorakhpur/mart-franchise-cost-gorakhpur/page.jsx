@@ -7,6 +7,7 @@ export const metadata = {
   title: "Mart Franchise Cost in Gorakhpur | Buyzaar Mart Investment",
   description:
     "Check mart franchise cost in Gorakhpur: Mini, Super & Hyper Mart investment compared. Buyzaar Mart starts from 18.5 Lakh with POS & training. Apply now!",
+
   keywords: [
     "mart franchise cost Gorakhpur",
     "mart franchise cost in Gorakhpur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Mart Franchise Cost in Gorakhpur | Buyzaar Mart Investment",
     description:
       "Check mart franchise cost in Gorakhpur: Mini, Super & Hyper Mart investment compared. Buyzaar Mart starts from 18.5 Lakh with POS & training. Apply now!",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/mart-franchise-cost-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Mart Franchise Cost in Gorakhpur | Buyzaar Mart Investment",
     description:
       "Check mart franchise cost in Gorakhpur: Mini, Super & Hyper Mart investment compared. Buyzaar Mart starts from 18.5 Lakh with POS & training. Apply now!",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

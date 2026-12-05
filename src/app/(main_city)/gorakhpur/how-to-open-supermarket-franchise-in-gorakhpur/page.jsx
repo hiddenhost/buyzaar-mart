@@ -7,6 +7,7 @@ export const metadata = {
   title: "How to Open Supermarket Franchise in Gorakhpur | Buyzaar Mart",
   description:
     "Learn how to open a supermarket franchise in Gorakhpur with The Buyzaar Mart. Formats, space needs, cost from 18.5 Lakh, setup steps and full support.",
+
   keywords: [
     "how to open supermarket franchise in gorakhpur",
     "supermarket franchise in gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "How to Open Supermarket Franchise in Gorakhpur | Buyzaar Mart",
     description:
       "Learn how to open a supermarket franchise in Gorakhpur with The Buyzaar Mart. Formats, space needs, cost from 18.5 Lakh, setup steps and full support.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/how-to-open-supermarket-franchise-in-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "How to Open Supermarket Franchise in Gorakhpur | Buyzaar Mart",
     description:
       "Learn how to open a supermarket franchise in Gorakhpur with The Buyzaar Mart. Formats, space needs, cost from 18.5 Lakh, setup steps and full support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

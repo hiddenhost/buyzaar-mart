@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart Franchise in Moradabad | The Buyzaar Mart",
   description:
     "Get a Buyzaar Mart franchise in Moradabad. Explore Mini Mart, Super Mart & Hyper Mart formats, investment from 18.5 Lakh, FOCM/FOCO models, and full setup support.",
+
   url: "https://www.thebuyzaarmart.com/moradabad/buyzaar-mart-franchise-in-moradabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -69,6 +70,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart franchise starts from approximately 18.5 Lakh, depending on locality and size.",
+
       },
     },
     {

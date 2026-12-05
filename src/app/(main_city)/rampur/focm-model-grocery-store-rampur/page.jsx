@@ -8,6 +8,7 @@ export const metadata = {
   title: "FOCM Model Grocery Store in Rampur | The Buyzaar Mart",
   description:
     "Own a FOCM model grocery store in Rampur with The Buyzaar Mart. Company-managed operations, POS billing, training and launch support. Total investment from 18.5 Lakh.",
+
   keywords: [
     "focm model grocery store rampur",
     "focm grocery store rampur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "FOCM Model Grocery Store in Rampur | The Buyzaar Mart",
     description:
       "Own a FOCM model grocery store in Rampur with The Buyzaar Mart. Company-managed operations, POS billing, training and launch support. Total investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/rampur/focm-model-grocery-store-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "FOCM Model Grocery Store in Rampur | The Buyzaar Mart",
     description:
       "Own a FOCM model grocery store in Rampur with The Buyzaar Mart. Company-managed operations, POS billing, training and launch support. Total investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

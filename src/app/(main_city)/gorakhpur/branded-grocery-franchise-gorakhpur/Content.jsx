@@ -6,6 +6,7 @@ const seoMeta = {
   title: "Branded Grocery Franchise in Gorakhpur | The Buyzaar Mart",
   description:
     "Start a branded grocery franchise in Gorakhpur with The Buyzaar Mart. Trusted brand, POS billing and stock take-back, from 18.5 Lakh. Apply today!",
+
 };
 
 const localBusinessSchema = {
@@ -66,6 +67,7 @@ const faqItems = [
     question: "What is the minimum investment?",
     answer:
       "A single unit starts from 18.5 Lakh, depending on format, area, stock and interiors.",
+
   },
   {
     question: "Do I need retail experience?",
@@ -118,6 +120,7 @@ const sections = [
       "The brand gives you a ready identity, so customers can recognise and trust your store from the first day.",
       "The Buyzaar Mart offers this model in Gorakhpur through Mini Mart, Super Mart and Hyper Mart formats.",
       "Investment starts from 18.5 Lakh, and the brand indicates an effective gross margin of 18–20% on sales.",
+
       "This page explains what a brand adds to a grocery business and how The Buyzaar Mart supports you in building local trust.",
     ],
   },
@@ -327,6 +330,7 @@ const sections = [
         title: "Investment",
         items: [
           "The investment starts from 18.5 Lakh for a single unit and depends on format and area.",
+
           "It covers stock, interior, software fee, franchise fee including 18% GST and security deposit.",
           "The investment calculator on the franchise page gives an estimate for your size.",
           "Rent for the premises is paid by the franchise partner.",

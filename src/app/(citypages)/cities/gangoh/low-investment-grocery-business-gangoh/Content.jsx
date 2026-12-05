@@ -111,6 +111,7 @@ const Content = () => {
               <li><strong>Store Size:</strong> 600-1,000 sq. ft.</li>
               <li><strong>Best For:</strong> Residential neighborhoods, colony markets</li>
               <li><strong>Investment Range:</strong> Starting from 18.5 Lakhs</li>
+
               <li><strong>Ideal For:</strong> First-time entrepreneurs</li>
             </ul>
 
@@ -245,6 +246,7 @@ const Content = () => {
                 <p className="mt-2">
                   The Buyzaar Mart offers a Mini Mart format starting from approximately
                   18.5 Lakhs, making it one of the most accessible low investment grocery
+
                   franchise opportunities available in semi-urban markets like Gangoh.
                 </p>
               </div>

@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Starting From 18.5 Lakh in Agra | The Buyzaar Mart",
   description:
     "The Buyzaar Mart offers a mart franchise starting from 18.5 Lakh in Agra through its Mini Mart format with company-managed operations, structured support, and a transparent investment breakdown.",
+
   url: "https://www.thebuyzaarmart.com/agra/mart-franchise-starting-from-15-lakh-agra",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "Entry-level mart franchise format starting from approximately 18.5 Lakh in Agra.",
+
       },
       {
         "@type": "Offer",
@@ -56,6 +58,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "Can I really start a mart franchise in Agra for 18.5 Lakh?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes, the Mini Mart format starts at approximately ₹15,25,000 at 600 sqft.",
@@ -64,6 +67,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What does the 18.5 Lakh investment include?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Stock, interior, software fee, franchise fee, and a refundable security deposit.",
@@ -143,6 +147,7 @@ const Content = () => {
           <div className="max-w-4xl space-y-4 font-serif font-medium leading-relaxed text-gray-700">
             <h1 className="mt-8 text-2xl font-medium text-gray-900 sm:text-3xl">
               Mart Franchise Starting From 18.5 Lakh in Agra
+
             </h1>
 
             <p>
@@ -155,6 +160,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Why a 18.5 Lakh Entry Point Matters for Investors
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -162,6 +168,7 @@ const Content = () => {
               <li>Many prospective franchisees are interested in retail but are hesitant to commit large sums without first understanding the business model.</li>
               <li>Starting with a smaller format allows investors to test the organized retail business model before considering an upgrade to a larger format later.</li>
               <li>A 18.5 Lakh starting point is significantly more approachable compared to many larger-format retail franchise opportunities in the market.</li>
+
               <li>This entry-level option is particularly relevant in a Tier 2 city like Agra, where real estate and operational costs remain comparatively accessible.</li>
             </ul>
 
@@ -215,6 +222,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               What the 18.5 Lakh Investment Includes
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -342,6 +350,7 @@ const Content = () => {
             <div className="mt-4 space-y-4">
               <div>
                 <h3 className="font-medium text-gray-900">Q1. Can I really start a mart franchise in Agra for 18.5 Lakh?</h3>
+
                 <p className="mt-2">
                   Yes, the Mini Mart format starts at approximately ₹15,25,000 at 600 sqft.
                 </p>
@@ -349,6 +358,7 @@ const Content = () => {
 
               <div>
                 <h3 className="font-medium text-gray-900">Q2. What does the 18.5 Lakh investment include?</h3>
+
                 <p className="mt-2">
                   Stock, interior, software fee, franchise fee, and a refundable security deposit.
                 </p>

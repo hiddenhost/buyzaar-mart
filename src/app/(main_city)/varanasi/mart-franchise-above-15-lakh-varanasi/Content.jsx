@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Mart Franchise Above 18.5 lakh in Varanasi | The Buyzaar Mart",
   description:
     "Buyzaar Mart offers mart franchise opportunities above 18.5 Lakh in Varanasi with Super Mart and Hyper Mart formats, FOCM and FOCO options, POS billing, inventory management, and full franchise support.",
+
   url: "https://www.thebuyzaarmart.com/varanasi/mart-franchise-above-15-lakh-in-varanasi",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Super Mart",
         description:
           "A full-service neighbourhood supermarket format for dense residential and semi-commercial zones in Varanasi, suited for larger investment levels above 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -50,6 +52,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What formats are available for a mart franchise above 18.5 Lakh in Varanasi?",
+
       acceptedAnswer: {
         "@type": "Answer",
         text: "Primarily Super Mart and Hyper Mart, depending on budget and space.",
@@ -141,6 +144,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>An investment above 18.5 Lakh typically unlocks a larger store format, which means more shelf space, a wider product assortment, and the ability to serve a bigger customer catchment.</li>
+
               <li>Varanasi's dense population, along with continuous pilgrim and tourist footfall, supports higher-volume stores that can generate stronger daily sales than a compact outlet.</li>
               <li>Rapidly developing residential areas such as Sarnath Road, Chandpur, and outer colony zones are well suited to mid-to-large format stores that can serve an entire neighbourhood in one visit.</li>
               <li>A bigger investment generally allows for a more complete one-stop-shop experience — groceries, fresh produce, frozen foods, personal care, home care, and more — increasing average basket size per customer.</li>
@@ -150,6 +154,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Store Formats Available Above 18.5 Lakh Investment
+
             </h2>
 
             <div className="space-y-4">
@@ -178,6 +183,7 @@ const Content = () => {
 
             <p>
               Applicants with a budget starting just above 18.5 Lakh should note that a full Super Mart typically requires closer to ₹26.63 lakh; a written, location-specific quote is essential to confirm exact figures for a Varanasi site.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -223,6 +229,7 @@ const Content = () => {
 
             <ol className="list-decimal space-y-2 pl-6">
               <li>Step 1 – Submit an inquiry: Fill out the franchise inquiry form on the official website, specifying your budget range above 18.5 Lakh and interest in Varanasi.</li>
+
               <li>Step 2 – Discuss format options: A franchise advisor helps determine whether Super Mart or Hyper Mart fits your investment level, space availability, and business goals.</li>
               <li>Step 3 – Identify or propose a location: Share details of your available commercial space or ask for guidance on suitable Varanasi localities for a larger format.</li>
               <li>Step 4 – Location survey and approval: The brand's team evaluates the site for footfall potential, catchment density, and commercial viability specific to a Super Mart or Hyper Mart.</li>
@@ -238,6 +245,7 @@ const Content = () => {
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
               Who Should Consider a Franchise Above 18.5 Lakh
+
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -280,6 +288,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">
                   Q1. What formats are available for a mart franchise above 18.5 Lakh in Varanasi?
+
                 </h3>
                 <p className="mt-2">
                   Primarily Super Mart and Hyper Mart, depending on budget and space.

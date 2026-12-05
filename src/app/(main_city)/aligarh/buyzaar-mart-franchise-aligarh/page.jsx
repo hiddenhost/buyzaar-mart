@@ -5,6 +5,7 @@ import Services from "@/app/components/Services";
 
 export const metadata = {
   title: "Buyzaar Mart Franchise in Aligarh | Grocery Business Opportunity from 18.5 Lakh",
+
   description:
     "Explore The Buyzaar Mart franchise in Aligarh — market opportunity, investment models, profit margins, product categories, and why the city is ready for organized retail.",
   keywords: [
@@ -37,6 +38,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Buyzaar Mart Franchise in Aligarh | Grocery Business Opportunity from 18.5 Lakh",
+
     description:
       "Explore The Buyzaar Mart franchise in Aligarh — market opportunity, investment models, profit margins, product categories, and why the city is ready for organized retail.",
     url: "https://www.thebuyzaarmart.com/aligarh/buyzaar-mart-franchise-aligarh",
@@ -55,6 +57,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Buyzaar Mart Franchise in Aligarh | Grocery Business Opportunity from 18.5 Lakh",
+
     description:
       "Explore The Buyzaar Mart franchise in Aligarh — market opportunity, investment models, profit margins, product categories, and why the city is ready for organized retail.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],

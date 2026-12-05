@@ -59,6 +59,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh for a Mini Mart under the FOCM model. Super Mart formats require higher investment starting from approximately ₹25 lakh, depending on store size and location.",
+
       },
     },
     {
@@ -388,6 +389,7 @@ const Content = () => {
               <p>
                 <span className="font-semibold">1. Low Investment, High Support</span>{" "}
                 Starting from 18.5 Lakh, The Buyzaar Mart offers one of the most accessible
+
                 entry points into organised retail franchising in India. The brand ensures
                 you get full value for your investment through professional setup,
                 technology, and ongoing support.
@@ -517,6 +519,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh for a Mini Mart under the FOCM
+
                   model. Super Mart formats require higher investment starting from
                   approximately ₹25 lakh, depending on store size and location.
                 </p>

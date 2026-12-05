@@ -67,6 +67,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Mini Mart generally starts from 18.5 Lakh and may go higher depending on size and locality. Larger formats such as Super Mart require significantly higher investment based on area, setup, stock, and operating model.",
+
       },
     },
     {
@@ -508,6 +509,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart usually starts from 18.5 Lakh and can increase
+
                   depending on size and locality. A larger format such as Super
                   Mart requires significantly higher capital based on area,
                   setup, stock depth, and the chosen operating model.

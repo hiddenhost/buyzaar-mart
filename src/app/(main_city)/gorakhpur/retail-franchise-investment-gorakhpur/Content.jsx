@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Retail Franchise Investment in Gorakhpur | The Buyzaar Mart",
   description:
     "Explore retail franchise investment in Gorakhpur with The Buyzaar Mart. Mini Mart from 18.5 Lakh, FOCM and FOCO models, POS technology, training, and full support.",
+
   url: "https://www.thebuyzaarmart.com/gorakhpur/retail-franchise-investment-gorakhpur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -32,6 +33,7 @@ const localBusinessSchema = {
         name: "Mini Mart",
         description:
           "A 600 to 1,000 sq. ft. retail franchise format for compact Gorakhpur residential areas and neighbourhood markets, with investment generally starting from 18.5 Lakh.",
+
       },
       {
         "@type": "Offer",
@@ -59,6 +61,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "A Mini Mart starts from about 18.5 Lakh and generally ranges up to ₹22 Lakh, depending on size and location.",
+
       },
     },
     {
@@ -155,6 +158,7 @@ const Content = () => {
                 The Buyzaar Mart, known as &quot;Your Friendly Neighbourhood
                 Store,&quot; offers a structured supermarket franchise with
                 formats starting from 18.5 Lakh. The brand is headquartered in
+
                 Noida and is expanding across Uttar Pradesh, NCR, and North India
                 with a technology-enabled, company-supported model.
               </li>
@@ -372,6 +376,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 A Mini Mart typically requires approximately 18.5 Lakh to ₹22 Lakh,
+
                 depending on store size, location, and the condition of the
                 premises. The final figure for your Gorakhpur site is confirmed
                 after the franchise team reviews it.
@@ -620,6 +625,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   A Mini Mart starts from about 18.5 Lakh and generally ranges up
+
                   to ₹22 Lakh, depending on size and location.
                 </p>
               </div>
@@ -716,6 +722,7 @@ const Content = () => {
                 </li>
                 <li>
                   Retail franchise investment begins from approximately 18.5 Lakh,
+
                   subject to final site assessment, store format, premises
                   condition, and agreement terms.
                 </li>

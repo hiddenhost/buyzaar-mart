@@ -7,6 +7,7 @@ export const metadata = {
   title: "How to Start Grocery Store Franchise Gorakhpur | Buyzaar Mart",
   description:
     "Learn how to start a grocery store franchise in Gorakhpur with The Buyzaar Mart. Cost from 18.5 Lakh, store setup, stocking, launch plan and full support.",
+
   keywords: [
     "how to start grocery store franchise gorakhpur",
     "grocery store franchise in gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "How to Start Grocery Store Franchise Gorakhpur | Buyzaar Mart",
     description:
       "Learn how to start a grocery store franchise in Gorakhpur with The Buyzaar Mart. Cost from 18.5 Lakh, store setup, stocking, launch plan and full support.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/how-to-start-grocery-store-franchise-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "How to Start Grocery Store Franchise Gorakhpur | Buyzaar Mart",
     description:
       "Learn how to start a grocery store franchise in Gorakhpur with The Buyzaar Mart. Cost from 18.5 Lakh, store setup, stocking, launch plan and full support.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

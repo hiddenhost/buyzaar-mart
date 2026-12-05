@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Profitable Franchise in Faridabad - The Buyzaar Mart",
   description:
     "Explore The Buyzaar Mart franchise opportunity in Faridabad with Supermart formats, FOCM and FOCO models, organised retail support, and investment options starting from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/faridabad/profitable-franchise-faridabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh for the Mini Mart format.",
+
       },
     },
     {
@@ -499,6 +501,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh for the Mini Mart
+
                   format.
                 </p>
               </div>

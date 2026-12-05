@@ -75,6 +75,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It is presented as starting from around 18.5 Lakh in total, depending on format and area.",
+
       },
     },
     {
@@ -205,6 +206,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Total investment: The Buyzaar Mart presents its supermarket franchise as starting from around 18.5 Lakh in total. The final figure varies with the format and store area you choose.</li>
+
               <li>Gross margin: The brand states an effective gross margin of 18-20% for franchise partners. Net returns depend on sales volume, rent, staff and operating costs, so plan with conservative numbers.</li>
               <li>Plan with the calculator: The franchise page includes an investment calculator for Mini Mart, Super Mart and Hyper Mart. Use it together with a call to the franchise team for a personalised estimate.</li>
             </ul>
@@ -314,6 +316,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It is presented as starting from around 18.5 Lakh in total, depending on format and area.
+
                 </p>
               </div>
 

@@ -7,6 +7,7 @@ export const metadata = {
   title: "Grocery Business Opportunity Kanpur | The Buyzaar Mart Franchise",
   description:
     "Explore the best grocery business opportunity in Kanpur with The Buyzaar Mart. Start your own Mini Mart, Super Mart, or Hyper Mart franchise from 18.5 Lakh with full setup, supply chain & ongoing support. Apply now",
+
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/kanpur/grocery-store-franchise-in-kanpur",
@@ -15,6 +16,7 @@ export const metadata = {
     title: "Grocery Business Opportunity Kanpur | The Buyzaar Mart Franchise",
     description:
       "Explore the best grocery business opportunity in Kanpur with The Buyzaar Mart. Start your own Mini Mart, Super Mart, or Hyper Mart franchise from 18.5 Lakh with full setup, supply chain & ongoing support. Apply now",
+
     url: "https://www.thebuyzaarmart.com/kanpur/grocery-store-franchise-in-kanpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -33,6 +35,7 @@ export const metadata = {
     title: "Grocery Business Opportunity Kanpur | The Buyzaar Mart Franchise",
     description:
       "Explore the best grocery business opportunity in Kanpur with The Buyzaar Mart. Start your own Mini Mart, Super Mart, or Hyper Mart franchise from 18.5 Lakh with full setup, supply chain & ongoing support. Apply now",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

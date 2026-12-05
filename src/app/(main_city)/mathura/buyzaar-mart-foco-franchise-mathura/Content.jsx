@@ -8,6 +8,7 @@ const pageTitle =
 const pageDescription =
   "Invest in a Buyzaar Mart FOCO franchise in Mathura — company-operated retail model, low involvement, 18.5 Lakh investment, and full operational support.";
 
+
 const pageKeywords =
   "Buyzaar Mart FOCO franchise Mathura, FOCO franchise model India, franchise owned company operated Mathura, grocery FOCO franchise Mathura, passive retail investment Mathura, low involvement franchise Mathura, Buyzaar Mart FOCO investment, supermarket FOCO franchise, FOCO vs FOCM franchise, company operated grocery store Mathura, retail investment for professionals Mathura, NRI franchise investment Mathura, grocery franchise passive income Mathura, FOCO franchise eligibility Mathura, Buyzaar Mart FOCO profit sharing, franchise without daily management Mathura, supermarket investment model Mathura, FOCO franchise application process, grocery franchise ROI Mathura, Buyzaar Mart company operated model, FOCO retail franchise Uttar Pradesh";
 
@@ -46,6 +47,7 @@ const contentSections = [
     title: "Investment Required for a FOCO Franchise in Mathura",
     points: [
       "Minimum investment for a Buyzaar Mart FOCO franchise in Mathura starts from 18.5 Lakh onwards, depending on the store format selected.",
+
       "Investment components typically include stock, interior setup, POS or software fee, franchise fee inclusive of 18% GST, and a refundable security deposit.",
       "Since the company handles staffing and daily operations, a portion of the investment may also account for operational management costs specific to the FOCO arrangement.",
       "Franchise partners can use the brand&apos;s online investment calculator to get a store-specific cost estimate before applying.",
@@ -171,6 +173,7 @@ const faqs = [
     question: "What is the minimum investment for a FOCO franchise in Mathura?",
     answer:
       "The minimum investment starts from 18.5 Lakh onwards, depending on the selected store format, property size, and location.",
+
   },
   {
     question: "Who is the FOCO model best suited for?",
@@ -339,6 +342,7 @@ const Content = () => {
 
                 <li>
                   Start with an investment from 18.5 Lakh onwards, depending on
+
                   the selected Mini Mart, Super Mart, or Hyper Mart format.
                 </li>
 

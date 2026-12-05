@@ -8,6 +8,7 @@ export const metadata = {
   title: "Grocery Franchise Opportunity in Rampur | The Buyzaar Mart",
   description:
     "Start a grocery franchise in Rampur with The Buyzaar Mart. Choose FOCM or FOCO, with POS billing, training and launch support. Total investment from 18.5 Lakh.",
+
   keywords: [
     "grocery franchise opportunity rampur",
     "grocery franchise rampur",
@@ -42,6 +43,7 @@ export const metadata = {
     title: "Grocery Franchise Opportunity in Rampur | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Rampur with The Buyzaar Mart. Choose FOCM or FOCO, with POS billing, training and launch support. Total investment from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/rampur/grocery-franchise-opportunity-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,6 +62,7 @@ export const metadata = {
     title: "Grocery Franchise Opportunity in Rampur | The Buyzaar Mart",
     description:
       "Start a grocery franchise in Rampur with The Buyzaar Mart. Choose FOCM or FOCO, with POS billing, training and launch support. Total investment from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

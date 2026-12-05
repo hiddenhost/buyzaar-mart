@@ -7,6 +7,7 @@ export const metadata = {
   title: "How to Take Grocery Mart Franchise in Gorakhpur | The Buyzaar Mart",
   description:
     "Learn how to take a grocery mart franchise in Gorakhpur with The Buyzaar Mart. Investment from 18.5 Lakh, FOCM and FOCO models, full support. Apply now.",
+
   keywords: [
     "how to take franchise of grocery mart in gorakhpur",
     "grocery mart franchise gorakhpur",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "How to Take Grocery Mart Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Learn how to take a grocery mart franchise in Gorakhpur with The Buyzaar Mart. Investment from 18.5 Lakh, FOCM and FOCO models, full support. Apply now.",
+
     url: "https://www.thebuyzaarmart.com/gorakhpur/how-to-take-franchise-of-grocery-mart-in-gorakhpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "How to Take Grocery Mart Franchise in Gorakhpur | The Buyzaar Mart",
     description:
       "Learn how to take a grocery mart franchise in Gorakhpur with The Buyzaar Mart. Investment from 18.5 Lakh, FOCM and FOCO models, full support. Apply now.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

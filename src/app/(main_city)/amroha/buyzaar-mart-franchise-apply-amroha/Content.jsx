@@ -9,6 +9,7 @@ const localBusinessSchema = {
   name: "Buyzaar Mart Franchise Apply in Amroha | Supermarket Franchise",
   description:
     "Apply for a Buyzaar Mart franchise in Amroha. Total investment starts from 18.5 Lakh with FOCM and FOCO models, POS, training and full support. Submit your inquiry today.",
+
   url: "https://www.thebuyzaarmart.com/amroha/buyzaar-mart-franchise-apply-amroha",
   telephone: "+919217991727",
   address: {
@@ -68,6 +69,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "It starts from a total of 18.5 Lakh, and the final figure depends on the store format and area.",
+
       },
     },
     {
@@ -233,6 +235,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Buyzaar Mart supermarket franchise starts from a total investment of 18.5 Lakh, and the final amount depends on the store format and the area in square feet that you choose for your Amroha outlet.
+
               </li>
               <li>
                 The total includes stock, interior setup, software, the franchise fee with GST and the security deposit, so you can plan your capital as one clear figure instead of discovering extra costs after you have already started.
@@ -488,6 +491,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, and the final figure depends on the store format and area.
+
                 </p>
               </div>
 
@@ -552,6 +556,7 @@ const Content = () => {
               <ul className="mb-4 list-disc space-y-2 pl-6 text-gray-800">
                 <li>
                   The Buyzaar Mart offers a supermarket franchise in Amroha, starting from 18.5 Lakh total investment with FOCM and FOCO models.
+
                 </li>
                 <li>
                   Get POS, training, supply chain and full launch support after approval.

@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Affordable Franchise Store in Kanpur - The Buyzaar Mart",
   description:
     "Start an affordable franchise store in Kanpur with The Buyzaar Mart. Explore the FOCM model, 18.5 Lakh starting investment, store formats, inventory support, and complete launch assistance.",
+
   url: "https://www.thebuyzaarmart.com/kanpur/affordable-franchise-store-kanpurr",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh. The exact amount depends on the store format, location, and setup requirements.",
+
       },
     },
     {
@@ -122,6 +124,7 @@ const Content = () => {
 
             <p>
               With a starting investment from 18.5 Lakh, this is positioned as
+
               one of the more accessible supermarket franchise opportunities for
               the Kanpur market.
             </p>
@@ -246,6 +249,7 @@ const Content = () => {
               One of the strongest reasons to consider The Buyzaar Mart in
               Kanpur is the relatively affordable entry cost. The franchise is
               available starting from 18.5 Lakh, making it competitive compared
+
               with many other organised supermarket franchise opportunities.
             </p>
 
@@ -454,6 +458,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh. The final amount
+
                   depends on the store format, exact location, and setup
                   requirements.
                 </p>

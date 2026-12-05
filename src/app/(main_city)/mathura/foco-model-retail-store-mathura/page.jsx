@@ -7,6 +7,7 @@ export const metadata = {
   title: "FOCO Model Retail Store in Mathura | The Buyzaar Mart",
   description:
     "Explore the FOCO (Franchise Owned, Company Operated) retail model with The Buyzaar Mart in Mathura — passive ownership, professional operations, from 18.5 Lakh.",
+
   keywords: [
     "foco model retail store Mathura",
     "franchise owned company operated",
@@ -39,6 +40,7 @@ export const metadata = {
     title: "FOCO Model Retail Store in Mathura | The Buyzaar Mart",
     description:
       "Explore the FOCO (Franchise Owned, Company Operated) retail model with The Buyzaar Mart in Mathura — passive ownership, professional operations, from 18.5 Lakh.",
+
     url: "https://www.thebuyzaarmart.com/mathura/foco-model-retail-store-mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,6 +59,7 @@ export const metadata = {
     title: "FOCO Model Retail Store in Mathura | The Buyzaar Mart",
     description:
       "Explore the FOCO (Franchise Owned, Company Operated) retail model with The Buyzaar Mart in Mathura — passive ownership, professional operations, from 18.5 Lakh.",
+
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

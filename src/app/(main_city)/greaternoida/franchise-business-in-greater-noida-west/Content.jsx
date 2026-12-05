@@ -8,6 +8,7 @@ const localBusinessSchema = {
   name: "Franchise Business in Greater Noida West - Build Your Own Retail Empire with The Buyzaar Mart",
   description:
     "Explore The Buyzaar Mart franchise business opportunity in Greater Noida West with Mini Mart, Super Mart, and Hyper Mart formats under the FOCM model, strong brand support, and investment starting from 18.5 Lakh.",
+
   url: "https://www.thebuyzaarmart.com/greater-noida-west/franchise-business-in-greater-noida-west",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -35,6 +36,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "The minimum investment starts from 18.5 Lakh for the Mini Mart format covering 600 to 1,000 sq. ft. This includes opening stock, store interior, POS software, franchise fee including 18% GST, and a refundable security deposit. Super Mart and Hyper Mart investments are higher and depend on store area.",
+
       },
     },
     {
@@ -133,6 +135,7 @@ const Content = () => {
               neighbourhood supermarket built for the modern resident, available
               to local entrepreneurs at a genuinely affordable investment
               starting from 18.5 Lakh.
+
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -340,6 +343,7 @@ const Content = () => {
             <p>
               <span className="font-semibold">Starting Investment:</span> From
               18.5 Lakh
+
             </p>
 
             <p>
@@ -587,6 +591,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment starts from 18.5 Lakh for the Mini Mart
+
                   format (600&ndash;1,000 sq. ft.), covering opening stock,
                   store interior, POS software, franchise fee (18% GST
                   included), and a refundable security deposit. Super Mart and

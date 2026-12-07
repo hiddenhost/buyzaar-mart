@@ -32285,7 +32285,7 @@ export const blogs = [
   author: "The Buyzaar Mart",
   date: "2026-12-02",
   readTime: "8 min read",
-  image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796229589/monthly-operating-expenses-of-a-grocery-store-complete-list_aiujhc.jpg", // Add Cloudinary image URL here
+  image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796229726/how-to-read-your-stores-profit-and-loss-statement-guide_trzmvc.jpg", // Add Cloudinary image URL here
   content: "Learn how to read your store's profit and loss statement step by step. A simple guide for first-time grocery owners on sales, margins, expenses and net profit.",
   tags: [
     "How to Read Profit and Loss Statement",
@@ -32456,13 +32456,13 @@ export const blogs = [
       url: "https://www.thebuyzaarmart.com/blog/how-to-read-your-stores-profit-and-loss-statement-guide",
       title: "How to Read Your Store's Profit and Loss Statement: Guide",
       description: "Learn how to read your store's profit and loss statement step by step. A simple guide for first-time grocery owners on sales, margins, expenses and net profit.",
-      images: [{ url: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1786612434/how-to-read-your-stores-profit-and-loss-statement-guide.jpg", width: 1200, height: 630, alt: "How to Read Your Store's Profit and Loss Statement: Guide" }]
+      images: [{ url: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796229726/how-to-read-your-stores-profit-and-loss-statement-guide_trzmvc.jpg", width: 1200, height: 630, alt: "How to Read Your Store's Profit and Loss Statement: Guide" }]
     },
     twitter: {
       card: "summary_large_image",
       title: "How to Read Your Store's Profit and Loss Statement: Guide",
       description: "Read your grocery store P&L step by step: sales, COGS, gross margin, expenses and net profit for first-time owners.",
-      images: ["https://res.cloudinary.com/dt8wjpf9e/image/upload/v1786612434/how-to-read-your-stores-profit-and-loss-statement-guide.jpg"]
+      images: ["https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796229726/how-to-read-your-stores-profit-and-loss-statement-guide_trzmvc.jpg"]
     },
     icons: { icon: "/favicon-v2.ico" }
   }
@@ -33234,16 +33234,541 @@ export const blogs = [
       url: "https://www.thebuyzaarmart.com/blog/cooking-oil-ghee-category-margins-and-stocking-tips",
       title: "Cooking Oil & Ghee Category: Margins and Stocking Tips",
       description: "Understand margins in the cooking oil, ghee and edible oil category and learn smart stocking tips for pack sizes, brands, storage and price swings to protect profit.",
-      images: [{ url: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1786612434/cooking-oil-ghee-category-margins-and-stocking-tips.jpg", width: 1200, height: 630, alt: "Cooking Oil & Ghee Category: Margins and Stocking Tips" }]
+      images: [{ url: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230728/cooking-oil-ghee-category-margins-and-stocking-tips_xhlyut.jpg", width: 1200, height: 630, alt: "Cooking Oil & Ghee Category: Margins and Stocking Tips" }]
     },
     twitter: {
       card: "summary_large_image",
       title: "Cooking Oil & Ghee Category: Margins and Stocking Tips",
       description: "Learn margins and stocking tips for cooking oil and ghee, including pack sizes, storage, price swings and festival demand.",
-      images: ["https://res.cloudinary.com/dt8wjpf9e/image/upload/v1786612434/cooking-oil-ghee-category-margins-and-stocking-tips.jpg"]
+      images: ["https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230728/cooking-oil-ghee-category-margins-and-stocking-tips_xhlyut.jpg"]
     },
     icons: { icon: "/favicon-v2.ico" }
   }
-})
+}),
+
+{
+  id: 124,
+  slug: "pulses-and-dal-price-swings-protect-grocery-margins",
+  title: "Pulses and Dal Price Swings: Protect Grocery Margins",
+  subtitle: "Learn how grocery stores protect margins from pulses and dal price swings with smart buying, replacement-cost pricing, stock control and storage tips.",
+  category: "Grocery Retail | Category Management",
+  author: "The Buyzaar Mart Team",
+  date: "2026-12-04",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796470377/pulses-and-dal-price-swings-protect-grocery-margins_ibi9gs.jpg",
+  content: "Pulses and dal prices can move quickly. Learn how grocery stores protect margins with smart buying, replacement-cost pricing, stock control and storage tips.",
+  tags: [
+    "Pulses and Dal Price Swings",
+    "How Grocery Stores Protect Margins",
+    "Dal Price Fluctuation in Grocery Store",
+    "Pulses Margin in Kirana Store",
+    "Toor Dal Price Changes Retail",
+    "How to Price Pulses in a Grocery Store",
+    "Pulses Stocking Tips",
+    "Dal Storage Tips for Grocery Store",
+    "Grocery Store Margin Protection",
+    "Replacement Cost Pricing in Retail",
+    "Pulses Category Management",
+    "Loose vs Packed Pulses Margin",
+    "Grocery Store Inventory Management",
+    "Staples Price Volatility India",
+    "Retail Pricing Strategy for Grocery",
+    "Grocery Store Profit Tips",
+    "How to Buy Pulses Wholesale",
+    "Pulses Shelf Life and Storage",
+    "Festive Demand for Dal",
+    "Grocery Franchise Operations",
+    "Neighbourhood Store Staples",
+    "The Buyzaar Mart",
+    "Buyzaar Mart Franchise"
+  ],
+
+  fullContent: {
+    introduction: "Pulses such as toor, moong, urad, chana and masoor are daily-need staples in almost every Indian kitchen. They bring regular footfall and often decide whether a family treats your store as its main grocery stop. The category has high turnover and strong basket value, but it is also one of the most price-sensitive categories.",
+
+    sections: [
+      {
+        heading: "Why Pulses and Dal Are Important for Your Store",
+        content: [
+          { type: "bullets", items: [
+            "Pulses such as toor, moong, urad, chana and masoor are daily-need staples in almost every Indian kitchen.",
+            "They bring regular footfall and often decide whether a family treats your store as its main grocery stop.",
+            "The category has high turnover and strong basket value.",
+            "A single customer may buy several types of dal in one visit, which lifts your average bill.",
+            "It is also one of the most price-sensitive categories.",
+            "Rates can move within weeks, so stores that ignore price swings often lose margin without noticing."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Why Pulse and Dal Prices Keep Changing",
+        content: [
+          { type: "subheading", text: "Weather and Crop Output" },
+          { type: "bullets", items: [
+            "Monsoon timing, rainfall and crop damage directly affect how much pulse is harvested.",
+            "A poor season pushes prices up, while a bumper crop can push them down.",
+            "Different pulses are harvested at different times of the year, so price movement is rarely the same across all dals."
+          ]},
+          { type: "subheading", text: "Import and Export Policy" },
+          { type: "bullets", items: [
+            "India imports a share of its pulses, so import duties, quotas and global supply influence local prices.",
+            "Policy announcements can change wholesale rates quickly, sometimes within days."
+          ]},
+          { type: "subheading", text: "Government Rules and Stock Limits" },
+          { type: "bullets", items: [
+            "Authorities may announce stock limits or other measures during periods of high prices.",
+            "Traders and retailers should stay aware of such rules and follow them.",
+            "Minimum support prices and government procurement also shape market rates."
+          ]},
+          { type: "subheading", text: "Festive and Seasonal Demand" },
+          { type: "bullets", items: [
+            "Demand rises during festivals, wedding season and community events, and wholesale prices often rise with it.",
+            "Winter and summer cooking habits also change which dals sell faster."
+          ]},
+          { type: "subheading", text: "Supply Chain and Transport Costs" },
+          { type: "bullets", items: [
+            "Fuel prices, freight charges and mandi arrivals add to the cost you pay.",
+            "These small changes can add up across a month."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How Price Swings Hurt Grocery Margins",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Replacement cost risk:</strong> If you sell at yesterday&apos;s price while your next purchase costs more, your real margin shrinks even though the shelf price looks the same.",
+            "<strong>Inventory value loss:</strong> When wholesale rates fall, stock you bought at a higher rate becomes harder to sell at your planned margin.",
+            "<strong>Customer price shock:</strong> Sudden shelf price increases can make shoppers compare rates at nearby stores, which affects loyalty.",
+            "<strong>Cash flow pressure:</strong> Pulses are high-value goods. Buying too much at the wrong time locks up cash that you need for other categories."
+          ]}
+        ]
+      },
+
+      {
+        heading: "A Simple Illustrative Example",
+        content: [
+          { type: "bullets", items: [
+            "Suppose you buy toor dal at ₹110 per kg and sell it at ₹121 per kg, which is a 10% markup.",
+            "If the wholesale rate rises to ₹125 per kg and you keep selling at ₹121, you lose money on every kilogram you restock.",
+            "Repricing to match the new replacement cost, for example ₹138 per kg for a similar markup, protects your margin.",
+            "This example is illustrative only."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Smart Buying Strategies to Reduce Risk",
+        content: [
+          { type: "subheading", text: "Buy in Smaller, Frequent Lots" },
+          { type: "bullets", items: [
+            "When prices are volatile, order smaller quantities more often.",
+            "This limits your exposure if the market falls sharply after you buy.",
+            "Match your order size to your real weekly sales using POS data, not guesswork."
+          ]},
+          { type: "subheading", text: "Track Market Rates Regularly" },
+          { type: "bullets", items: [
+            "Check mandi rates, supplier price lists and nearby store prices at least twice a week during unstable periods.",
+            "Keep a simple price register or spreadsheet for each pulse, so you can spot trends early."
+          ]},
+          { type: "subheading", text: "Compare Multiple Suppliers" },
+          { type: "bullets", items: [
+            "Do not depend on a single supplier.",
+            "Get quotes from at least two or three trusted sources and compare quality, credit terms and delivery reliability.",
+            "Ask suppliers about volume-based discounts, but avoid overbuying just to earn a scheme."
+          ]},
+          { type: "subheading", text: "Time Your Bulk Purchases Carefully" },
+          { type: "bullets", items: [
+            "Consider buying slightly larger quantities before festivals or when prices are rising, but only if storage space, cash and shelf life allow it.",
+            "Avoid buying heavily at a market peak, since a later price fall will squeeze your margin."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Smart Pricing Strategies to Protect Margin",
+        content: [
+          { type: "subheading", text: "Price on Replacement Cost" },
+          { type: "bullets", items: [
+            "Set your shelf price based on what it will cost you to restock, not on what you paid for the old stock.",
+            "Review prices weekly, or even more often, during volatile periods."
+          ]},
+          { type: "subheading", text: "Keep a Healthy Margin Range per Pulse" },
+          { type: "bullets", items: [
+            "Different dals have different demand and competition.",
+            "Popular items like toor and moong often face tighter price comparison, while premium or specialty pulses can carry slightly higher margins.",
+            "Know your target margin for each product and track it through your POS report."
+          ]},
+          { type: "subheading", text: "Communicate Price Changes Gently" },
+          { type: "bullets", items: [
+            "Display clear price tags and update them promptly.",
+            "If customers ask, explain that market rates have changed.",
+            "Offer alternatives. If toor dal gets expensive, customers may choose masoor or moong for a few weeks, so guide them kindly."
+          ]},
+          { type: "subheading", text: "Use Combos and Basket Offers" },
+          { type: "bullets", items: [
+            "Combine pulses with rice, flour, spices or oil in value packs, so customers see overall savings while you protect your margin.",
+            "Our guide on <a href='https://www.thebuyzaarmart.com/blog/product-bundling-combo-offers-grocery-stores' style='color:#2563eb;'>product bundling and combo offers for grocery stores</a> shares practical ideas."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Stocking and Storage Tips for Pulses",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Store in a dry, clean, ventilated space:</strong> Moisture causes fungus and spoilage, while warm, humid corners attract pests.",
+            "<strong>Use airtight bins or sealed bags:</strong> This reduces insect damage and keeps products fresh. Keep sacks off the floor on pallets or racks.",
+            "<strong>Follow first-in, first-out:</strong> Sell older stock first and check packaging dates regularly.",
+            "<strong>Inspect for weevils and moisture:</strong> Open sacks periodically and check for insects, lumps, dust and odour. Remove affected stock quickly.",
+            "<strong>Handle loose and packed items separately:</strong> Loose pulses may offer better margins but need weighing, labour and wastage control. Packed products give consistency and easier billing, though margins may be tighter.",
+            "<strong>Follow labelling and tax rules:</strong> Pre-packed and labelled products have specific labelling and GST requirements. Confirm details with your CA, and read our guide on <a href='https://www.thebuyzaarmart.com/blog/income-tax-and-gst-on-franchise-profits-guide-for-owners' style='color:#2563eb;'>income tax and GST on franchise profits</a>."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Operational Habits That Protect Profit",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Track category margins monthly:</strong> Review your pulse sales and margins alongside your full accounts.",
+            "Our guide on <a href='https://www.thebuyzaarmart.com/blog/how-to-read-your-stores-profit-and-loss-statement-guide' style='color:#2563eb;'>how to read your store&apos;s profit and loss statement</a> explains the basics.",
+            "<strong>Control your running costs:</strong> Lower wastage, electricity and staff costs give you more room to absorb price swings.",
+            "See our list of <a href='https://www.thebuyzaarmart.com/blog/monthly-operating-expenses-of-a-grocery-store-complete-list' style='color:#2563eb;'>monthly operating expenses of a grocery store</a>.",
+            "<strong>Limit credit on high-value staples:</strong> Large pulse purchases on udhaar can strain your cash.",
+            "Read our guide on <a href='https://www.thebuyzaarmart.com/blog/udhaar-and-khata-management-in-a-grocery-store-safe-credit' style='color:#2563eb;'>udhaar and khata management in a grocery store</a>.",
+            "<strong>Protect stock from loss:</strong> Fire, theft and water damage can ruin high-value stock, so review your cover in our post on <a href='https://www.thebuyzaarmart.com/blog/insurance-for-a-grocery-store-what-cover-do-you-need' style='color:#2563eb;'>insurance for a grocery store</a>."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Mistakes to Avoid",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Not updating shelf prices on time:</strong> This quietly cuts your margin on every sale.",
+            "<strong>Overstocking at high prices:</strong> You may be left with costly stock when the market corrects.",
+            "<strong>Ignoring quality:</strong> Poor grading, stones, dust or old stock hurt trust even if the price is low.",
+            "<strong>Relying on one supplier:</strong> A single source leaves you exposed to price hikes and supply gaps.",
+            "<strong>Skipping stock checks:</strong> Pests and moisture can damage a whole sack before you notice."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How Buyzaar Mart Helps Owners Manage Price Swings",
+        content: [
+          { type: "bullets", items: [
+            "The Buyzaar Mart follows the FOCM (Franchise Owned, Company Managed) model, where the company supports purchasing, supply chain and inventory. This reduces the guesswork behind buying decisions in volatile categories like pulses.",
+            "Stores use a POS-enabled billing system and CRM, so owners can track sales by category and see which items move fast and which sit on shelves.",
+            "The brand highlights an effective gross margin of 18 to 20% and a wide product range of daily-need items under one roof, with a dedicated account manager supporting operations.",
+            "Mini Mart franchise setup starts from ₹18.5 lakh. To learn more about running a well-supported neighbourhood store, visit <a href='https://www.thebuyzaarmart.com/franchise' style='color:#2563eb;'>thebuyzaarmart.com/franchise</a> or call <a href='tel:+919217991727' style='color:#2563eb;'>+91 9217991727</a>."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Why do dal prices change so often?",
+      answer: "Weather, crop output, import policy, festive demand and transport costs all influence pulse prices, so rates can shift within weeks."
+    },
+    {
+      question: "How can a grocery store protect its margin when dal prices rise?",
+      answer: "Price on replacement cost, buy in smaller lots, compare suppliers and update shelf prices quickly."
+    },
+    {
+      question: "Is it better to sell loose or packed pulses?",
+      answer: "Loose pulses may give a higher margin but need more handling and wastage control. Packed pulses are easier to bill and store."
+    },
+    {
+      question: "How should I store pulses to avoid spoilage?",
+      answer: "Keep them in a dry, clean, ventilated space, use airtight containers or sealed bags, follow first-in, first-out and check for pests regularly."
+    }
+  ],
+
+  metaTags: {
+    title: "Pulses and Dal Price Swings: Protect Grocery Margins",
+    description: "Learn how grocery stores protect margins from pulses and dal price swings with smart buying, replacement-cost pricing, stock control and storage tips.",
+    keywords: "pulses and dal price swings, how grocery stores protect margins, dal price fluctuation in grocery store, pulses margin in kirana store, toor dal price changes retail, how to price pulses in a grocery store, pulses stocking tips, dal storage tips for grocery store, grocery store margin protection, replacement cost pricing in retail, pulses category management, loose vs packed pulses margin, grocery store inventory management, staples price volatility India, retail pricing strategy for grocery, grocery store profit tips, how to buy pulses wholesale, pulses shelf life and storage, festive demand for dal, grocery franchise operations, neighbourhood store staples, The Buyzaar Mart, Buyzaar Mart franchise",
+    alternates: {
+      canonical: "https://www.thebuyzaarmart.com/blog/pulses-and-dal-price-swings-protect-grocery-margins"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.thebuyzaarmart.com/blog/pulses-and-dal-price-swings-protect-grocery-margins",
+      title: "Pulses and Dal Price Swings: Protect Grocery Margins",
+      description: "Learn how grocery stores protect margins from pulses and dal price swings with smart buying, replacement-cost pricing, stock control and storage tips.",
+      images: [{ url: "/favicon-v2.ico", width: 1200, height: 630, alt: "Pulses and Dal Price Swings: Protect Grocery Margins — The Buyzaar Mart" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Pulses and Dal Price Swings: Protect Grocery Margins",
+      description: "Learn how grocery stores protect margins from pulses and dal price swings with smart buying, replacement-cost pricing, stock control and storage tips.",
+      images: ["/favicon-v2.ico"]
+    },
+    icons: { icon: "/favicon-v2.ico" }
+  }
+},
+
+{
+  id: 125,
+  slug: "tea-coffee-health-drinks-category-steady-seller-for-grocery-stores",
+  title: "Tea, Coffee &amp; Health Drinks: A Steady Grocery Seller",
+  subtitle: "Tea, coffee and health drinks are steady sellers for grocery stores. Learn margins, demand patterns, stocking tips and storage advice to grow this category.",
+  category: "Grocery Retail | Category Management",
+  author: "The Buyzaar Mart Team",
+  date: "2026-12-05",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796470530/tea-coffee-health-drinks-category-steady-seller-for-grocery-stores_hc7tuq.jpg",
+  content: "Tea, coffee and health drinks are steady sellers for grocery stores. Learn margins, demand patterns, stocking tips and storage advice to grow this category.",
+  tags: [
+    "Tea Coffee and Health Drinks Category",
+    "Tea Category in Grocery Store",
+    "Coffee Stocking Tips for Grocery Store",
+    "Health Drinks Margin in Kirana Store",
+    "Grocery Store Category Management",
+    "Best Selling Tea Brands in Grocery Store",
+    "How to Stock Tea and Coffee",
+    "Health Drink Stocking Tips",
+    "Grocery Store Beverage Category",
+    "Tea and Coffee Storage Tips",
+    "FMCG Margin in Grocery Store",
+    "Steady Selling Products in Grocery Store",
+    "Grocery Store Repeat Customers",
+    "Winter Demand for Tea and Coffee",
+    "Kids Health Drinks Demand",
+    "Retail Merchandising for Beverages",
+    "Grocery Store Inventory Management",
+    "Grocery Store Profit Tips",
+    "Neighbourhood Store Staples",
+    "Grocery Franchise Operations",
+    "The Buyzaar Mart",
+    "Buyzaar Mart Franchise"
+  ],
+
+  fullContent: {
+    introduction: "Tea, coffee and health drinks are everyday habit products. Most Indian households buy them every month, and many buy the same brand again and again, which makes the category a dependable source of repeat sales. The category brings regular footfall and stays steady across the year, with extra lifts in winter, festivals and exam season.",
+
+    sections: [
+      {
+        heading: "Why Tea, Coffee and Health Drinks Matter for Your Store",
+        content: [
+          { type: "bullets", items: [
+            "Tea, coffee and health drinks are everyday habit products.",
+            "Most Indian households buy them every month, and many buy the same brand again and again, which makes the category a dependable source of repeat sales.",
+            "The category brings regular footfall.",
+            "A customer who comes in for tea or a health drink often adds biscuits, sugar, milk and snacks to the same basket.",
+            "Demand stays steady across the year, with extra lifts in winter, festivals and exam season.",
+            "This makes it easier to plan stock and cash flow than in more seasonal categories."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Understanding the Category",
+        content: [
+          { type: "subheading", text: "Tea" },
+          { type: "bullets", items: [
+            "Tea covers loose leaf and dust tea, packaged tea bags and branded packs, and speciality types such as green, masala and herbal tea.",
+            "Packaged branded tea is the core of most store sales, while loose tea can win customers who value freshness and price.",
+            "Tea sells in small and large packs alike, from affordable sachets to family-size boxes."
+          ]},
+          { type: "subheading", text: "Coffee" },
+          { type: "bullets", items: [
+            "Coffee includes instant coffee, filter coffee powder, ground coffee and premium blends, along with sachets and ready-to-mix options.",
+            "Instant coffee usually sells fastest, while filter coffee depends on regional taste, so check your area before stocking deep.",
+            "Premium coffee and gifting packs sell slowly but can earn better margins."
+          ]},
+          { type: "subheading", text: "Health Drinks and Nutrition Mixes" },
+          { type: "bullets", items: [
+            "This segment covers malt-based drinks, protein and nutrition powders, kids&apos; growth drinks and adult wellness blends.",
+            "Customers usually buy by brand trust, and the pack value is high, which lifts your bill size.",
+            "Always read and display labels correctly, and avoid making health claims that are not on the pack."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Why This Category Is a Steady Seller",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Habit-driven buying:</strong> Customers rarely switch their daily tea, coffee or health drink brand, so a well-stocked shelf earns loyalty quickly.",
+            "<strong>Monthly shopping lists:</strong> These items appear on nearly every monthly grocery list, so a customer who finds them in stock is likely to buy everything else from you too.",
+            "<strong>Reasonable shelf life:</strong> Most packed products last for months when stored well, so wastage risk is lower than for fresh goods.",
+            "<strong>Strong brand support:</strong> Established brands run advertising, schemes and launches that pull customers to the shelf.",
+            "<strong>Stable demand across income groups:</strong> From affordable sachets to premium jars, the category serves every budget."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Margins in the Tea, Coffee and Health Drinks Category",
+        content: [
+          { type: "bullets", items: [
+            "Margins vary by brand, pack size and scheme.",
+            "Mass-market tea and coffee packs usually earn moderate margins, since they are heavily compared on price.",
+            "Premium tea, speciality coffee and nutrition drinks often carry better margins, though they sell in smaller volumes.",
+            "Distributor schemes, free-pack offers and cash discounts can improve your effective margin, but only when you can sell the extra stock quickly.",
+            "Track category margins in your POS report each month, and compare them with your overall profit.",
+            "Our guide on <a href='https://www.thebuyzaarmart.com/blog/how-to-read-your-stores-profit-and-loss-statement-guide' style='color:#2563eb;'>how to read your store&apos;s profit and loss statement</a> explains how to do this."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Understanding Demand Patterns",
+        content: [
+          { type: "subheading", text: "Daily and Weekly Rhythm" },
+          { type: "bullets", items: [
+            "Morning is the peak for tea and coffee purchases, as families run out of stock before breakfast.",
+            "Opening early can help you capture these shoppers.",
+            "See our guide on the <a href='https://www.thebuyzaarmart.com/blog/best-opening-and-closing-hours-for-grocery-stores-in-india' style='color:#2563eb;'>best opening and closing hours for grocery stores in India</a>.",
+            "Health drink purchases often cluster at the start of the month, when families make their bulk shopping lists."
+          ]},
+          { type: "subheading", text: "Seasonal Patterns" },
+          { type: "bullets", items: [
+            "<strong>Winter:</strong> Hot beverages sell faster, so increase tea, coffee and malt-drink stock in the cold months.",
+            "<strong>Summer:</strong> Hot beverage sales may slow in some areas, while cold coffee mixes and chilled health drinks gain interest.",
+            "<strong>Exam season and school reopening:</strong> Kids&apos; health drinks see more demand as parents plan nutrition for students.",
+            "<strong>Festivals and gifting:</strong> Premium tea, coffee gift packs and combo hampers sell strongly before Diwali and wedding season."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Smart Stocking Tips",
+        content: [
+          { type: "subheading", text: "Build the Right Product Mix" },
+          { type: "bullets", items: [
+            "Stock two or three leading tea brands, two coffee options and a few health drink brands across different price points.",
+            "Adding a mid-range and a budget option keeps every customer covered.",
+            "Use your POS data to find which brands and pack sizes move fastest, and give them the best shelf space."
+          ]},
+          { type: "subheading", text: "Choose Pack Sizes Wisely" },
+          { type: "bullets", items: [
+            "Keep small sachets and entry-level packs for trial buyers and daily-wage customers.",
+            "Stock medium packs as your core, and add larger jars and family packs for regular households.",
+            "Avoid overstocking premium large packs, because they lock up cash and sell slowly."
+          ]},
+          { type: "subheading", text: "Order Frequently and in Right Quantities" },
+          { type: "bullets", items: [
+            "Place smaller, regular orders, based on your weekly sales. This keeps stock fresh and reduces the risk of old inventory.",
+            "Increase orders ahead of winter, festivals and exam season, but only up to what you can sell."
+          ]},
+          { type: "subheading", text: "Store Products Properly" },
+          { type: "bullets", items: [
+            "Keep tea and coffee in a cool, dry place, away from strong-smelling items like spices, soaps and detergents. Tea and coffee absorb odours easily.",
+            "Protect products from moisture and direct sunlight, which damage aroma and quality.",
+            "Store health drink tins and jars away from heat, and check for damaged seals before putting them on the shelf."
+          ]},
+          { type: "subheading", text: "Follow First-In, First-Out" },
+          { type: "bullets", items: [
+            "Place newer stock behind older stock, and check manufacturing and expiry dates every week.",
+            "Health drinks and nutrition mixes have clear best-before dates, so remove close-to-expiry items early and discuss return or replacement terms with your distributor."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Merchandising and Selling Tips",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Use eye-level shelves for top sellers:</strong> Place the most popular tea and coffee brands where customers can see them at once.",
+            "<strong>Group related products together:</strong> Keep tea, coffee, sugar, biscuits and rusk near each other, so customers pick up add-ons naturally.",
+            "<strong>Create combos and offers:</strong> Pair tea with biscuits or a health drink with a cereal pack.",
+            "Our guide on <a href='https://www.thebuyzaarmart.com/blog/product-bundling-combo-offers-grocery-stores' style='color:#2563eb;'>product bundling and combo offers for grocery stores</a> shares practical ideas.",
+            "<strong>Offer sample tastings and trial packs:</strong> Small sachets introduce new brands at low risk and can convert curious customers into regular buyers.",
+            "<strong>Keep shelves clean and well labelled:</strong> Clear price tags, neat arrangement and visible brand names build trust.",
+            "<strong>Remind regular customers:</strong> Use your CRM or customer list to send short messages about new arrivals, offers and festive packs."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Mistakes to Avoid",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Overstocking premium or slow brands:</strong> These products tie up cash for weeks.",
+            "<strong>Ignoring expiry dates:</strong> Health drinks and flavoured mixes can expire silently on shelves.",
+            "<strong>Poor storage near strong smells:</strong> Tea and coffee lose aroma quickly, and customers notice.",
+            "<strong>Skipping price updates:</strong> Brand price revisions can reduce your margin if you keep old shelf prices.",
+            "<strong>Not tracking brand-level sales:</strong> Without data, you cannot tell which products actually earn you money.",
+            "<strong>Mixing too many similar brands:</strong> A cluttered shelf confuses customers and slows stock rotation."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Managing the Costs Around the Category",
+        content: [
+          { type: "bullets", items: [
+            "Keep operating costs under control, so category margins turn into real profit.",
+            "See our list of <a href='https://www.thebuyzaarmart.com/blog/monthly-operating-expenses-of-a-grocery-store-complete-list' style='color:#2563eb;'>monthly operating expenses of a grocery store</a>.",
+            "Limit credit on high-value packs, and track it carefully.",
+            "Our guide to <a href='https://www.thebuyzaarmart.com/blog/udhaar-and-khata-management-in-a-grocery-store-safe-credit' style='color:#2563eb;'>udhaar and khata management in a grocery store</a> explains how to give credit safely."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How Buyzaar Mart Supports Smarter Category Management",
+        content: [
+          { type: "bullets", items: [
+            "The Buyzaar Mart follows the FOCM (Franchise Owned, Company Managed) model, where the company supports purchasing, supply chain and inventory. This removes much of the guesswork around what to stock and when to reorder.",
+            "The website lists brand associations with well-known names such as Tata Consumer, Nestle, HUL and Mondelez India, which shows the kind of trusted national FMCG brands the network works with.",
+            "Stores use a POS-enabled billing system and CRM, so owners can see which products sell fastest and build lasting customer relationships.",
+            "The brand highlights an effective gross margin of 18 to 20%, and Mini Mart franchise setup starts from ₹18.5 lakh with a dedicated account manager.",
+            "To learn more, visit <a href='https://www.thebuyzaarmart.com/franchise' style='color:#2563eb;'>thebuyzaarmart.com/franchise</a> or call <a href='tel:+919217991727' style='color:#2563eb;'>+91 9217991727</a>."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Is tea, coffee and health drinks a good category for a grocery store?",
+      answer: "Yes. It is habit-driven, brings repeat customers and keeps sales steady through the year."
+    },
+    {
+      question: "Which sells more, tea, coffee or health drinks?",
+      answer: "Tea usually leads in volume, while health drinks bring higher pack value. Coffee varies by region and customer type."
+    },
+    {
+      question: "How should I store tea and coffee in a shop?",
+      answer: "Store them in a cool, dry place, away from sunlight, moisture and strong smells, and keep packs sealed."
+    },
+    {
+      question: "How do I avoid expiry losses in health drinks?",
+      answer: "Order in smaller quantities, follow first-in, first-out and check expiry dates every week."
+    }
+  ],
+
+  metaTags: {
+    title: "Tea, Coffee &amp; Health Drinks: A Steady Grocery Seller",
+    description: "Tea, coffee and health drinks are steady sellers for grocery stores. Learn margins, demand patterns, stocking tips and storage advice to grow this category.",
+    keywords: "tea coffee and health drinks category, tea category in grocery store, coffee stocking tips for grocery store, health drinks margin in kirana store, grocery store category management, best selling tea brands in grocery store, how to stock tea and coffee, health drink stocking tips, grocery store beverage category, tea and coffee storage tips, FMCG margin in grocery store, steady selling products in grocery store, grocery store repeat customers, winter demand for tea and coffee, kids health drinks demand, retail merchandising for beverages, grocery store inventory management, grocery store profit tips, neighbourhood store staples, grocery franchise operations, The Buyzaar Mart, Buyzaar Mart franchise",
+    alternates: {
+      canonical: "https://www.thebuyzaarmart.com/blog/tea-coffee-health-drinks-category-steady-seller-for-grocery-stores"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.thebuyzaarmart.com/blog/tea-coffee-health-drinks-category-steady-seller-for-grocery-stores",
+      title: "Tea, Coffee &amp; Health Drinks: A Steady Grocery Seller",
+      description: "Tea, coffee and health drinks are steady sellers for grocery stores. Learn margins, demand patterns, stocking tips and storage advice to grow this category.",
+      images: [{ url: "/favicon-v2.ico", width: 1200, height: 630, alt: "Tea, Coffee &amp; Health Drinks: A Steady Grocery Seller — The Buyzaar Mart" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Tea, Coffee &amp; Health Drinks: A Steady Grocery Seller",
+      description: "Tea, coffee and health drinks are steady sellers for grocery stores. Learn margins, demand patterns, stocking tips and storage advice to grow this category.",
+      images: ["/favicon-v2.ico"]
+    },
+    icons: { icon: "/favicon-v2.ico" }
+  }
+}
 
 ]

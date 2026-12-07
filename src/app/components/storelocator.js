@@ -104,6 +104,10 @@ export default function StoreLocator() {
                     <span className="text-[#ff4d4d] font-bold">•</span>
                     <span>The Buyzaar Mart, Rohtak Haryana</span>
                   </li>
+                  <li className="flex items-start gap-2">
+                    <span className="text-[#ff4d4d] font-bold">•</span>
+                    <span>The Buyzaar Mart, Dehli Kartar Nagar</span>
+                  </li>
                 </ul>
 
                 {/* ── Photos & Videos link ── */}

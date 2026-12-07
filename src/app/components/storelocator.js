@@ -106,7 +106,7 @@ export default function StoreLocator() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#ff4d4d] font-bold">•</span>
-                    <span>The Buyzaar Mart, Dehli Kartar Nagar</span>
+                    <span>The Buyzaar Mart, Delhi Kartar Nagar</span>
                   </li>
                 </ul>
 

@@ -18,11 +18,10 @@ const worksans = Work_Sans({
   const SLIDES = [
     { id: 1, image: "/store-images/tbm photo-02.png", alt: "The Buyzaar Mart Store Interior 1" },
     { id: 2, image: "/store-images/tbm photo-03.png", alt: "The Buyzaar Mart Store Front" },
-    { id: 3, image: "/store-images/tbm photo-01.png", alt: "The Buyzaar Mart Store Interior 2" },
-    { id: 4, image: "/store-images/tbm photo-08.png", alt: "The Buyzaar Mart Store Aisle" },
-    { id: 5, image: "/store-images/tbm photo-05.png", alt: "The Buyzaar Mart Store Shelves" },
-    { id: 6, image: "/store-images/tbm photo-06.png", alt: "The Buyzaar Mart Store Products" },
-    { id: 7, image: "/store-images/tbm photo-07.png", alt: "The Buyzaar Mart Store Display" },
+    { id: 3, image: "/images/web1.png", alt: "Buyzaar Mart Store Exterior" },
+    { id: 4, image: "/images/web 2.png", alt: "Buyzaar Mart Store Interior 2" },
+    { id: 5, image: "/images/web 3.png", alt: "Buyzaar Mart Store Products" },
+    { id: 6, image: "/images/web4.png", alt: "Buyzaar Mart Store Aisle" },
   ];
 
   const MainBanner = ({ openModal }) => {

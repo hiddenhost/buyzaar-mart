@@ -21,7 +21,7 @@ export const metadata = {
     "mini mart franchise amroha",
     "super mart franchise amroha",
     "hyper mart franchise amroha",
-    "grocery franchise 15 lakh amroha",
+    "grocery franchise ₹18.5 lakh amroha",
     "low investment mart franchise amroha",
     "company managed mart franchise india",
     "mart franchise uttar pradesh",

@@ -20,7 +20,7 @@ export const metadata = {
     "grocery mart franchise Amroha",
     "mart franchise investment",
     "mart franchise under 20 lakh",
-    "mart franchise 15 lakh",
+    "mart franchise ₹18.5 lakh",
     "low investment mart franchise",
     "supermarket franchise Uttar Pradesh",
     "FOCM franchise India",

@@ -154,7 +154,7 @@ const Content = () => {
             </h1>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
-              Introduction: A Modern Supermarket Opportunity for Amroha
+              A Modern Supermarket Opportunity for Amroha
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">

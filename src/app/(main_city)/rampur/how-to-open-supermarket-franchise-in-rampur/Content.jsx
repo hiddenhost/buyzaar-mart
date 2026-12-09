@@ -146,7 +146,7 @@ const Content = () => {
 
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
-              Introduction: Opening a Supermarket Franchise in Rampur
+              Opening a Supermarket Franchise in Rampur
             </h2>
 
 

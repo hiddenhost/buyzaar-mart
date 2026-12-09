@@ -16,7 +16,7 @@ export const metadata = {
     "The Buyzaar Mart",
     "grocery franchise investment",
     "grocery franchise under 20 lakh",
-    "grocery franchise 15 lakh",
+    "grocery franchise ₹18.5 lakh",
     "low investment grocery franchise",
     "Mini Mart franchise cost",
     "Super Mart franchise",

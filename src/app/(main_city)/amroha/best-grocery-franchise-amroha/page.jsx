@@ -19,7 +19,7 @@ export const metadata = {
     "mart franchise amroha",
     "retail franchise amroha",
     "low investment grocery franchise amroha",
-    "grocery franchise 15 lakh amroha",
+    "grocery franchise ₹18.5 lakh amroha",
     "grocery franchise under 20 lakh",
     "profitable grocery franchise amroha",
     "focm grocery franchise amroha",

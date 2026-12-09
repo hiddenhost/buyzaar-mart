@@ -23,7 +23,7 @@ export const metadata = {
     "supermarket franchise Uttar Pradesh",
     "low investment supermarket franchise",
     "grocery franchise under 20 lakh",
-    "grocery franchise 15 lakh",
+    "grocery franchise ₹18.5 lakh",
     "5 year franchise agreement",
     "franchise with full support",
     "FMCG store franchise",

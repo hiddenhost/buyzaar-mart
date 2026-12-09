@@ -21,7 +21,7 @@ export const metadata = {
     "franchise business opportunity amroha",
     "low investment franchise amroha",
     "franchise under 20 lakh amroha",
-    "grocery franchise 15 lakh amroha",
+    "grocery franchise ₹18.5 lakh amroha",
     "focm franchise amroha",
     "foco franchise amroha",
     "mini mart franchise amroha",

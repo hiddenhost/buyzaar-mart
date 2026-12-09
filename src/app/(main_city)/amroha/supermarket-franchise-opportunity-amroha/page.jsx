@@ -22,7 +22,7 @@ export const metadata = {
     "hyper mart franchise amroha",
     "low investment supermarket franchise amroha",
     "supermarket franchise under 20 lakh",
-    "supermarket franchise 15 lakh amroha",
+    "supermarket franchise ₹18.5 lakh amroha",
     "focm supermarket franchise amroha",
     "foco supermarket franchise amroha",
     "supermarket franchise uttar pradesh",

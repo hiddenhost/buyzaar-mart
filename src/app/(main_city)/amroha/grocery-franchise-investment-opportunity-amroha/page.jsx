@@ -24,7 +24,7 @@ export const metadata = {
     "retail franchise Amroha",
     "FMCG store franchise",
     "neighbourhood supermarket franchise",
-    "grocery franchise 15 lakh",
+    "grocery franchise ₹18.5 lakh",
     "grocery franchise under 20 lakh",
     "kirana store franchise Amroha",
     "supermarket franchise cost India",

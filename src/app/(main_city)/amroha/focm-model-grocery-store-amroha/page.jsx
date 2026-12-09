@@ -20,7 +20,7 @@ export const metadata = {
     "super mart franchise amroha",
     "hyper mart franchise amroha",
     "retail franchise amroha",
-    "grocery franchise 15 lakh amroha",
+    "grocery franchise ₹18.5 lakh amroha",
     "low investment grocery franchise amroha",
     "branded grocery store amroha",
     "kirana to supermarket franchise",

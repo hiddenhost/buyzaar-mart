@@ -23,7 +23,7 @@ export const metadata = {
     "focm franchise amroha",
     "foco franchise amroha",
     "mini mart franchise amroha",
-    "grocery franchise 15 lakh amroha",
+    "grocery franchise ₹18.5 lakh amroha",
     "franchise opportunity uttar pradesh",
     "organised retail franchise amroha",
     "apply buyzaar mart franchise",

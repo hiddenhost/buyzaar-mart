@@ -33769,6 +33769,550 @@ export const blogs = [
     },
     icons: { icon: "/favicon-v2.ico" }
   }
-}
+},
+
+({
+  id: 126,
+  slug: "millets-healthy-grains-demand-indian-grocery-stores",
+  title: "Millets and Healthy Grains: Is Demand Growing in Indian Grocery Stores?",
+  subtitle: "Is millet demand growing in Indian grocery stores? See what sells, how to price and stock millets and healthy grains, and how to avoid slow-moving stock.",
+  category: "Franchise",
+  author: "The Buyzaar Mart",
+  date: "2026-12-07",
+  readTime: "8 min read",
+  image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796801871/millets-healthy-grains-demand-indian-grocery-stores_dmt1pk.jpg", // Add Cloudinary image URL here
+  content: "Is millet demand growing in Indian grocery stores? See what sells, how to price and stock millets and healthy grains, and how to avoid slow-moving stock.",
+  tags: [
+    "Millets Demand India",
+    "Millets in Grocery Stores",
+    "Healthy Grains Grocery Store",
+    "Millet Products to Stock",
+    "Ragi Flour Grocery",
+    "Bajra Jowar Stocking",
+    "Multigrain Atta Demand",
+    "Millet Snacks India",
+    "Millet Cookies Muesli",
+    "Packaged Millet Products",
+    "Millet Shelf Life",
+    "Millets Pricing Strategy",
+    "Healthy Food Category Grocery",
+    "Health Foods in Kirana Store",
+    "Oats Daliya Quinoa Stock",
+    "Ready to Cook Millet Mix",
+    "Millet Store Display Ideas",
+    "Grocery Store Health Category",
+    "FSSAI Labelling Millets",
+    "Grocery Store Category Planning",
+    "Shree Anna Millets Retail",
+    "Grocery Franchise India",
+    "Retail Franchise India",
+    "Buyzaar Mart Franchise",
+    "Buyzaar Mart Blog"
+  ],
+
+  fullContent: {
+    introduction: "Millets such as ragi, bajra and jowar were once seen as old-fashioned village grains. Today they sit beside oats, multigrain atta and quinoa on many store shelves. But is demand really growing, or is it a passing trend? The honest answer is mixed: interest is rising, especially for easy, ready-to-use forms, yet many shoppers still buy cautiously. This guide explains what is driving demand, what sells, and how to stock millets without tying up cash.",
+
+    sections: [
+      {
+        heading: "Is Demand Really Growing? Interest Is Rising",
+        content: [
+          { type: "bullets", items: [
+            "Health-conscious families now ask about fibre, protein, diabetes-friendly options and lighter meals.",
+            "Millets fit that need, so more shoppers are willing to try them."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Is Demand Really Growing? Growth Has Been Uneven",
+        content: [
+          { type: "bullets", items: [
+            "Awareness jumped after the government promoted millets and the 2023 International Year of Millets.",
+            "Reports suggest buying then cooled in some markets, so growth is not a straight line."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Is Demand Really Growing? Packaged Forms Lead the Way",
+        content: [
+          { type: "bullets", items: [
+            "Demand is strongest for convenient products such as millet cookies, muesli, noodles, pasta and ready mixes.",
+            "Raw millets are bought by a smaller, more committed group."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Is Demand Really Growing? What This Means for Your Store",
+        content: [
+          { type: "bullets", items: [
+            "Treat millets as a steady growing add-on, not a guaranteed boom.",
+            "Start small, watch your POS data and expand what sells."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Why Shoppers Are Turning to Millets",
+        content: [
+          { type: "bullets", items: [
+            "Health and Lifestyle Awareness: Customers link millets with better digestion, weight management and balanced blood sugar.",
+            "Avoid making medical claims yourself, and let brand labels speak.",
+            "Variety Beyond Wheat and Rice: Families want to rotate grains for taste and variety, not only for health.",
+            "Ragi dosa, bajra roti and jowar upma suit many regional kitchens.",
+            "Easier Ready-to-Use Options: Ready mixes, flakes and baked snacks remove the hard part, which is cooking time and recipe knowledge.",
+            "Working parents are the main buyers here."
+          ]}
+        ]
+      },
+
+      {
+        heading: "What Holds Demand Back",
+        content: [
+          { type: "bullets", items: [
+            "Price Gap: Packaged millet products often cost more than regular staples, so cautious buyers stay away.",
+            "A fair, clearly explained price helps.",
+            "Low Familiarity: Many urban shoppers do not know how to cook with millets.",
+            "Simple recipe cards and staff tips solve this quickly.",
+            "Taste and Habit: Some families find millet taste or texture different from rice and wheat.",
+            "Small trial packs and blended options like multigrain atta ease the switch.",
+            "Shorter Shelf Life: Millet flours can turn stale sooner than refined flours because they contain natural oils.",
+            "Order small lots and check dates often."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Millet and Healthy Grain Products That Sell",
+        content: [
+          { type: "bullets", items: [
+            "Whole Millets: Ragi, bajra, jowar, foxtail, barnyard and little millet appeal to dedicated buyers.",
+            "Stock two or three popular types first, in small packs.",
+            "Millet Flours and Multigrain Atta: Ragi flour, bajra flour and multigrain atta are the easiest entry for regular roti eaters.",
+            "Place multigrain atta beside regular atta to make switching simple.",
+            "Millet Snacks and Breakfast Items: Cookies, muesli, flakes, puffs, noodles and ready dosa mixes suit quick, healthy meals.",
+            "Our guide on organic food in tier-2 cities covers how these products sell in smaller markets.",
+            "Other Healthy Grains: Oats, daliya, quinoa, brown rice, poha and unpolished pulses attract the same health-minded group.",
+            "Offer a few well-known brands instead of a long list."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Pricing and Pack Sizes",
+        content: [
+          { type: "bullets", items: [
+            "Start with Small Packs: Small and medium packs let shoppers test the product without a big spend.",
+            "Move to larger sizes only for items that already sell regularly.",
+            "Keep the Premium Reasonable: Customers compare millet items with regular staples, so a very wide price gap slows sales.",
+            "Price to look like fair value, not a luxury."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Sourcing and Quality Checks",
+        content: [
+          { type: "bullets", items: [
+            "Buy from Trusted Brands and Suppliers: Choose packaged millets with clear labels, batch details and reliable supply.",
+            "Check quality before placing larger orders.",
+            "Check Labels and Claims: Follow FSSAI labelling rules, and avoid health claims that the supplier cannot support.",
+            "If products are labelled organic, keep the supplier's certification on file.",
+            "Check Freshness on Every Delivery: Look at manufacturing and expiry dates, and smell or inspect loose flours for staleness.",
+            "Return damaged or old stock promptly."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Storage and Handling",
+        content: [
+          { type: "bullets", items: [
+            "Keep Stock Cool and Dry: Store millets and flours away from moisture, heat and strong odours.",
+            "Moisture causes lumps, insects and mould.",
+            "Follow FIFO: Sell older packs first, and rotate shelves at every delivery.",
+            "Check expiry dates weekly on flours and ready mixes.",
+            "Handle Loose Items Hygienically: Use clean, covered containers and clean scoops for any loose sales.",
+            "Our guide on health and hygiene standards explains the basics."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Display and Customer Education",
+        content: [
+          { type: "bullets", items: [
+            "Create a Healthy Grains Shelf: Group millets, multigrain atta, oats and healthy snacks in one clearly signed section.",
+            "A single corner helps new buyers find options quickly.",
+            "Use Eye Level for Easy Entry Products: Place multigrain atta, ragi flour and millet snacks at eye level.",
+            "Keep slower niche grains on upper or lower shelves.",
+            "Teach with Simple Tools: Add short recipe cards, such as ragi dosa or bajra khichdi, near the shelf.",
+            "Train staff to answer basic questions in simple words.",
+            "Link with Staples: Our guide on why staples drive volume explains how placing healthier options beside everyday atta and rice lifts sales.",
+            "Use the same idea for millets."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Stock Planning",
+        content: [
+          { type: "bullets", items: [
+            "Start with a Focused Range: Begin with five to eight fast-moving items, such as multigrain atta, ragi flour, oats, millet cookies and one ready mix.",
+            "Expand only when POS data supports it.",
+            "Reorder in Small Lots: Frequent small orders protect freshness and cash.",
+            "Avoid heavy stocking of niche grains."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Mistakes to Avoid",
+        content: [
+          { type: "bullets", items: [
+            "Stocking too many niche millets before testing demand.",
+            "Pricing far above regular staples.",
+            "Keeping flours too long and selling stale stock.",
+            "Making health claims the label does not support.",
+            "Hiding millets in a back corner with no signs."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How a Buyzaar Mart Franchise Supports Smarter Category Decisions",
+        content: [
+          { type: "bullets", items: [
+            "Uniform store design and layout planning help owners place health categories beside core staples.",
+            "POS billing and CRM show which items sell, so ordering follows real demand.",
+            "Partnerships with leading FMCG brands and buy-back support on expired or damaged stock help reduce risk on newer categories.",
+            "Training and operational support help teams explain products and manage freshness.",
+            "Mini Mart, Super Mart and Hyper Mart formats let you choose a size that fits your market and budget."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Final Thoughts",
+        content: [
+          { type: "bullets", items: [
+            "Millet demand is growing, but unevenly, and packaged, ready-to-use products lead the way.",
+            "Start with a small, focused range, keep prices fair, teach customers and review your data often.",
+            "Aspiring store owners who want a proven retail model with these systems can explore the franchise opportunities at The Buyzaar Mart."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Is demand for millets growing in India?",
+      answer: "Interest is rising, especially for packaged and ready-to-use products, though growth has been uneven."
+    },
+    {
+      question: "Which millet products should a grocery store stock first?",
+      answer: "Start with multigrain atta, ragi flour, oats and a few millet snacks, then add more using sales data."
+    },
+    {
+      question: "How long do millet flours last?",
+      answer: "Shelf life varies by product, so follow the printed date and store them cool, dry and sealed."
+    },
+    {
+      question: "Should a small store sell raw millets?",
+      answer: "Yes, in small packs of two or three popular types, once flours and snacks are selling."
+    },
+    {
+      question: "How do you get customers to try millets?",
+      answer: "Offer trial packs, show simple recipes and place multigrain atta beside regular atta."
+    }
+  ],
+
+  metaTags: {
+    title: "Millets and Healthy Grains: Is Demand Growing in India?",
+    description: "Is millet demand growing in Indian grocery stores? See what sells, how to price and stock millets and healthy grains, and how to avoid slow-moving stock.",
+    keywords: "millets demand India, millets in grocery stores, healthy grains grocery store, millet products to stock, ragi flour grocery, bajra jowar stocking, multigrain atta demand, millet snacks India, millet cookies muesli, packaged millet products, millet shelf life, millets pricing strategy, healthy food category grocery, health foods in kirana store, oats daliya quinoa stock, ready to cook millet mix, millet store display ideas, grocery store health category, FSSAI labelling millets, grocery store category planning, Shree Anna millets retail, grocery franchise India, retail franchise India, Buyzaar Mart franchise, Buyzaar Mart blog",
+    alternates: {
+      canonical: "https://www.thebuyzaarmart.com/blog/ "
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.thebuyzaarmart.com/blog/millets-healthy-grains-demand-indian-grocery-stores",
+      title: "Millets and Healthy Grains: Is Demand Growing in India?",
+      description: "Is millet demand growing in Indian grocery stores? See what sells, how to price and stock millets and healthy grains, and how to avoid slow-moving stock.",
+      images: [{ url: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796801871/millets-healthy-grains-demand-indian-grocery-stores_dmt1pk.jpg", width: 1200, height: 630, alt: "Millets and Healthy Grains: Is Demand Growing in Indian Grocery Stores?" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Millets and Healthy Grains: Is Demand Growing in India?",
+      description: "See what millet and healthy grain products sell in Indian grocery stores, and how to price and stock them.",
+      images: ["https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796801871/millets-healthy-grains-demand-indian-grocery-stores_dmt1pk.jpg"]
+    },
+    icons: { icon: "/favicon-v2.ico" }
+  }
+}),
+
+({
+  id: 127,
+  slug: "instant-ready-to-eat-foods-grocery-store-category",
+  title: "Instant and Ready-to-Eat Foods: A Fast-Growing Category for Grocery Stores",
+  subtitle: "Learn how instant and ready-to-eat foods grow grocery store sales. See what to stock, how to manage shelf life, display it well and avoid unsold packs.",
+  category: "Franchise",
+  author: "The Buyzaar Mart",
+  date: "2026-12-09",
+  readTime: "8 min read",
+  image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796803064/instant-ready-to-eat-foods-grocery-store-category_znxbg7.jpg", // Add Cloudinary image URL here
+  content: "Learn how instant and ready-to-eat foods grow grocery store sales. See what to stock, how to manage shelf life, display it well and avoid unsold packs.",
+  tags: [
+    "Instant Foods Grocery Store",
+    "Ready to Eat Foods India",
+    "Ready to Cook Mixes",
+    "Instant Noodles Grocery Store",
+    "Ready to Eat Meals Category",
+    "Convenience Food Category",
+    "Grocery Store Category Growth",
+    "Quick Meal Section Display",
+    "Packaged Food Category",
+    "Instant Food Stocking Guide",
+    "Ready to Eat Shelf Life",
+    "FIFO Expiry Management Grocery",
+    "Instant Soup Oats Pasta",
+    "Dosa Idli Ready Mix",
+    "Packaged Food Margins Grocery",
+    "Grocery Basket Value",
+    "FSSAI Packaged Food Labelling",
+    "Impulse Purchase Grocery",
+    "Cross Merchandising Ready to Eat",
+    "Grocery Store Merchandising",
+    "Small Town Grocery Category",
+    "Grocery Franchise India",
+    "Retail Franchise India",
+    "Buyzaar Mart Franchise",
+    "Buyzaar Mart Blog"
+  ],
+
+  fullContent: {
+    introduction: "Busy mornings, working parents, students living away from home and small families all want food that is quick to prepare. That is why instant noodles, ready mixes, ready-to-cook gravies and ready-to-eat meals now take up more space in grocery stores. For a store owner, this category brings higher basket value, frequent repeat purchases and good brand support. This guide explains what to stock, how to display it, how to manage shelf life and how to grow the category without tying up cash.",
+
+    sections: [
+      {
+        heading: "Why Instant and Ready-to-Eat Foods Are Growing",
+        content: [
+          { type: "bullets", items: [
+            "Busy, Time-Short Households: Dual-income families and long commutes leave less time for cooking.",
+            "Shoppers pay for speed and convenience, not only for the food.",
+            "Students, Bachelors and Small Families: Hostels, rented rooms and nuclear households buy smaller packs that cook in minutes.",
+            "They are a steady source of repeat purchases.",
+            "Growing Brand Choice: National and regional brands keep launching new flavours, regional dishes and smaller pack sizes.",
+            "Fresh variety gives shoppers a reason to try something new."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Understanding the Category",
+        content: [
+          { type: "bullets", items: [
+            "Instant Foods: These need only hot water or a short cooking step, such as noodles, pasta, instant soups, poha, upma and oats cups.",
+            "They are the easiest entry into the category.",
+            "Ready-to-Cook Mixes: Dosa, idli, dhokla, gulab jamun and khichdi mixes need a few added ingredients.",
+            "They suit families who want home-cooked taste with less effort.",
+            "Ready-to-Eat Meals: These need only heating, such as dal, paneer dishes, rice meals and curries in pouches.",
+            "They suit travel, hostel kitchens and emergencies.",
+            "Cooking Pastes and Sauces: Ginger-garlic paste, gravy bases and cooking sauces speed up everyday meals.",
+            "They also lift sales of vegetables, paneer and spices."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Products to Stock First",
+        content: [
+          { type: "bullets", items: [
+            "Everyday Movers: Noodles, pasta, instant soups, oats and breakfast mixes sell quickly in most areas.",
+            "Start with two or three trusted brands.",
+            "Regional Favourites: Match the range to local tastes, such as poha and upma mixes in some areas and dosa or idli mixes in others.",
+            "Watch which items shoppers ask for.",
+            "Festive and Occasion Items: Dessert mixes, kheer mixes and ready sweets sell during festivals and family gatherings.",
+            "Our guide on festive and gifting products covers seasonal planning.",
+            "Healthier Options: Millet noodles, oats and multigrain mixes appeal to health-conscious buyers.",
+            "Our guide on millets and healthy grains explains how to add them safely."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Margins and Turnover: Why This Category Pays",
+        content: [
+          { type: "bullets", items: [
+            "Brand-Led Impulse Buying: Shoppers often pick instant foods quickly because the brand is already familiar.",
+            "That supports steady sales without heavy selling effort.",
+            "Raises Basket Value: A noodles pack leads to sauces, vegetables, snacks and drinks.",
+            "Our guide on staples vs packaged foods explains the margin balance in detail.",
+            "Fast Turnover Beats Big Stock: A fast-selling pack with moderate margin often earns more than a slow, high-margin one.",
+            "Watch sales speed, not margin alone."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Choosing and Pricing Your Range",
+        content: [
+          { type: "bullets", items: [
+            "Pick Proven Brands First: Begin with trusted national brands, then add regional brands that local shoppers ask for.",
+            "Avoid unknown labels with no sales history.",
+            "Offer Small and Family Packs: Single-serve packs suit students and trial buyers, while multipacks suit families.",
+            "Keep a few of each, and do not overload either.",
+            "Keep Prices Clear and Within MRP: Display price tags clearly, and sell within the printed MRP.",
+            "Shoppers compare prices closely on branded packs.",
+            "Use Combo Offers Wisely: Pair noodles with a sauce, or a dosa mix with chutney powder, in a small, fair combo.",
+            "Our guide on product bundling and combo offers covers pricing logic."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Managing Shelf Life and Quality",
+        content: [
+          { type: "bullets", items: [
+            "Check Dates on Every Delivery: Look at manufacturing and expiry dates, and refuse packs with little shelf life left.",
+            "Short-dated stock is hard to sell.",
+            "Follow FIFO: Put older packs in front and newer packs behind.",
+            "Review expiry dates every week.",
+            "Store Cool and Dry: Keep stock away from heat, moisture and direct sunlight.",
+            "Pouches and noodles need a clean, dry store room."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Display and Merchandising",
+        content: [
+          { type: "bullets", items: [
+            "Create a Quick Meals Section: Group noodles, soups, mixes, pouches and sauces in one clearly signed section.",
+            "Shoppers looking for a fast meal find everything in one place.",
+            "Use Eye Level for Fast Movers: Place popular brands and single-serve packs at eye level.",
+            "Keep bulk packs and slower items on upper or lower shelves.",
+            "Cross-Merchandise: Place ready-to-eat items near rice and pulses, and noodles near sauces and snacks.",
+            "Related items placed together remind shoppers of what they need.",
+            "Use Counter and End-Cap Spots: Small instant cups and sachets suit billing counter display.",
+            "Our guide on snacks and beverage shelf strategy explains impulse placement."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Planning Stock and Seasons",
+        content: [
+          { type: "bullets", items: [
+            "Start with a Focused Range: Begin with a few fast-moving items and expand using POS data.",
+            "Avoid stocking every flavour of every brand.",
+            "Plan Around Demand Peaks: Instant meals sell more during exams, hostel seasons, monsoon, winter evenings and travel periods.",
+            "Review last year's data to time your orders.",
+            "Reorder in Small Lots: Frequent small orders keep stock fresh and protect cash.",
+            "Slow flavours can be cleared with a fair, simple offer."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Labelling and Compliance",
+        content: [
+          { type: "bullets", items: [
+            "Check Packaging Information: Branded packs should show ingredients, nutrition details, veg or non-veg mark, manufacturing and expiry dates and MRP.",
+            "Do not sell packs with missing or unclear labels.",
+            "Buy from Authorised Sources: Source from brands and distributors who follow FSSAI norms.",
+            "Keep purchase bills for traceability."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Mistakes to Avoid",
+        content: [
+          { type: "bullets", items: [
+            "Stocking too many flavours before knowing local demand.",
+            "Ignoring expiry dates until packs are near the end of shelf life.",
+            "Keeping damaged or swollen packs on the shelf.",
+            "Hiding the category in a corner with no signs.",
+            "Overstocking festive mixes that cannot wait."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How a Buyzaar Mart Franchise Supports Smarter Packaged Food Decisions",
+        content: [
+          { type: "bullets", items: [
+            "Uniform store design and layout planning help owners create clear quick-meal sections.",
+            "POS billing and CRM show which items sell, so ordering follows real demand.",
+            "Partnerships with leading FMCG brands cover the dependable packaged range, and buy-back support on expired or damaged stock helps reduce risk.",
+            "Training and operational support help teams manage freshness, display and customer service.",
+            "Mini Mart, Super Mart and Hyper Mart formats let you choose a size that fits your market and budget."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Final Thoughts",
+        content: [
+          { type: "bullets", items: [
+            "Instant and ready-to-eat foods suit busy shoppers and give stores steady repeat sales and larger baskets.",
+            "Start with proven brands, keep stock fresh, display clearly and review your POS data often.",
+            "Aspiring store owners who want a proven retail model with these systems can explore the franchise opportunities at The Buyzaar Mart."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Why are instant and ready-to-eat foods growing?",
+      answer: "Busy lifestyles, students, small families and wider brand choice drive demand for quick meals."
+    },
+    {
+      question: "Which instant products should a grocery store stock first?",
+      answer: "Start with noodles, pasta, soups, oats, breakfast mixes and a few ready-to-cook mixes from trusted brands."
+    },
+    {
+      question: "How do you avoid unsold ready-to-eat stock?",
+      answer: "Order small lots, check expiry dates weekly, follow FIFO and clear slow flavours with fair offers."
+    },
+    {
+      question: "Where should instant foods be placed?",
+      answer: "In a signed quick-meals section at eye level, with related items such as sauces and snacks nearby."
+    },
+    {
+      question: "Is this category suitable for small towns?",
+      answer: "Yes. Start with familiar brands and small packs, then expand using sales data."
+    }
+  ],
+
+  metaTags: {
+    title: "Instant and Ready-to-Eat Foods: Fast-Growing Grocery Category",
+    description: "Learn how instant and ready-to-eat foods grow grocery store sales. See what to stock, how to manage shelf life, display it well and avoid unsold packs.",
+    keywords: "instant foods grocery store, ready to eat foods India, ready to cook mixes, instant noodles grocery store, ready to eat meals category, convenience food category, grocery store category growth, quick meal section display, packaged food category, instant food stocking guide, ready to eat shelf life, FIFO expiry management grocery, instant soup oats pasta, dosa idli ready mix, packaged food margins grocery, grocery basket value, FSSAI packaged food labelling, impulse purchase grocery, cross merchandising ready to eat, grocery store merchandising, small town grocery category, grocery franchise India, retail franchise India, Buyzaar Mart franchise, Buyzaar Mart blog",
+    alternates: {
+      canonical: "https://www.thebuyzaarmart.com/blog/instant-ready-to-eat-foods-grocery-store-category"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.thebuyzaarmart.com/blog/instant-ready-to-eat-foods-grocery-store-category",
+      title: "Instant and Ready-to-Eat Foods: Fast-Growing Grocery Category",
+      description: "Learn how instant and ready-to-eat foods grow grocery store sales. See what to stock, how to manage shelf life, display it well and avoid unsold packs.",
+      images: [{ url: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796803064/instant-ready-to-eat-foods-grocery-store-category_znxbg7.jpg", width: 1200, height: 630, alt: "Instant and Ready-to-Eat Foods: A Fast-Growing Category for Grocery Stores" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Instant and Ready-to-Eat Foods: Fast-Growing Grocery Category",
+      description: "See what instant and ready-to-eat foods to stock, how to manage shelf life and how to display them to grow grocery sales.",
+      images: ["https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796803064/instant-ready-to-eat-foods-grocery-store-category_znxbg7.jpg"]
+    },
+    icons: { icon: "/favicon-v2.ico" }
+  }
+})
 
 ]

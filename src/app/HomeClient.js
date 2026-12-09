@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 
-import HeroPage from "../app/components/HeroPage";
 import About from "../app/components/About";
 import Services from "../app/components/Services";
 import FranchiseApplication from "../app/components/FranchiseApplication";
@@ -29,8 +28,7 @@ const HomeClient = () => {
   return (
     <div className="relative min-h-screen">
    
-      <MainBanner />
-      <HeroPage openModal={openModal} />
+      <MainBanner openModal={openModal} />
       <About />
       <Process openModal={openModal} />
       <Services />

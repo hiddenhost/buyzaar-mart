@@ -32106,7 +32106,7 @@ export const blogs = [
   subtitle: "Know every monthly operating expense of a grocery store in India: rent, salaries, electricity, wastage, software and more. Plan costs and protect margins.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-24",
+  date: "2026-11-23",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796229589/monthly-operating-expenses-of-a-grocery-store-complete-list_aiujhc.jpg", // Add Cloudinary image URL here
   content: "Know every monthly operating expense of a grocery store in India: rent, salaries, electricity, wastage, software and more. Plan costs and protect margins.",
@@ -32283,7 +32283,7 @@ export const blogs = [
   subtitle: "Learn how to read your store's profit and loss statement step by step. A simple guide for first-time grocery owners on sales, margins, expenses and net profit.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-02",
+  date: "2026-11-24",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796229726/how-to-read-your-stores-profit-and-loss-statement-guide_trzmvc.jpg", // Add Cloudinary image URL here
   content: "Learn how to read your store's profit and loss statement step by step. A simple guide for first-time grocery owners on sales, margins, expenses and net profit.",
@@ -32475,7 +32475,7 @@ export const blogs = [
   subtitle: "How many staff does a grocery store need? Get a practical staffing guide by store size, with roles, shifts, salary planning and tips to cut labour costs.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-26",
+  date: "2026-11-26",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230145/how-many-staff-does-a-grocery-store-need-staffing-guide_xwypg7.jpg", // Add Cloudinary image URL here
   content: "How many staff does a grocery store need? Get a practical staffing guide by store size, with roles, shifts, salary planning and tips to cut labour costs.",
@@ -32668,7 +32668,7 @@ export const blogs = [
   subtitle: "Find the best opening and closing hours for a grocery store in India. Learn peak times, weekday and weekend timings, festival hours and tips to boost sales.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-28",
+  date: "2026-11-28",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230202/best-opening-and-closing-hours-for-grocery-stores-in-india_wlgtod.jpg", // Add Cloudinary image URL here
   content: "Find the best opening and closing hours for a grocery store in India. Learn peak times, weekday and weekend timings, festival hours and tips to boost sales.",
@@ -32865,7 +32865,7 @@ export const blogs = [
   subtitle: "Learn udhaar and khata management for a grocery store. Set credit limits, keep clear records, follow up politely and give credit safely without hurting cash flow.",
   category: "Franchise",
   author: "The Buyzaar Mart",
-  date: "2026-12-30",
+  date: "2026-11-30",
   readTime: "8 min read",
   image: "https://res.cloudinary.com/dt8wjpf9e/image/upload/v1796230256/udhaar-and-khata-management-in-a-grocery-store-safe-credit_qjbxr6.jpg", // Add Cloudinary image URL here
   content: "Learn udhaar and khata management for a grocery store. Set credit limits, keep clear records, follow up politely and give credit safely without hurting cash flow.",

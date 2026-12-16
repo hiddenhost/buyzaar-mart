@@ -10,6 +10,7 @@ import WhyChoose from "../app/components/WhyChhoose";
 import Blogs from "../app/components/Blogs";
 
 import Calculator from "../app/components/Calculator";
+import FocoCalculator from "../app/components/FocoCalculator";
 import FranchisePopupModal from "../app/components/FranchisePopup";
 import Brands from "../app/components/Brands";
 import MainBanner from "../app/components/MainBanner";
@@ -36,6 +37,7 @@ const HomeClient = () => {
       <HomeBrandImages />
       <WhyChoose />
       <Calculator />
+      <FocoCalculator />
       <Blogs />
 
       <FranchiseApplication />

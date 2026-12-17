@@ -14,7 +14,7 @@ import {
   Plus,
 } from "lucide-react";
 
-const MIN_AREA = 2000;
+const MIN_AREA = 1500;
 const MAX_AREA = 8000;
 const INTERIOR_RATE_PER_SQFT = 1200;
 const GST_RATE = 0.18;
@@ -34,7 +34,7 @@ const FocoCalculator = ({ openModal }) => {
     if (clampedArea <= 3000) {
       return {
         name: "Supermarket",
-        badge: "Supermarket Format (2,000 – 3,000 sq ft)",
+        badge: "Supermarket Format (1,500 – 3,000 sq ft)",
       };
     } else if (clampedArea <= 5000) {
       return {
@@ -100,7 +100,7 @@ const FocoCalculator = ({ openModal }) => {
             <span className="text-black">FOCO Model Investment</span>
           </h2>
           <p className="text-sm sm:text-base text-gray-600 max-w-4xl mx-auto px-4">
-            Investor provides capital investment &amp; rent (if any), while the company manages all store operations in a complete supermarket format (min. 2,000 sq. ft.).
+            Investor provides capital investment &amp; rent (if any), while the company manages all store operations in a complete supermarket format (min. 1,500 sq. ft.).
           </p>
         </div>
 
@@ -111,7 +111,7 @@ const FocoCalculator = ({ openModal }) => {
             <div className="lg:col-span-6 flex flex-col justify-between space-y-4">
               <div>
                 <span className="text-xs font-bold tracking-wider text-gray-400 uppercase">
-                  STORE REQUIREMENTS (MIN. 2,000 SQ. FT.)
+                  STORE REQUIREMENTS (MIN. 1,500 SQ. FT.)
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mt-0.5">
                   Choose Your Supermarket Size
@@ -147,7 +147,7 @@ const FocoCalculator = ({ openModal }) => {
                 </div>
 
                 <div className="flex justify-between text-xs font-semibold text-gray-400">
-                  <span>2,000 sq ft</span>
+                  <span>1,500 sq ft</span>
                   <span>8,000 sq ft</span>
                 </div>
               </div>
@@ -176,7 +176,7 @@ const FocoCalculator = ({ openModal }) => {
               {/* Quick Format Switch Tabs */}
               <div className="grid grid-cols-3 gap-2 pt-1">
                 {[
-                  { name: "Supermarket", sqft: 2000, range: "2,000 sq ft" },
+                  { name: "Supermarket", sqft: 1500, range: "1,500 sq ft" },
                   { name: "Large Mart", sqft: 3500, range: "3,500 sq ft" },
                   { name: "Hyper Mart", sqft: 5500, range: "5,500 sq ft" },
                 ].map((preset) => {
@@ -249,7 +249,7 @@ const FocoCalculator = ({ openModal }) => {
                     "Franchise Owned, Company Operated",
                     "Company Manages All Operations",
                     "Investor Provides Capital & Rent",
-                    "Min. 2,000 sq. ft. Supermarket",
+                    "Min. 1,500 sq. ft. Supermarket",
                     "Complete Product Assortment",
                     "10 Years Agreement Term",
                   ].map((item, idx) => (

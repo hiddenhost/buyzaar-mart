@@ -741,10 +741,10 @@ const Content = () => {
                   estimate only.
                 </p>
               </div>
-            
+
             </div>
 
-                        <div className="mt-12 rounded-r-lg border-l-4 border-green-500 bg-green-50 p-8">
+            <div className="mt-12 rounded-r-lg border-l-4 border-green-500 bg-green-50 p-8">
               <h2 className="mb-4 text-xl font-medium text-gray-900 sm:text-2xl">
                 Start Your Grocery Franchise Investment in Sambhal
               </h2>
@@ -786,7 +786,7 @@ const Content = () => {
                 <span className="font-semibold">Business Hours:</span> Monday to Saturday, 09:00 AM – 07:00 PM
               </p>
             </div>
-            
+
           </div>
 
           <CityInternalLinks

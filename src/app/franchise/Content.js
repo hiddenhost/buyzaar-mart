@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import Navbar from "../components/Navbar";
 import Calculator from "../components/Calculator";
+import FocoCalculator from "../components/FocoCalculator";
 import Services from "../components/Services";
 import FranchisePopupModal from "../components/FranchisePopup";
 import {
@@ -399,6 +400,7 @@ export default function FranchisePage() {
 
       {/* CALCULATOR SECTION */}
       <Calculator openModal={openModal} />
+      <FocoCalculator openModal={openModal} />
       <FranchisePopupModal isOpen={isModalOpen} onClose={closeModal} />
 
       {/* FRANCHISE APPLICATION FORM - Fully Responsive */}

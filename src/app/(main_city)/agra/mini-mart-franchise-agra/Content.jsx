@@ -66,7 +66,7 @@ const faqSchema = {
       name: "How much investment is required for a Mini Mart in Agra?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Total investment starts at approximately ₹15,25,000 at 600 sqft.",
+        text: "Total investment starts at approximately ₹18,50,000 at 600 sqft.",
       },
     },
     {
@@ -178,7 +178,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Total investment starts at ₹15,25,000 for a Mini Mart at the minimum area of 600 sqft.</li>
+              <li>Total investment starts at ₹18,50,000 for a Mini Mart at the minimum area of 600 sqft.</li>
               <li>This covers initial stock, store interior, software fee, the franchise fee (inclusive of GST), and a refundable security deposit.</li>
               <li>Investment figures scale slightly as the selected area increases within the 600–1,000 sqft range, up to a maximum of 1,000 sqft.</li>
               <li>Applicants can use the investment calculator on the official Buyzaar Mart website for a precise estimate based on their chosen area.</li>
@@ -342,7 +342,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">Q2. How much investment is required for a Mini Mart in Agra?</h3>
                 <p className="mt-2">
-                  Total investment starts at approximately ₹15,25,000 at 600 sqft.
+                  Total investment starts at approximately ₹18,50,000 at 600 sqft.
                 </p>
               </div>
 
@@ -395,7 +395,7 @@ const Content = () => {
               </h2>
 
               <ul className="list-disc space-y-2 pl-6 text-gray-800">
-                <li>The Mini Mart format provides a practical way to enter organized retail in Agra with a starting investment of approximately ₹15,25,000.</li>
+                <li>The Mini Mart format provides a practical way to enter organized retail in Agra with a starting investment of approximately ₹18,50,000.</li>
                 <li>Join The Buyzaar Mart franchise network and build a branded neighborhood store with professional support and a lower entry barrier.</li>
                 <li>
                   <span className="font-semibold">Email:</span>{" "}

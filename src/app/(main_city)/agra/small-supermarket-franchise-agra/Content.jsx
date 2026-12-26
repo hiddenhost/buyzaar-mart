@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much investment is needed for a small supermarket in Agra?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Starting at ₹15,25,000 for a Mini Mart and ₹26,63,407 for a Super Mart.",
+        text: "Starting at ₹18,50,000 for a Mini Mart and ₹27,00,000 for a Super Mart.",
       },
     },
     {
@@ -209,7 +209,7 @@ const Content = () => {
 
             <h3 className="font-medium text-gray-900">1. Mini Mart (600 – 1,000 sqft)</h3>
             <ul className="list-disc space-y-2 pl-6">
-              <li>Total Investment starting at ₹15,25,000 (at 600 sqft).</li>
+              <li>Total Investment starting at ₹18,50,000 (at 600 sqft).</li>
               <li>A Mini Mart is the ideal low-investment format for entrepreneurs starting out in Agra.</li>
               <li>It suits residential areas and local markets, offering daily essentials and FMCG products in a compact space.</li>
               <li>Investment scales up gradually as the sqft increases within this range.</li>
@@ -217,7 +217,7 @@ const Content = () => {
 
             <h3 className="font-medium text-gray-900">2. Super Mart (1,001 – 3,000 sqft)</h3>
             <ul className="list-disc space-y-2 pl-6">
-              <li>Total Investment starting at ₹26,63,407 (at 1,001 sqft).</li>
+              <li>Total Investment starting at ₹27,00,000 (at 1,001 sqft).</li>
               <li>The Super Mart format offers a wider product range across groceries, personal care, and household items.</li>
               <li>It works well in busy commercial areas of Agra where customers seek variety and convenience.</li>
               <li>Investment rises with store size and stock requirements.</li>
@@ -225,7 +225,7 @@ const Content = () => {
 
             <h3 className="font-medium text-gray-900">3. Hyper Mart (3,001 – 8,000 sqft)</h3>
             <ul className="list-disc space-y-2 pl-6">
-              <li>Total Investment starting at ₹78,89,960 (at 3,001 sqft).</li>
+              <li>Total Investment starting at ₹77,00,000 (at 3,001 sqft).</li>
               <li>Hyper Mart is a large-format retail destination covering groceries, electronics, apparel, and more under one roof.</li>
               <li>It's best suited for prime locations and malls with high footfall in Agra.</li>
               <li>This format demands a higher investment for infrastructure and inventory.</li>
@@ -375,8 +375,8 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">Q3. How much investment is needed for a small supermarket in Agra?</h3>
                 <ul className="list-disc space-y-2 pl-6 mt-2">
-                  <li>Starting at ₹15,25,000 for a Mini Mart.</li>
-                  <li>Starting at ₹26,63,407 for a Super Mart.</li>
+                  <li>Starting at ₹18,50,000 for a Mini Mart.</li>
+                  <li>Starting at ₹27,00,000 for a Super Mart.</li>
                 </ul>
               </div>
 

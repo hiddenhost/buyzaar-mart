@@ -113,12 +113,12 @@ export default function GhaziabadContent() {
                 Buyzaar Mart offers three scalable franchise formats to match different locations and 
                 investment capacities in Ghaziabad. The <strong>Mini Mart format (600–1,000 sq.ft)</strong> 
                 is ideal for residential pockets and colony-level retail with an investment of 
-                <strong> ₹15,25,000</strong>, offering quick break-even and steady neighbourhood footfall. 
+                <strong> ₹18,50,000</strong>, offering quick break-even and steady neighbourhood footfall. 
                 The <strong>Super Mart format (1,001–3,000 sq.ft)</strong> suits main roads, market 
-                complexes, and high-density townships at an investment of <strong>₹26,63,407</strong>, 
+                complexes, and high-density townships at an investment of <strong>₹27,00,000</strong>, 
                 delivering higher sales volumes and broader product assortment. For entrepreneurs targeting 
                 large-format retail near malls or expressway corridors, the 
-                <strong> Hyper Mart format (3,001–8,000 sq.ft)</strong> at <strong>₹78,89,960</strong> 
+                <strong> Hyper Mart format (3,001–8,000 sq.ft)</strong> at <strong>₹77,00,000</strong> 
                 unlocks the highest revenue potential and the full Buyzaar Mart brand experience.
                 <br /><br />
                 Beyond core retail margins, franchise partners in Ghaziabad benefit from multiple 

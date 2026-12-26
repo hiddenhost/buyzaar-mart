@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What is the minimum investment needed?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000 lakh, with higher formats available based on budget.",
+        text: "The Mini Mart format starts at ₹18,50,000 lakh, with higher formats available based on budget.",
       },
     },
     {
@@ -181,7 +181,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>The Mini Mart format — the entry-level option — starts at ₹15,25,000 lakh.</li>
+              <li>The Mini Mart format — the entry-level option — starts at ₹18,50,000 lakh.</li>
               <li>This investment covers franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing — a complete package rather than scattered individual costs.</li>
               <li>Super Mart and Hyper Mart formats require a higher investment depending on store size and location, for those with a larger capital base.</li>
               <li>Prayagraj offers more affordable commercial space compared to bigger cities, which keeps the overall setup cost manageable and accessible.</li>
@@ -302,7 +302,7 @@ const Content = () => {
                   What is the minimum investment needed?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000 lakh, with higher formats available based on budget.
+                  The Mini Mart format starts at ₹18,50,000 lakh, with higher formats available based on budget.
                 </p>
               </div>
 

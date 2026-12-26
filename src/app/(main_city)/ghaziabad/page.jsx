@@ -8,7 +8,7 @@ export const metadata = {
 
   // ✅ DESCRIPTION — 154 chars | Keyword + USP + CTA + urgency
   description:
-    "Own a Buyzaar Mart franchise in Ghaziabad from ₹15,25,000 Lakhs. Earn ₹18–30L/month in NCR's top retail market. Full support included. Limited slots — apply now!",
+    "Own a Buyzaar Mart franchise in Ghaziabad from ₹18,50,000 Lakhs. Earn ₹18–30L/month in NCR's top retail market. Full support included. Limited slots — apply now!",
 
  
   keywords: [

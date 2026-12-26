@@ -107,11 +107,11 @@ export default function KanpurContent() {
               <p className="text-gray-700 leading-relaxed mb-6">
                 Buyzaar Mart offers three scalable franchise formats to match different locations and investment capacities in Kanpur.
                 The <strong>Mini Mart format (600–1,000 sq.ft)</strong> is ideal for residential pockets and colony markets with an
-                investment of <strong>₹15,25,000</strong>, offering quick break-even and reliable neighbourhood footfall.
+                investment of <strong>₹18,50,000</strong>, offering quick break-even and reliable neighbourhood footfall.
                 The <strong>Super Mart format (1,001–3,000 sq.ft)</strong> suits main roads, market complexes, and high-density
-                localities at an investment of <strong>₹26,63,407</strong>, delivering higher sales volumes and a broader product range.
+                localities at an investment of <strong>₹27,00,000</strong>, delivering higher sales volumes and a broader product range.
                 For entrepreneurs targeting premium catchments or large-format retail near malls, educational corridors, or
-                highway-linked zones, the <strong>Hyper Mart format (3,001–8,000 sq.ft)</strong> at <strong>₹78,89,960</strong> unlocks
+                highway-linked zones, the <strong>Hyper Mart format (3,001–8,000 sq.ft)</strong> at <strong>₹77,00,000</strong> unlocks
                 the highest revenue potential and the full Buyzaar Mart brand experience.
                 <br />
                 <br />

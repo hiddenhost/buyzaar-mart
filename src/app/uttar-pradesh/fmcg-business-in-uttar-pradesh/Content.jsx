@@ -85,7 +85,7 @@ Additionally, the organized retail sector in many districts is still expanding, 
       <tr className="border-t">
         <td className="py-3 px-4 font-semibold">Total Investment</td>
         <td className="py-3 px-4 font-bold">₹75,69,874</td>
-        <td className="py-3 px-4 font-bold">₹26,63,407</td>
+        <td className="py-3 px-4 font-bold">₹27,00,000</td>
       </tr>
       <tr className="border-t">
         <td className="py-3 px-4">Franchise Fee</td>

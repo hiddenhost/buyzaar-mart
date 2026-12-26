@@ -37,13 +37,13 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Super Mart",
         description:
-          "Mid-tier format (1001–3000 sq. ft.) with total investment of approximately ₹26,63,407 at the 1001 sq. ft. entry point.",
+          "Mid-tier format (1001–3000 sq. ft.) with total investment of approximately ₹27,00,000 at the 1001 sq. ft. entry point.",
       },
       {
         "@type": "Offer",
         name: "Hyper Mart",
         description:
-          "Large-format supermarket (3001–8000 sq. ft.) with total investment of approximately ₹78,89,960 at the 3001 sq. ft. entry point.",
+          "Large-format supermarket (3001–8000 sq. ft.) with total investment of approximately ₹77,00,000 at the 3001 sq. ft. entry point.",
       },
     ],
   },
@@ -155,8 +155,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart: Requires 600 to 1000 sq. ft., suited for compact neighborhood locations with a lower entry investment.</li>
-              <li>Super Mart: Requires 1001 to 3000 sq. ft., with a total investment of approximately ₹26,63,407 at the 1001 sq. ft. entry point, covering stock, interior, software fee, franchise fee, and security deposit.</li>
-              <li>Hyper Mart: Requires 3001 to 8000 sq. ft., with a total investment of approximately ₹78,89,960 at the 3001 sq. ft. entry point, covering stock, interior, software fee, franchise fee, and security deposit.</li>
+              <li>Super Mart: Requires 1001 to 3000 sq. ft., with a total investment of approximately ₹27,00,000 at the 1001 sq. ft. entry point, covering stock, interior, software fee, franchise fee, and security deposit.</li>
+              <li>Hyper Mart: Requires 3001 to 8000 sq. ft., with a total investment of approximately ₹77,00,000 at the 3001 sq. ft. entry point, covering stock, interior, software fee, franchise fee, and security deposit.</li>
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">

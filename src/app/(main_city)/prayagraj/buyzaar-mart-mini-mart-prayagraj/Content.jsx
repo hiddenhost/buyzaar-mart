@@ -76,7 +76,7 @@ const faqSchema = {
       name: "What is the investment required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000, covering setup, inventory, technology, and marketing.",
+        text: "The Mini Mart format starts at ₹18,50,000, covering setup, inventory, technology, and marketing.",
       },
     },
     {
@@ -227,7 +227,7 @@ const Content = () => {
 
 
             <ul className="list-disc pl-6 space-y-2">
-              <li>The Mini Mart format starts at ₹15,25,000, covering franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing.</li>
+              <li>The Mini Mart format starts at ₹18,50,000, covering franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing.</li>
               <li>The relatively compact buildout — smaller shelving footprint, focused signage, and a leaner opening inventory compared to larger formats — is what keeps this entry point accessible while still delivering the full brand experience.</li>
               <li>Store setup typically takes a defined period within the standard few months launch timeline, with the smaller format often completing physical buildout faster than larger Super Mart or Hyper Mart locations.</li>
               <li>Prayagraj&apos;s more affordable commercial real estate, particularly within residential colony markets compared to main commercial roads, makes the Mini Mart&apos;s already accessible investment go even further.</li>
@@ -303,7 +303,7 @@ const Content = () => {
                   What is the investment required?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000, covering setup, inventory, technology, and marketing.
+                  The Mini Mart format starts at ₹18,50,000, covering setup, inventory, technology, and marketing.
                 </p>
               </div>
 

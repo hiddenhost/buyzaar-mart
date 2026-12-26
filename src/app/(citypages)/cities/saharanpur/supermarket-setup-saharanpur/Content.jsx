@@ -44,7 +44,7 @@ const Content = () => {
             <div className="space-y-4 mt-4">
               <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
                 <h3 className="font-semibold text-gray-900 mb-2">Mini Mart (600-1000 sq ft)</h3>
-                <p className="text-lg font-bold text-blue-700">Total Investment: ₹15,25,000</p>
+                <p className="text-lg font-bold text-blue-700">Total Investment: ₹18,50,000</p>
                 <p className="text-sm mt-2">Perfect for residential neighborhoods and high-density colonies. Focuses on daily essentials and fast-moving grocery items.</p>
                 <ul className="list-disc list-inside ml-4 mt-2 text-sm space-y-1">
                   <li>Ideal for: First-time entrepreneurs, limited space availability</li>
@@ -376,7 +376,7 @@ const Content = () => {
                   What is the exact investment required for supermarket setup in Saharanpur?
                 </h3>
                 <p className="text-sm">
-                  Investment depends on store format: Mini Mart requires ₹15,25,000, Super Mart needs ₹25,56,640, and Hyper Mart requires ₹75,69,874. These amounts cover complete setup including infrastructure, initial inventory, technology, training, and franchise fees.
+                  Investment depends on store format: Mini Mart requires ₹18,50,000, Super Mart needs ₹25,56,640, and Hyper Mart requires ₹75,69,874. These amounts cover complete setup including infrastructure, initial inventory, technology, training, and franchise fees.
                 </p>
               </div>
 

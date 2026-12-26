@@ -66,7 +66,7 @@ const faqSchema = {
       name: "How much investment and area is needed in Agra?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart (600–1,000 sqft) starts at ₹15,25,000; Super Mart (1,001–3,000 sqft) starts at ₹26,63,407; Hyper Mart (3,001–8,000 sqft) starts at ₹78,89,960.",
+        text: "Mini Mart (600–1,000 sqft) starts at ₹18,50,000; Super Mart (1,001–3,000 sqft) starts at ₹27,00,000; Hyper Mart (3,001–8,000 sqft) starts at ₹77,00,000.",
       },
     },
     {
@@ -356,7 +356,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">Q2. How much investment and area is needed in Agra?</h3>
                 <p className="mt-2">
-                  Mini Mart (600–1,000 sqft) starts at ₹15,25,000; Super Mart (1,001–3,000 sqft) starts at ₹26,63,407; Hyper Mart (3,001–8,000 sqft) starts at ₹78,89,960.
+                  Mini Mart (600–1,000 sqft) starts at ₹18,50,000; Super Mart (1,001–3,000 sqft) starts at ₹27,00,000; Hyper Mart (3,001–8,000 sqft) starts at ₹77,00,000.
                 </p>
               </div>
 

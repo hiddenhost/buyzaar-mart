@@ -220,9 +220,9 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Understanding where your investment goes — and how it scales by format — is essential before committing to a retail franchise in Varanasi for long-term success.</li>
-              <li>Mini Mart – 600 to 1,000 sq. ft. → Total Investment: approx. ₹15,25,000 — perfect for entry-level investors with limited capital seeking retail business franchise in Varanasi.</li>
-              <li>Super Mart – 1,001 to 3,000 sq. ft. → Total Investment: approx. ₹26,63,407 (at 1,001 sq. ft.) — ideal for growing businesses with moderate investment capacity in Varanasi.</li>
-              <li>Hyper Mart – 3,001 to 8,000 sq. ft. → Total Investment: approx. ₹78,89,960 (at 3,001 sq. ft.) — suited for serious investors looking for premium retail presence in Varanasi.</li>
+              <li>Mini Mart – 600 to 1,000 sq. ft. → Total Investment: approx. ₹18,50,000 — perfect for entry-level investors with limited capital seeking retail business franchise in Varanasi.</li>
+              <li>Super Mart – 1,001 to 3,000 sq. ft. → Total Investment: approx. ₹27,00,000 (at 1,001 sq. ft.) — ideal for growing businesses with moderate investment capacity in Varanasi.</li>
+              <li>Hyper Mart – 3,001 to 8,000 sq. ft. → Total Investment: approx. ₹77,00,000 (at 3,001 sq. ft.) — suited for serious investors looking for premium retail presence in Varanasi.</li>
               <li>Investment amount increases proportionally with the store area selected, allowing flexibility based on your budget and location availability in Varanasi, Uttar Pradesh.</li>
               <li>The total investment generally covers initial stock inventory, interior and store setup costs, technology fees, and a refundable security deposit for your retail franchise.</li>
               <li>Applicants are encouraged to use the official investment calculator on The Buyzaar Mart website to get an exact figure for any specific area within the 600 to 8,000 sq. ft. range in Varanasi.</li>

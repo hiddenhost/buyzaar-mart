@@ -170,13 +170,13 @@ const Content = () => {
                   </tr>
                   <tr className="bg-gray-50 font-semibold">
                     <td className="px-4 py-3 text-sm text-gray-900">Total Investment</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">₹15,25,000</td>
+                    <td className="px-4 py-3 text-sm text-gray-900">₹18,50,000</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="mt-4 text-sm">
-              Total Investment: ₹15,25,000
+              Total Investment: ₹18,50,000
             </p>
 
             <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">

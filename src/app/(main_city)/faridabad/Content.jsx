@@ -120,14 +120,14 @@ export default function FaridabadContent() {
                 Buyzaar Mart offers three scalable franchise formats to suit different
                 locations and investment capacities in Faridabad. The <strong>Mini Mart format (600–1,000 sq.ft)</strong> is ideal for
                 neighbourhood markets and residential sectors with an investment of{" "}
-                <strong>₹15,25,000</strong>, offering faster break-even and reliable
+                <strong>₹18,50,000</strong>, offering faster break-even and reliable
                 local footfall. The <strong>Super Mart format (1,001–3,000 sq.ft)</strong>{" "}
                 is best suited for main roads, market complexes, and dense residential
-                zones with an investment of <strong>₹26,63,407</strong>, enabling
+                zones with an investment of <strong>₹27,00,000</strong>, enabling
                 stronger sales and a wider product assortment. For entrepreneurs
                 targeting premium catchments, large residential clusters, or major
                 arterial roads, the <strong>Hyper Mart format (3,001–8,000 sq.ft)</strong>{" "}
-                at <strong>₹78,89,960</strong> delivers the highest revenue potential
+                at <strong>₹77,00,000</strong> delivers the highest revenue potential
                 and the complete Buyzaar Mart retail experience.
                 <br />
                 <br />

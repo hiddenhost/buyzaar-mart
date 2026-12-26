@@ -61,7 +61,7 @@ const faqSchema = {
       "name": "What is the minimum investment to start a grocery franchise in Ghaziabad?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can start a Buyzaar Mart grocery franchise in Ghaziabad with ₹15,25,000 for a Mini Mart format (600–1,000 sq.ft). Super Mart is ₹26,63,407 and Hyper Mart is ₹78,89,960, depending on location and store size."
+        "text": "You can start a Buyzaar Mart grocery franchise in Ghaziabad with ₹18,50,000 for a Mini Mart format (600–1,000 sq.ft). Super Mart is ₹27,00,000 and Hyper Mart is ₹77,00,000, depending on location and store size."
       }
     },
     {
@@ -156,15 +156,15 @@ const Content = () => {
 
             <div className="space-y-4 mt-2">
               <div>
-                <p className="font-semibold text-gray-900">Mini Mart — 600–1,000 sq.ft | ₹15,25,000</p>
+                <p className="font-semibold text-gray-900">Mini Mart — 600–1,000 sq.ft | ₹18,50,000</p>
                 <p>Ideal for residential pockets and colony-level retail. Perfect for Ghaziabad's densely packed residential areas — low setup cost, quick break-even, and high daily repeat visits from nearby households.</p>
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Super Mart — 1,001–3,000 sq.ft | ₹26,63,407</p>
+                <p className="font-semibold text-gray-900">Super Mart — 1,001–3,000 sq.ft | ₹27,00,000</p>
                 <p>Suits main roads, market complexes, and high-density townships. The most popular format in our network — a comprehensive product range drives larger basket sizes and stronger weekly sales volumes.</p>
               </div>
               <div>
-                <p className="font-semibold text-gray-900">Hyper Mart — 3,001–8,000 sq.ft | ₹78,89,960</p>
+                <p className="font-semibold text-gray-900">Hyper Mart — 3,001–8,000 sq.ft | ₹77,00,000</p>
                 <p>For entrepreneurs targeting large-format retail near malls or expressway corridors. Positioned as the go-to one-stop shop for families in busy Ghaziabad localities, carrying the widest product range including FMCG, fresh produce, dairy, and household items.</p>
               </div>
             </div>
@@ -213,9 +213,9 @@ const Content = () => {
                   </tr>
                   <tr>
                     <td className="px-4 py-3 text-gray-700">Total Investment</td>
-                    <td className="px-4 py-3 font-semibold text-gray-900">₹15,25,000</td>
-                    <td className="px-4 py-3 font-semibold text-gray-900">₹26,63,407</td>
-                    <td className="px-4 py-3 font-semibold text-gray-900">₹78,89,960</td>
+                    <td className="px-4 py-3 font-semibold text-gray-900">₹18,50,000</td>
+                    <td className="px-4 py-3 font-semibold text-gray-900">₹27,00,000</td>
+                    <td className="px-4 py-3 font-semibold text-gray-900">₹77,00,000</td>
                   </tr>
                 </tbody>
               </table>
@@ -281,7 +281,7 @@ const Content = () => {
                 <h3 className="font-medium text-gray-900">
                   1. What is the minimum investment to start a grocery franchise in Ghaziabad?
                 </h3>
-                <p className="mt-2">You can start with a Mini Mart format (600–1,000 sq.ft) for ₹15,25,000. Super Mart is ₹26,63,407 and Hyper Mart is ₹78,89,960, depending on your location and store size.</p>
+                <p className="mt-2">You can start with a Mini Mart format (600–1,000 sq.ft) for ₹18,50,000. Super Mart is ₹27,00,000 and Hyper Mart is ₹77,00,000, depending on your location and store size.</p>
               </div>
 
               <div>

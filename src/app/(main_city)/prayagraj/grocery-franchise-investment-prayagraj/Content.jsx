@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the minimum investment for a grocery franchise in Prayagraj?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000. Super Mart and Hyper Mart require higher investment based on size and location.",
+        text: "The Mini Mart format starts at ₹18,50,000. Super Mart and Hyper Mart require higher investment based on size and location.",
       },
     },
     {
@@ -163,7 +163,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc pl-5 space-y-2">
-              <li>Mini Mart (600-1000 sqft): Starts at ₹15,25,000 — the lowest entry point, suited for residential colony locations and first-time franchise investors.</li>
+              <li>Mini Mart (600-1000 sqft): Starts at ₹18,50,000 — the lowest entry point, suited for residential colony locations and first-time franchise investors.</li>
               <li>Super Mart (1000-3000 sqft): Requires a higher investment than Mini Mart, scaled to a larger commercial space and broader product range, suited to main market roads and busier commercial pockets.</li>
               <li>Hyper Mart (3000-8000 sqft): The highest investment tier, reflecting the largest store size and most comprehensive product range, suited to high-traffic commercial zones and premium residential areas.</li>
               <li>Exact figures for Super Mart and Hyper Mart are confirmed during consultation based on the specific commercial space and location identified, since larger formats vary more by site-specific factors like rental structure and store size.</li>
@@ -249,7 +249,7 @@ const Content = () => {
                   What is the minimum investment for a grocery franchise in Prayagraj?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000. Super Mart and Hyper Mart require higher investment based on size and location.
+                  The Mini Mart format starts at ₹18,50,000. Super Mart and Hyper Mart require higher investment based on size and location.
                 </p>
               </div>
 

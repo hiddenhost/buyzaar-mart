@@ -200,14 +200,14 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited for busier localities with higher footfall and broader customer demand.</li>
               <li>Offers a wider assortment including groceries, FMCG, and household products.</li>
-              <li>Investment for a 1001 sq. ft. store comes to approximately ₹26,63,407.</li>
+              <li>Investment for a 1001 sq. ft. store comes to approximately ₹27,00,000.</li>
             </ul>
 
             <h3 className="font-medium text-gray-900">Hyper Mart (3001 – 8000 sq. ft.)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Designed for high-footfall commercial areas and larger catchments.</li>
               <li>Offers the widest product range, including bulk and specialty categories.</li>
-              <li>Investment for a 3001 sq. ft. store comes to approximately ₹78,89,960.</li>
+              <li>Investment for a 3001 sq. ft. store comes to approximately ₹77,00,000.</li>
             </ul>
 
             <p>

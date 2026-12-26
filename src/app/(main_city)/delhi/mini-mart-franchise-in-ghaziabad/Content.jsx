@@ -37,13 +37,13 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Super Mart",
         description:
-          "Mid-size format (1001 to 3000 sq. ft.) with an entry investment of approximately ₹26,63,407 at the 1001 sq. ft. entry point.",
+          "Mid-size format (1001 to 3000 sq. ft.) with an entry investment of approximately ₹27,00,000 at the 1001 sq. ft. entry point.",
       },
       {
         "@type": "Offer",
         name: "Hyper Mart",
         description:
-          "Large-format supermarket (3001 to 8000 sq. ft.) with an entry investment of approximately ₹78,89,960 at the 3001 sq. ft. entry point.",
+          "Large-format supermarket (3001 to 8000 sq. ft.) with an entry investment of approximately ₹77,00,000 at the 3001 sq. ft. entry point.",
       },
     ],
   },

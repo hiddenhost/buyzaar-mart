@@ -8,7 +8,7 @@ export const metadata = {
 
   // ✅ DESCRIPTION — 155 chars | Keyword + USP + CTA + urgency
   description:
-    "Own a Buyzaar Mart franchise in Delhi from ₹15,25,000. Earn ₹20–35L/month in India's largest retail market. Full support included. Limited slots — apply now!",
+    "Own a Buyzaar Mart franchise in Delhi from ₹18,50,000. Earn ₹20–35L/month in India's largest retail market. Full support included. Limited slots — apply now!",
 
   keywords: [
     "supermarket franchise in Delhi",

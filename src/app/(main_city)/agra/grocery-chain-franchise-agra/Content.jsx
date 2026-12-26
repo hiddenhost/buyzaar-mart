@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much investment is needed to start a franchise in Agra?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment ranges from ₹15,25,000 for a Mini Mart to ₹78,89,960 for a Hyper Mart.",
+        text: "Investment ranges from ₹18,50,000 for a Mini Mart to ₹77,00,000 for a Hyper Mart.",
       },
     },
     {
@@ -228,21 +228,21 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li><span className="font-medium">Mini Mart (600 – 1,000 sqft):</span> Total investment starts at ₹15,25,000 at 600 sqft.</li>
+              <li><span className="font-medium">Mini Mart (600 – 1,000 sqft):</span> Total investment starts at ₹18,50,000 at 600 sqft.</li>
               <li>A Mini Mart is the ideal low-investment format for entrepreneurs starting out in Agra.</li>
               <li>It suits residential areas and local markets, offering daily essentials and FMCG products in a compact space.</li>
               <li>Investment scales up gradually as the sqft increases within this range.</li>
             </ul>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li><span className="font-medium">Super Mart (1,001 – 3,000 sqft):</span> Total investment starts at ₹26,63,407 at 1,001 sqft.</li>
+              <li><span className="font-medium">Super Mart (1,001 – 3,000 sqft):</span> Total investment starts at ₹27,00,000 at 1,001 sqft.</li>
               <li>The Super Mart format offers a wider product range across groceries, personal care, and household items.</li>
               <li>It works well in busy commercial areas of Agra where customers seek variety and convenience.</li>
               <li>Investment rises with store size and stock requirements.</li>
             </ul>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li><span className="font-medium">Hyper Mart (3,001 – 8,000 sqft):</span> Total investment starts at ₹78,89,960 at 3,001 sqft.</li>
+              <li><span className="font-medium">Hyper Mart (3,001 – 8,000 sqft):</span> Total investment starts at ₹77,00,000 at 3,001 sqft.</li>
               <li>Hyper Mart is a large-format retail destination covering groceries, electronics, apparel, and more under one roof.</li>
               <li>It's best suited for prime locations and malls with high footfall in Agra.</li>
               <li>This format demands a higher investment for infrastructure and inventory.</li>
@@ -355,7 +355,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">Q3. How much investment is needed to start a franchise in Agra?</h3>
                 <p className="mt-2">
-                  Investment ranges from ₹15,25,000 for a Mini Mart to ₹78,89,960 for a Hyper Mart.
+                  Investment ranges from ₹18,50,000 for a Mini Mart to ₹77,00,000 for a Hyper Mart.
                 </p>
               </div>
 

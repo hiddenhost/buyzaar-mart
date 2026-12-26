@@ -84,9 +84,9 @@ export default function LucknowContent() {
               </h3>
               <p className="text-gray-700 leading-relaxed mb-6">
                 Buyzaar Mart offers three franchise formats to suit different market sizes and investment capacities across Lucknow.
-                The <strong>Mini Mart format (600–1,000 sq.ft)</strong> is ideal for neighbourhood clusters, residential colonies, and local streets with an investment of <strong>₹15,25,000</strong>, offering lower setup costs and dependable daily sales.
-                The <strong>Super Mart format (1,001–3,000 sq.ft)</strong> works well for main roads, sector markets, and high-footfall urban zones at an investment of <strong>₹26,63,407</strong>, allowing a wider assortment and stronger monthly revenue.
-                The <strong>Hyper Mart format (3,001–8,000 sq.ft)</strong> is suited for large-format retail opportunities in premium catchments, highway-linked corridors, and major commercial clusters at an investment of <strong>₹78,89,960</strong>, delivering the highest revenue potential and full-scale supermarket experience.
+                The <strong>Mini Mart format (600–1,000 sq.ft)</strong> is ideal for neighbourhood clusters, residential colonies, and local streets with an investment of <strong>₹18,50,000</strong>, offering lower setup costs and dependable daily sales.
+                The <strong>Super Mart format (1,001–3,000 sq.ft)</strong> works well for main roads, sector markets, and high-footfall urban zones at an investment of <strong>₹27,00,000</strong>, allowing a wider assortment and stronger monthly revenue.
+                The <strong>Hyper Mart format (3,001–8,000 sq.ft)</strong> is suited for large-format retail opportunities in premium catchments, highway-linked corridors, and major commercial clusters at an investment of <strong>₹77,00,000</strong>, delivering the highest revenue potential and full-scale supermarket experience.
                 <br />
                 <br />
                 In addition to retail sales margins, franchise partners in Lucknow can generate extra income through private label products, promotional support from FMCG brands, in-store display rentals, digital payment commissions, and customer loyalty programmes that boost repeat transactions and average basket size.

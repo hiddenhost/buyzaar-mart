@@ -1186,7 +1186,7 @@ export const blogs = [
               caption: "Buyzaar Mart Store Format Comparison",
               headers: ["Store Format", "Space", "Total Investment", "Staff Required"],
               rows: [
-                ["Mini Mart", "600–1000 sq ft", "₹15,25,000", "2–3 members"],
+                ["Mini Mart", "600–1000 sq ft", "₹18,50,000", "2–3 members"],
                 ["Super Mart", "1001–3000 sq ft", "₹25,56,640", "4–6 members"],
                 ["Hyper Mart", "3001–8000 sq ft", "₹75,69,874", "8–12 members"]
               ]
@@ -1195,7 +1195,7 @@ export const blogs = [
         },
 
         {
-          heading: "Mini Mart (600–1000 sq ft) — Total Investment: ₹15,25,000",
+          heading: "Mini Mart (600–1000 sq ft) — Total Investment: ₹18,50,000",
           content: [
             { type: "paragraph", text: "The Mini Mart format is a compact grocery store designed for residential areas and high-density colonies. It focuses on daily essentials and fast-moving products." },
             { type: "subheading", text: "Why Choose Mini Mart?" },

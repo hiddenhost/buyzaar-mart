@@ -4,7 +4,7 @@ import Content from "./Content";
 export const metadata = {
   title: "Supermarket Franchise in Varanasi |  Buyzaar Mart",
   description:
-    "Own a Buyzaar Mart franchise in Varanasi from ₹15,25,000. Build a profitable supermarket business with full support, training, and limited-area franchise access.",
+    "Own a Buyzaar Mart franchise in Varanasi from ₹18,50,000. Build a profitable supermarket business with full support, training, and limited-area franchise access.",
   keywords: [
     "supermarket franchise in Varanasi",
     "franchise opportunity in Varanasi",

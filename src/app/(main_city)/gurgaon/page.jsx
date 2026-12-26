@@ -7,7 +7,7 @@ export const metadata = {
 
   // ✅ DESCRIPTION
   description:
-    "Own a Buyzaar Mart franchise in Gurgaon from ₹15,25,000. Tap into NCR's high-growth retail market with full support included. Limited slots — apply now!",
+    "Own a Buyzaar Mart franchise in Gurgaon from ₹18,50,000. Tap into NCR's high-growth retail market with full support included. Limited slots — apply now!",
 
   keywords: [
     "supermarket franchise in Gurgaon",
@@ -37,7 +37,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Gurgaon | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in DLF, Sushant Lok, Sohna Road, or New Gurgaon from ₹15,25,000. Grow with Buyzaar Mart and apply today.",
+      "Start a supermarket business in DLF, Sushant Lok, Sohna Road, or New Gurgaon from ₹18,50,000. Grow with Buyzaar Mart and apply today.",
     url: "https://www.thebuyzaarmart.com/gurgaon",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Gurgaon | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Gurgaon from ₹15,25,000. High-potential NCR market. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Gurgaon from ₹18,50,000. High-potential NCR market. Full training + ops support. Limited slots open.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

@@ -98,7 +98,7 @@ const faqSchema = {
       name: "How much investment is required to open a franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment starts around ₹15,25,000 for a Mini Mart, ₹26,63,407 for a Super Mart, and ₹78,89,960 for a Hyper Mart.",
+        text: "Investment starts around ₹18,50,000 for a Mini Mart, ₹27,00,000 for a Super Mart, and ₹77,00,000 for a Hyper Mart.",
       },
     },
     {
@@ -272,9 +272,9 @@ const Content = () => {
             </p>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart (600 – 1,000 sq. ft.): Total Investment starting at ₹15,25,000 — suited for smaller sectors or standalone residential pockets.</li>
-              <li>Super Mart (1,001 – 3,000 sq. ft.): Total Investment starting at ₹26,63,407 — suited for larger residential sectors or multi-society catchments.</li>
-              <li>Hyper Mart (3,001 – 8,000 sq. ft.): Total Investment starting at ₹78,89,960 — best for high-density sectors or large residential townships.</li>
+              <li>Mini Mart (600 – 1,000 sq. ft.): Total Investment starting at ₹18,50,000 — suited for smaller sectors or standalone residential pockets.</li>
+              <li>Super Mart (1,001 – 3,000 sq. ft.): Total Investment starting at ₹27,00,000 — suited for larger residential sectors or multi-society catchments.</li>
+              <li>Hyper Mart (3,001 – 8,000 sq. ft.): Total Investment starting at ₹77,00,000 — best for high-density sectors or large residential townships.</li>
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -388,7 +388,7 @@ const Content = () => {
                   6. How much investment is required to open a franchise?
                 </h3>
                 <p className="mt-2">
-                  Investment starts around ₹15,25,000 for a Mini Mart, ₹26,63,407 for a Super Mart, and ₹78,89,960 for a Hyper Mart.
+                  Investment starts around ₹18,50,000 for a Mini Mart, ₹27,00,000 for a Super Mart, and ₹77,00,000 for a Hyper Mart.
                 </p>
               </div>
 

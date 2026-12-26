@@ -7,7 +7,7 @@ export const metadata = {
 
   // ✅ DESCRIPTION
   description:
-    "Own a Buyzaar Mart franchise in Greater Noida from ₹15,25,000. Tap into NCR's high-growth retail market with full support included. Limited slots — apply now!",
+    "Own a Buyzaar Mart franchise in Greater Noida from ₹18,50,000. Tap into NCR's high-growth retail market with full support included. Limited slots — apply now!",
 
   keywords: [
     "supermarket franchise in Greater Noida",
@@ -36,7 +36,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Greater Noida | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Pari Chowk, Alpha, Beta, Greater Noida West, or Knowledge Park from ₹15,25,000. Grow with Buyzaar Mart and apply today.",
+      "Start a supermarket business in Pari Chowk, Alpha, Beta, Greater Noida West, or Knowledge Park from ₹18,50,000. Grow with Buyzaar Mart and apply today.",
     url: "https://www.thebuyzaarmart.com/greaternoida",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Greater Noida | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Greater Noida from ₹15,25,000. High-potential NCR market. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Greater Noida from ₹18,50,000. High-potential NCR market. Full training + ops support. Limited slots open.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

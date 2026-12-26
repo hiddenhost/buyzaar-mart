@@ -66,7 +66,7 @@ const faqSchema = {
       name: "What is the investment required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000, covering setup, inventory, technology, and marketing.",
+        text: "The Mini Mart format starts at ₹18,50,000, covering setup, inventory, technology, and marketing.",
       },
     },
     {
@@ -162,7 +162,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc pl-5 space-y-2">
-              <li>The Mini Mart format starts at ₹15,25,000, the lowest investment tier across all Buyzaar Mart franchise formats.</li>
+              <li>The Mini Mart format starts at ₹18,50,000, the lowest investment tier across all Buyzaar Mart franchise formats.</li>
               <li>This investment covers franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing — a complete, ready-to-operate package.</li>
               <li>Prayagraj&apos;s relatively affordable commercial space, particularly in residential colony markets, helps keep total setup costs manageable within this investment range.</li>
               <li>Franchisees who already own or have access to a suitable commercial unit in their chosen Prayagraj locality can reduce their upfront investment further by eliminating rental costs.</li>
@@ -277,7 +277,7 @@ const Content = () => {
                   What is the investment required?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000, covering setup, inventory, technology, and marketing.
+                  The Mini Mart format starts at ₹18,50,000, covering setup, inventory, technology, and marketing.
                 </p>
               </div>
 

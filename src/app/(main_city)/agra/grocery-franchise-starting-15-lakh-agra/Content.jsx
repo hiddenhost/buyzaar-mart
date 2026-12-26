@@ -169,7 +169,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart (600 – 1,000 sqft): Total investment starting at ₹15,25,000 (at 600 sqft).</li>
+              <li>Mini Mart (600 – 1,000 sqft): Total investment starting at ₹18,50,000 (at 600 sqft).</li>
               <li>This format is suited for residential colonies, neighborhood locations, and first-time franchise owners.</li>
               <li>As the store area increases within the 600–1,000 sqft range, the investment scales up proportionally.</li>
               <li>The Mini Mart format follows the same brand standards for layout, branding, and product range as larger formats.</li>

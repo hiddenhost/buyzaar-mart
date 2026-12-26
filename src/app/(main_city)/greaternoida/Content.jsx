@@ -123,15 +123,15 @@ export default function GreaterNoidaContent() {
                 locations and investment capacities in Greater Noida. The{" "}
                 <strong>Mini Mart format (600–1,000 sq.ft)</strong> is ideal for
                 neighbourhood markets and society clusters with an investment of{" "}
-                <strong>₹15,25,000</strong>, offering faster break-even and dependable
+                <strong>₹18,50,000</strong>, offering faster break-even and dependable
                 local footfall. The{" "}
                 <strong>Super Mart format (1,001–3,000 sq.ft)</strong> is well suited
                 for main roads, commercial complexes, and dense residential zones with
-                an investment of <strong>₹26,63,407</strong>, enabling stronger sales
+                an investment of <strong>₹27,00,000</strong>, enabling stronger sales
                 and a broader product assortment. For entrepreneurs targeting premium
                 sectors, large housing catchments, or major connector roads, the{" "}
                 <strong>Hyper Mart format (3,001–8,000 sq.ft)</strong> at{" "}
-                <strong>₹78,89,960</strong> offers the highest revenue potential and
+                <strong>₹77,00,000</strong> offers the highest revenue potential and
                 the complete Buyzaar Mart retail experience.
                 <br />
                 <br />

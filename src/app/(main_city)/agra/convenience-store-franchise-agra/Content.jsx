@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much investment is required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart starts at ₹15,25,000; other formats scale up based on size and location.",
+        text: "The Mini Mart starts at ₹18,50,000; other formats scale up based on size and location.",
       },
     },
     {
@@ -203,9 +203,9 @@ const Content = () => {
             </p>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart (600 – 1,000 sqft): Total investment starting at ₹15,25,000 (at 600 sqft) — the closest fit to a true convenience store format, ideal for residential colonies and neighborhood locations.</li>
-              <li>Super Mart (1,001 – 3,000 sqft): Total investment starting at ₹26,63,407 (at 1,001 sqft) — suited for investors wanting a broader product range while retaining a neighborhood focus.</li>
-              <li>Hyper Mart (3,001 – 8,000 sqft): Total investment starting at ₹78,89,960 (at 3,001 sqft) — better suited for high-footfall, larger-format retail rather than pure convenience retail.</li>
+              <li>Mini Mart (600 – 1,000 sqft): Total investment starting at ₹18,50,000 (at 600 sqft) — the closest fit to a true convenience store format, ideal for residential colonies and neighborhood locations.</li>
+              <li>Super Mart (1,001 – 3,000 sqft): Total investment starting at ₹27,00,000 (at 1,001 sqft) — suited for investors wanting a broader product range while retaining a neighborhood focus.</li>
+              <li>Hyper Mart (3,001 – 8,000 sqft): Total investment starting at ₹77,00,000 (at 3,001 sqft) — better suited for high-footfall, larger-format retail rather than pure convenience retail.</li>
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -374,7 +374,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">Q3. How much investment is required?</h3>
                 <p className="mt-2">
-                  The Mini Mart starts at ₹15,25,000; other formats scale up based on size and location.
+                  The Mini Mart starts at ₹18,50,000; other formats scale up based on size and location.
                 </p>
               </div>
 

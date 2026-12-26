@@ -206,14 +206,14 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Super Mart (1001 – 3000 sq. ft.)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited for investors ready to handle a larger store with higher footfall potential.</li>
-              <li>Investment for a 1001 sq. ft. store comes to approximately ₹26,63,407.</li>
+              <li>Investment for a 1001 sq. ft. store comes to approximately ₹27,00,000.</li>
               <li>Offers a wider product range, including groceries, FMCG, and household categories.</li>
             </ul>
 
             <h3 className="font-medium text-gray-900">Hyper Mart (3001 – 8000 sq. ft.)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited for investors with higher capital and experience in managing larger retail operations.</li>
-              <li>Investment for a 3001 sq. ft. store comes to approximately ₹78,89,960.</li>
+              <li>Investment for a 3001 sq. ft. store comes to approximately ₹77,00,000.</li>
               <li>Offers the widest assortment, including bulk and specialty product sections.</li>
             </ul>
 

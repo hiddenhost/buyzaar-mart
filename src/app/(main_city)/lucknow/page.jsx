@@ -5,7 +5,7 @@ export const metadata = {
   title: "Supermarket Franchise in Lucknow | Buyzaar Mart",
 
   description:
-    "Own a Buyzaar Mart franchise in Lucknow from ₹15,25,000. Tap into Uttar Pradesh's fast-growing retail market with full support included. Limited slots — apply now!",
+    "Own a Buyzaar Mart franchise in Lucknow from ₹18,50,000. Tap into Uttar Pradesh's fast-growing retail market with full support included. Limited slots — apply now!",
 
   keywords: [
     "supermarket franchise in Lucknow",
@@ -35,7 +35,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Lucknow | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Gomti Nagar, Indira Nagar, Aliganj, Hazratganj, or Lucknow Extension from ₹15,25,000. Grow with Buyzaar Mart and apply today.",
+      "Start a supermarket business in Gomti Nagar, Indira Nagar, Aliganj, Hazratganj, or Lucknow Extension from ₹18,50,000. Grow with Buyzaar Mart and apply today.",
     url: "https://www.thebuyzaarmart.com/lucknow",
     siteName: "The Buyzaar Mart",
     images: [
@@ -54,7 +54,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Lucknow | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Lucknow from ₹15,25,000. High-potential UP market. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Lucknow from ₹18,50,000. High-potential UP market. Full training + ops support. Limited slots open.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

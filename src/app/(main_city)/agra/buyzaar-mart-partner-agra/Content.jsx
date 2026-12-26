@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much investment is required to become a partner in Agra?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart starts at ₹15,25,000, Super Mart at ₹26,63,407, and Hyper Mart at ₹78,89,960.",
+        text: "Mini Mart starts at ₹18,50,000, Super Mart at ₹27,00,000, and Hyper Mart at ₹77,00,000.",
       },
     },
     {
@@ -210,9 +210,9 @@ const Content = () => {
             </p>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart (600 – 1,000 sqft): Total investment starting at ₹15,25,000 (at 600 sqft) — suited for residential colonies and first-time partners.</li>
-              <li>Super Mart (1,001 – 3,000 sqft): Total investment starting at ₹26,63,407 (at 1,001 sqft) — suited for busy market areas and growing residential sectors.</li>
-              <li>Hyper Mart (3,001 – 8,000 sqft): Total investment starting at ₹78,89,960 (at 3,001 sqft) — suited for high-footfall main roads and expressway-adjacent locations.</li>
+              <li>Mini Mart (600 – 1,000 sqft): Total investment starting at ₹18,50,000 (at 600 sqft) — suited for residential colonies and first-time partners.</li>
+              <li>Super Mart (1,001 – 3,000 sqft): Total investment starting at ₹27,00,000 (at 1,001 sqft) — suited for busy market areas and growing residential sectors.</li>
+              <li>Hyper Mart (3,001 – 8,000 sqft): Total investment starting at ₹77,00,000 (at 3,001 sqft) — suited for high-footfall main roads and expressway-adjacent locations.</li>
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -385,7 +385,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">Q3. How much investment is required to become a partner in Agra?</h3>
                 <p className="mt-2">
-                  Mini Mart starts at ₹15,25,000, Super Mart at ₹26,63,407, and Hyper Mart at ₹78,89,960.
+                  Mini Mart starts at ₹18,50,000, Super Mart at ₹27,00,000, and Hyper Mart at ₹77,00,000.
                 </p>
               </div>
 

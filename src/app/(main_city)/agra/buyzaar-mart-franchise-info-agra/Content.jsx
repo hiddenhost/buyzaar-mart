@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much investment is required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart starts at ₹15,25,000, Super Mart at ₹26,63,407, and Hyper Mart at ₹78,89,960.",
+        text: "Mini Mart starts at ₹18,50,000, Super Mart at ₹27,00,000, and Hyper Mart at ₹77,00,000.",
       },
     },
     {
@@ -298,7 +298,7 @@ const Content = () => {
 
               <div>
                 <h3 className="font-medium text-gray-900">Q3. How much investment is required?</h3>
-                <p className="mt-2">Mini Mart starts at ₹15,25,000, Super Mart at ₹26,63,407, and Hyper Mart at ₹78,89,960.</p>
+                <p className="mt-2">Mini Mart starts at ₹18,50,000, Super Mart at ₹27,00,000, and Hyper Mart at ₹77,00,000.</p>
               </div>
 
               <div>

@@ -309,7 +309,7 @@ const Content = () => {
                 ₹1,00,000
               </li>
               <li>
-                <strong>Total Initial Setup Investment:</strong> ₹15,25,000
+                <strong>Total Initial Setup Investment:</strong> ₹18,50,000
               </li>
             </ul>
 

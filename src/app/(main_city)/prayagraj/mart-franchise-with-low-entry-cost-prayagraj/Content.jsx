@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the lowest investment format available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format, starting at ₹15,25,000, is the lowest entry cost option.",
+        text: "The Mini Mart format, starting at ₹18,50,000, is the lowest entry cost option.",
       },
     },
     {
@@ -172,7 +172,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>The Mini Mart format starts at ₹15,25,000 — the lowest entry point across all Buyzaar Mart franchise formats.</li>
+              <li>The Mini Mart format starts at ₹18,50,000 — the lowest entry point across all Buyzaar Mart franchise formats.</li>
               <li>This investment covers franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing — a complete, ready-to-operate package rather than a series of disconnected expenses the investor has to manage separately.</li>
               <li>Prayagraj offers significantly more affordable commercial real estate compared to Lucknow, Kanpur, or NCR — keeping rental and setup costs manageable and making the overall investment go further than it would in a bigger city.</li>
               <li>If you already own or have access to a suitable commercial space in a residential colony, your upfront investment reduces further, since rental or lease costs are eliminated entirely from the budget.</li>
@@ -264,7 +264,7 @@ const Content = () => {
                   What is the lowest investment format available?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format, starting at ₹15,25,000, is the lowest entry cost option.
+                  The Mini Mart format, starting at ₹18,50,000, is the lowest entry cost option.
                 </p>
               </div>
 

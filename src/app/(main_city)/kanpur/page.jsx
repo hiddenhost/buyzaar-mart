@@ -7,7 +7,7 @@ export const metadata = {
 
   // ✅ DESCRIPTION
   description:
-    "Own a Buyzaar Mart franchise in Kanpur from ₹15,25,000. Tap into UP's high-growth retail market with full support included. Limited slots — apply now!",
+    "Own a Buyzaar Mart franchise in Kanpur from ₹18,50,000. Tap into UP's high-growth retail market with full support included. Limited slots — apply now!",
 
   keywords: [
     "supermarket franchise in Kanpur",
@@ -36,7 +36,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Kanpur | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Kakadeo, Kidwai Nagar, Civil Lines, or Kalyanpur from ₹15,25,000. Grow with Buyzaar Mart and apply today.",
+      "Start a supermarket business in Kakadeo, Kidwai Nagar, Civil Lines, or Kalyanpur from ₹18,50,000. Grow with Buyzaar Mart and apply today.",
     url: "https://www.thebuyzaarmart.com/kanpur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Kanpur | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Kanpur from ₹15,25,000. High-potential UP market. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Kanpur from ₹18,50,000. High-potential UP market. Full training + ops support. Limited slots open.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

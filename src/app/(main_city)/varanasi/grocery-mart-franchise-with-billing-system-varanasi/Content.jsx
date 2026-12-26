@@ -251,8 +251,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Investment for a Buyzaar Mart grocery franchise depends on the store format and total carpet area selected.</li>
-              <li>For a Super Mart of around 1001+ sq. ft., the total investment comes to approximately ₹26,63,407.</li>
-              <li>For a Hyper Mart of around 3001+ sq. ft., the total investment comes to approximately ₹78,89,960, reflecting the larger format and broader operational scale.</li>
+              <li>For a Super Mart of around 1001+ sq. ft., the total investment comes to approximately ₹27,00,000.</li>
+              <li>For a Hyper Mart of around 3001+ sq. ft., the total investment comes to approximately ₹77,00,000, reflecting the larger format and broader operational scale.</li>
               <li>The Mini Mart format requires a comparatively lower investment and is often seen as a practical entry point for first-time franchise owners.</li>
               <li>Investment increases proportionally with area, so a bigger store within any format range will require a higher outlay for stock and interior setup.</li>
               <li>Buyzaar Mart provides an online Franchise Investment Calculator, where prospective partners can choose a store type and area to get an estimated investment amount.</li>

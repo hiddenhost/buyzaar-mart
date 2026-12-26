@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Buyzaar Mart Mini Mart Franchise Cost | Investment Breakdown",
   description:
-    "Discover the complete Buyzaar Mart Mini Mart franchise cost, starting at ₹15,25,000. Explore the investment breakdown, benefits, and application process.",
+    "Discover the complete Buyzaar Mart Mini Mart franchise cost, starting at ₹18,50,000. Explore the investment breakdown, benefits, and application process.",
   keywords: [
     "Buyzaar Mart Mini Mart franchise cost",
     "Mini Mart franchise investment",
@@ -25,7 +25,7 @@ export const metadata = {
   openGraph: {
     title: "Buyzaar Mart Mini Mart Franchise Cost | Investment Breakdown",
     description:
-      "Discover the complete Buyzaar Mart Mini Mart franchise cost, starting at ₹15,25,000. Explore the investment breakdown, benefits, and application process.",
+      "Discover the complete Buyzaar Mart Mini Mart franchise cost, starting at ₹18,50,000. Explore the investment breakdown, benefits, and application process.",
     url: "https://www.thebuyzaarmart.com/delhi/buyzaar-mart-mini-mart-franchise-cost",
     siteName: "The Buyzaar Mart",
     images: [
@@ -43,7 +43,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Buyzaar Mart Mini Mart Franchise Cost | Investment Breakdown",
     description:
-      "Discover the complete Buyzaar Mart Mini Mart franchise cost, starting at ₹15,25,000. Explore the investment breakdown, benefits, and application process.",
+      "Discover the complete Buyzaar Mart Mini Mart franchise cost, starting at ₹18,50,000. Explore the investment breakdown, benefits, and application process.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

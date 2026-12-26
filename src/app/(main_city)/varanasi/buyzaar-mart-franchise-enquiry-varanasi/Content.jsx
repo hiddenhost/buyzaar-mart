@@ -193,9 +193,9 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart (600 – 1000 sq. ft.) – Suitable for smaller budgets and neighborhood locations. Total Investment starts at ₹15,25,000.</li>
-              <li>Super Mart (1001 – 3000 sq. ft.) – Suited for busy market roads and larger customer catchment. Total Investment starts at ₹26,63,407.</li>
-              <li>Hyper Mart (3001 – 8000 sq. ft.) – Best for large-format stores in high-density or highway-facing locations. Total Investment starts at ₹78,89,960.</li>
+              <li>Mini Mart (600 – 1000 sq. ft.) – Suitable for smaller budgets and neighborhood locations. Total Investment starts at ₹18,50,000.</li>
+              <li>Super Mart (1001 – 3000 sq. ft.) – Suited for busy market roads and larger customer catchment. Total Investment starts at ₹27,00,000.</li>
+              <li>Hyper Mart (3001 – 8000 sq. ft.) – Best for large-format stores in high-density or highway-facing locations. Total Investment starts at ₹77,00,000.</li>
               <li>Each format's total investment covers stock, interior setup, software fee, franchise fee (inclusive of GST), and security deposit.</li>
               <li>Your enquiry team can help you decide which format matches your available budget and target location size.</li>
             </ul>

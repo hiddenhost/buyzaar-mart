@@ -371,7 +371,7 @@ const Content = () => {
               Investing in a franchise requires financial clarity. The Buyzaar
               Mart utilizes a transparent cost model, protecting partners from
               hidden or unexpected charges. Below is a structured look at a
-              baseline entry-level configuration using an approximate ₹15,25,000
+              baseline entry-level configuration using an approximate ₹18,50,000
               setup guide for a modern neighborhood store:
             </p>
 
@@ -402,7 +402,7 @@ const Content = () => {
             </ul>
 
             <p>
-              <strong>Total Baseline Setup Outlay:</strong> ₹15,25,000
+              <strong>Total Baseline Setup Outlay:</strong> ₹18,50,000
             </p>
 
             <p>

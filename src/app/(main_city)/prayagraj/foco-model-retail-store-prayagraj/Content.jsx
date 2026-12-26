@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What is the minimum investment for a FOCO store?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000.",
+        text: "The Mini Mart format starts at ₹18,50,000.",
       },
     },
     {
@@ -183,7 +183,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>The Mini Mart format starts at ₹15,25,000 under the FOCO model, covering franchise rights, store setup, opening inventory, technology infrastructure, and launch marketing.</li>
+              <li>The Mini Mart format starts at ₹18,50,000 under the FOCO model, covering franchise rights, store setup, opening inventory, technology infrastructure, and launch marketing.</li>
               <li>Super Mart and Hyper Mart formats require higher investment depending on store size, location, and the scale of opening inventory required for a larger product range.</li>
               <li>Prayagraj's relatively affordable commercial real estate compared to Lucknow or NCR makes FOCO investment more accessible here than in larger metro markets.</li>
               <li>If the investor already owns a suitable commercial property in Prayagraj, the upfront investment is reduced further, since rental or lease costs are eliminated from the setup budget — improving the overall return timeline significantly.</li>
@@ -295,7 +295,7 @@ const Content = () => {
                   What is the minimum investment for a FOCO store?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000.
+                  The Mini Mart format starts at ₹18,50,000.
                 </p>
               </div>
 

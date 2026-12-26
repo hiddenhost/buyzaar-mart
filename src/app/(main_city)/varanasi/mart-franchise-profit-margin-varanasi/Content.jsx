@@ -257,9 +257,9 @@ const Content = () => {
               <li>The Mini Mart format, covering 600 to 1,000 sq. ft., is ideal for residential neighbourhoods and smaller commercial locations in Varanasi like Shivpur, Bhelupur, or Mahmoorganj.</li>
               <li>Mini Mart is designed for entrepreneurs seeking a compact grocery store with a lower initial investment while offering a comprehensive range of daily essentials for local customers.</li>
               <li>The Super Mart format spans 1,001 to 3,000 sq. ft. and is well suited for busier residential areas, high-street locations, and growing commercial hubs like Sigra, Lanka, or Cantonment area.</li>
-              <li>For a 1,001 sq. ft. Super Mart store, the estimated total investment is approximately ₹26,63,407, with the investment increasing proportionately as the store size expands within this format.</li>
+              <li>For a 1,001 sq. ft. Super Mart store, the estimated total investment is approximately ₹27,00,000, with the investment increasing proportionately as the store size expands within this format.</li>
               <li>The Hyper Mart format ranges from 3,001 to 8,000 sq. ft. and is intended for large catchment areas and high-footfall locations like main market roads or commercial complexes in Varanasi.</li>
-              <li>For a 3,001 sq. ft. Hyper Mart outlet, the estimated total investment is approximately ₹78,89,960, making it suitable for serious investors looking for premium retail presence.</li>
+              <li>For a 3,001 sq. ft. Hyper Mart outlet, the estimated total investment is approximately ₹77,00,000, making it suitable for serious investors looking for premium retail presence.</li>
               <li>Larger Hyper Mart stores require a correspondingly higher investment based on the selected area, infrastructure requirements, and location premium in Varanasi.</li>
             </ul>
 

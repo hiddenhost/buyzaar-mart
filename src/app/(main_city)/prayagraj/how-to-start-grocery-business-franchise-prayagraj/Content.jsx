@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much investment is required to start?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000. Investment increases for Super Mart and Hyper Mart based on size and location.",
+        text: "The Mini Mart format starts at ₹18,50,000. Investment increases for Super Mart and Hyper Mart based on size and location.",
       },
     },
     {
@@ -206,7 +206,7 @@ const Content = () => {
             </h2>
 
             <p>
-              Starting a Buyzaar Mart grocery franchise in Prayagraj begins at ₹15,25,000 for the Mini Mart format. This investment covers franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing — a complete package designed to take you from agreement to a fully operational store. Super Mart and Hyper Mart formats require higher investment based on store size and location.
+              Starting a Buyzaar Mart grocery franchise in Prayagraj begins at ₹18,50,000 for the Mini Mart format. This investment covers franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing — a complete package designed to take you from agreement to a fully operational store. Super Mart and Hyper Mart formats require higher investment based on store size and location.
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -296,7 +296,7 @@ const Content = () => {
                   How much investment is required to start?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000. Investment increases for Super Mart and Hyper Mart based on size and location.
+                  The Mini Mart format starts at ₹18,50,000. Investment increases for Super Mart and Hyper Mart based on size and location.
                 </p>
               </div>
 

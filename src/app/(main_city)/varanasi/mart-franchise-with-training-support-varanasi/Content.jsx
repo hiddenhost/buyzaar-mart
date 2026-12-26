@@ -241,9 +241,9 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>A mart franchise typically comes in multiple sizes, allowing owners to match their store to their budget, available space, and desired level of involvement in daily operations in Varanasi.</li>
               <li>Total investment scales with the format chosen, and comprehensive training support is bundled into each of these plans at no extra cost for franchise partners.</li>
-              <li>Mini Mart – 600 to 1,000 sq. ft. → Total Investment: approx. ₹15,25,000 — a lower-investment entry point, well-suited to owners who want to be closely involved and benefit most directly from hands-on training in compact commercial spaces.</li>
-              <li>Super Mart – 1,001 to 3,000 sq. ft. → Total Investment: approx. ₹26,63,407 — offering a broader product range, higher revenue potential, and a somewhat larger operational learning curve for growing businesses in Varanasi.</li>
-              <li>Hyper Mart – 3,001 to 8,000 sq. ft. → Total Investment: approx. ₹78,89,960 — a larger-format store where structured training and SOPs become even more important given the scale of operations and staff management requirements.</li>
+              <li>Mini Mart – 600 to 1,000 sq. ft. → Total Investment: approx. ₹18,50,000 — a lower-investment entry point, well-suited to owners who want to be closely involved and benefit most directly from hands-on training in compact commercial spaces.</li>
+              <li>Super Mart – 1,001 to 3,000 sq. ft. → Total Investment: approx. ₹27,00,000 — offering a broader product range, higher revenue potential, and a somewhat larger operational learning curve for growing businesses in Varanasi.</li>
+              <li>Hyper Mart – 3,001 to 8,000 sq. ft. → Total Investment: approx. ₹77,00,000 — a larger-format store where structured training and SOPs become even more important given the scale of operations and staff management requirements.</li>
               <li>Investment increases proportionally with the area selected; the official investment calculator on The Buyzaar Mart website can provide an exact figure for any specific area within 600 to 8,000 sq. ft. range in Varanasi.</li>
             </ul>
 

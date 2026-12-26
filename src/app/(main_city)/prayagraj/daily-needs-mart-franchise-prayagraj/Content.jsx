@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What is the minimum investment required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000, with higher formats available based on budget.",
+        text: "The Mini Mart format starts at ₹18,50,000, with higher formats available based on budget.",
       },
     },
     {
@@ -202,7 +202,7 @@ const Content = () => {
               Investment Required
             </h2>
             <ul className="list-disc pl-5 space-y-2">
-              <li>The Mini Mart format — the most accessible entry point for a daily needs mart — starts at ₹15,25,000, covering franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing.</li>
+              <li>The Mini Mart format — the most accessible entry point for a daily needs mart — starts at ₹18,50,000, covering franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing.</li>
               <li>Super Mart and Hyper Mart formats require higher investment depending on store size and chosen location, scaling proportionally with the larger daily needs product range carried.</li>
               <li>Prayagraj&apos;s relatively affordable commercial real estate compared to Lucknow or NCR keeps the overall investment manageable, particularly for the Mini Mart format.</li>
               <li>Investors with access to an existing commercial space in a suitable Prayagraj locality can reduce upfront costs further by eliminating rental expenses.</li>
@@ -272,7 +272,7 @@ const Content = () => {
                   What is the minimum investment required?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000, with higher formats available based on budget.
+                  The Mini Mart format starts at ₹18,50,000, with higher formats available based on budget.
                 </p>
               </div>
 

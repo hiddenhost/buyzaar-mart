@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What is the minimum investment required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts at ₹15,25,000, with higher formats available for larger investment.",
+        text: "The Mini Mart format starts at ₹18,50,000, with higher formats available for larger investment.",
       },
     },
     {
@@ -169,7 +169,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>The Mini Mart format — the entry-level option — starts at ₹15,25,000.</li>
+              <li>The Mini Mart format — the entry-level option — starts at ₹18,50,000.</li>
               <li>This covers franchise rights, store interior and setup, opening inventory, technology infrastructure, and launch marketing — a complete, ready-to-operate package rather than a series of separate costs.</li>
               <li>Many retired individuals fund this investment through retirement corpus, provident fund withdrawal, or gratuity proceeds, treating it as a structured redeployment of retirement savings into an income-generating asset rather than letting the full amount sit in low-yield instruments.</li>
               <li>Prayagraj offers more affordable commercial real estate compared to Lucknow or NCR, keeping the overall setup cost manageable for someone working with a fixed retirement corpus.</li>
@@ -291,7 +291,7 @@ const Content = () => {
                   What is the minimum investment required?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts at ₹15,25,000, with higher formats available for larger investment.
+                  The Mini Mart format starts at ₹18,50,000, with higher formats available for larger investment.
                 </p>
               </div>
 

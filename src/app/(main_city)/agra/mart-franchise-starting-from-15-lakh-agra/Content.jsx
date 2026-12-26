@@ -61,7 +61,7 @@ const faqSchema = {
 
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, the Mini Mart format starts at approximately ₹15,25,000 at 600 sqft.",
+        text: "Yes, the Mini Mart format starts at approximately ₹18,50,000 at 600 sqft.",
       },
     },
     {
@@ -189,7 +189,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Total Investment starts at ₹15,25,000 for a Mini Mart at the minimum area of 600 sqft.</li>
+              <li>Total Investment starts at ₹18,50,000 for a Mini Mart at the minimum area of 600 sqft.</li>
               <li>This investment covers initial stock, store interior, a one-time software fee, the franchise fee (inclusive of GST), and a refundable security deposit.</li>
               <li>Investment figures scale slightly upward as the selected area increases within the 600–1,000 sqft range.</li>
               <li>A detailed, itemised breakdown is shared with applicants once the specific area and location are finalized.</li>
@@ -320,9 +320,9 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>The Mini Mart offers the lowest entry investment among Buyzaar Mart's three formats, starting at approximately ₹15,25,000.</li>
-              <li>The Super Mart, ranging from 1,001–3,000 sqft, requires a higher investment starting at ₹26,63,407, suited to larger catchment areas.</li>
-              <li>The Hyper Mart, ranging from 3,001–8,000 sqft, requires the highest investment, starting at ₹78,89,960, suited to high-footfall commercial locations.</li>
+              <li>The Mini Mart offers the lowest entry investment among Buyzaar Mart's three formats, starting at approximately ₹18,50,000.</li>
+              <li>The Super Mart, ranging from 1,001–3,000 sqft, requires a higher investment starting at ₹27,00,000, suited to larger catchment areas.</li>
+              <li>The Hyper Mart, ranging from 3,001–8,000 sqft, requires the highest investment, starting at ₹77,00,000, suited to high-footfall commercial locations.</li>
               <li>Choosing between formats depends on available capital, property size, and the specific catchment area being targeted within Agra.</li>
               <li>Investors uncertain about which format to choose can discuss local market potential with the franchise development team before deciding.</li>
             </ul>
@@ -340,7 +340,7 @@ const Content = () => {
             </ul>
 
             <p>
-              For investors in Agra looking for an accessible entry point into organized retail, The Buyzaar Mart's Mini Mart format offers a practical starting option, with total investment beginning at approximately ₹15,25,000. Backed by a Company-Managed operational model, structured location support, and a transparent investment breakdown, this format is designed to lower the barrier to entry for first-time franchise investors. As with any business decision, applicants should carefully evaluate location, review the full investment breakdown, and set realistic expectations around break-even timelines before moving forward. For those ready to explore this opportunity, the process begins with a simple inquiry through the official Buyzaar Mart website.
+              For investors in Agra looking for an accessible entry point into organized retail, The Buyzaar Mart's Mini Mart format offers a practical starting option, with total investment beginning at approximately ₹18,50,000. Backed by a Company-Managed operational model, structured location support, and a transparent investment breakdown, this format is designed to lower the barrier to entry for first-time franchise investors. As with any business decision, applicants should carefully evaluate location, review the full investment breakdown, and set realistic expectations around break-even timelines before moving forward. For those ready to explore this opportunity, the process begins with a simple inquiry through the official Buyzaar Mart website.
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -352,7 +352,7 @@ const Content = () => {
                 <h3 className="font-medium text-gray-900">Q1. Can I really start a mart franchise in Agra for 18.5 Lakh?</h3>
 
                 <p className="mt-2">
-                  Yes, the Mini Mart format starts at approximately ₹15,25,000 at 600 sqft.
+                  Yes, the Mini Mart format starts at approximately ₹18,50,000 at 600 sqft.
                 </p>
               </div>
 
@@ -413,7 +413,7 @@ const Content = () => {
               </h2>
 
               <ul className="list-disc space-y-2 pl-6 text-gray-800">
-                <li>The Mini Mart format provides a practical way to enter organized retail in Agra with a starting investment of approximately ₹15,25,000.</li>
+                <li>The Mini Mart format provides a practical way to enter organized retail in Agra with a starting investment of approximately ₹18,50,000.</li>
                 <li>Join The Buyzaar Mart franchise network and build a branded neighborhood store with professional support and a lower entry barrier.</li>
                 <li>
                   <span className="font-semibold">Email:</span>{" "}

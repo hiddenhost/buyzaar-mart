@@ -29,7 +29,7 @@ const faqSchema = {
       name: "What is the total cost of a Buyzaar Mart Mini Mart franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment starts at approximately ₹15,25,000 for a 600 sq. ft. store.",
+        text: "The total investment starts at approximately ₹18,50,000 for a 600 sq. ft. store.",
       },
     },
     {
@@ -42,7 +42,7 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Is rental cost included in the ₹15,25,000 figure?",
+      name: "Is rental cost included in the ₹18,50,000 figure?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "No, rental/lease cost is separate and varies by location.",
@@ -176,7 +176,7 @@ const Content = () => {
             </p>
 
             <p className="font-semibold text-gray-900">
-              Total Investment: ₹15,25,000 for a 600-1000 sq. ft. Mini Mart store.
+              Total Investment: ₹18,50,000 for a 600-1000 sq. ft. Mini Mart store.
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -207,7 +207,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Lower Investment Barrier: At approximately ₹15,25,000, the Mini Mart offers one of the most accessible entry points into organised retail franchising.</li>
+              <li>Lower Investment Barrier: At approximately ₹18,50,000, the Mini Mart offers one of the most accessible entry points into organised retail franchising.</li>
               <li>Suited for Smaller Catchments: Ideal for standalone residential colonies or compact neighbourhoods where a large-format store isn't necessary.</li>
               <li>Lower Rental Requirements: Smaller store sizes generally require less rental space, which can help keep ongoing operational costs manageable.</li>
               <li>Faster Setup: Compact stores typically involve shorter interior fit-out timelines compared to larger formats.</li>
@@ -260,7 +260,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Always account for rental costs separately, as these are not included in the ₹15,25,000 investment figure and vary by location.</li>
+              <li>Always account for rental costs separately, as these are not included in the ₹18,50,000 investment figure and vary by location.</li>
               <li>Maintain additional working capital beyond the initial setup cost to cover at least the first few months of operating expenses.</li>
               <li>Since the Mini Mart format ranges up to 1,000 sq. ft., request a specific cost estimate for your exact chosen area rather than relying only on the base 600 sq. ft. figure.</li>
               <li>Compare potential locations based on rental affordability and expected footfall to ensure the smaller format's economics remain favourable.</li>
@@ -336,7 +336,7 @@ const Content = () => {
             <div className="mt-4 space-y-4">
               <div>
                 <h3 className="font-medium text-gray-900">1. What is the total cost of a Buyzaar Mart Mini Mart franchise?</h3>
-                <p className="mt-2">The total investment starts at approximately ₹15,25,000 for a 600-1000 sq. ft. store.</p>
+                <p className="mt-2">The total investment starts at approximately ₹18,50,000 for a 600-1000 sq. ft. store.</p>
               </div>
 
               <div>
@@ -345,7 +345,7 @@ const Content = () => {
               </div>
 
               <div>
-                <h3 className="font-medium text-gray-900">3. Is rental cost included in the ₹15,25,000 figure?</h3>
+                <h3 className="font-medium text-gray-900">3. Is rental cost included in the ₹18,50,000 figure?</h3>
                 <p className="mt-2">No, rental/lease cost is separate and varies by location.</p>
               </div>
 

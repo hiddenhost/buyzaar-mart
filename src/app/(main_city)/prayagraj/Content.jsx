@@ -127,14 +127,14 @@ export default function VaranasiContent() {
                 Prayagraj. The <strong>Mini Mart format (600–1,000 sq.ft)</strong>{" "}
                 is suitable for residential market pockets, colony-front
                 commercial shops, and compact neighbourhood demand zones with an
-                investment of <strong>₹15,25,000</strong>. The{" "}
+                investment of <strong>₹18,50,000</strong>. The{" "}
                 <strong>Super Mart format (1,001–3,000 sq.ft)</strong> fits
                 larger roads, mixed residential-commercial markets, and busier
                 urban clusters at an investment of{" "}
-                <strong>₹26,63,407</strong>. The{" "}
+                <strong>₹27,00,000</strong>. The{" "}
                 <strong>Hyper Mart format (3,001–8,000 sq.ft)</strong> is ideal
                 for high-footfall main roads and large-format retail spaces at
-                an investment of <strong>₹78,89,960</strong>, offering the
+                an investment of <strong>₹77,00,000</strong>, offering the
                 broadest assortment and strongest revenue upside.
                 <br />
                 <br />

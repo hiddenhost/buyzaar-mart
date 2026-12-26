@@ -187,7 +187,7 @@ const Content = () => {
             </p>
 
             <p>
-              The Super Mart, ranging from 1001 to 3000 sq. ft., is suited for busier localities with higher footfall and offers a wider product range including groceries, FMCG, and household categories; investment for a 1001 sq. ft. store comes to approximately ₹26,63,407. The Hyper Mart, covering 3001 to 8000 sq. ft., is designed for high-footfall commercial areas and larger catchments, offering the widest product assortment with bulk and specialty sections; investment for a 3001 sq. ft. store comes to approximately ₹78,89,960.
+              The Super Mart, ranging from 1001 to 3000 sq. ft., is suited for busier localities with higher footfall and offers a wider product range including groceries, FMCG, and household categories; investment for a 1001 sq. ft. store comes to approximately ₹27,00,000. The Hyper Mart, covering 3001 to 8000 sq. ft., is designed for high-footfall commercial areas and larger catchments, offering the widest product assortment with bulk and specialty sections; investment for a 3001 sq. ft. store comes to approximately ₹77,00,000.
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">

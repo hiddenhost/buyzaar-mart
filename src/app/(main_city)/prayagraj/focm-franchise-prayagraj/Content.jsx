@@ -66,7 +66,7 @@ const faqSchema = {
       name: "How much investment is required for an FOCM franchise in Prayagraj?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment typically starts from ₹15,25,000, covering store setup, initial stock, POS software, franchise fee, and security deposit.",
+        text: "Investment typically starts from ₹18,50,000, covering store setup, initial stock, POS software, franchise fee, and security deposit.",
       },
     },
     {
@@ -308,7 +308,7 @@ const Content = () => {
                   How much investment is required for an FOCM franchise in Prayagraj?
                 </h3>
                 <p className="mt-2">
-                  Investment typically starts from ₹15,25,000, covering store setup, initial stock, POS software, franchise fee, and security deposit.
+                  Investment typically starts from ₹18,50,000, covering store setup, initial stock, POS software, franchise fee, and security deposit.
                 </p>
               </div>
 

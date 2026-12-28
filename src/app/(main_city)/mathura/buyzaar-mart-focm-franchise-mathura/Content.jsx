@@ -152,7 +152,7 @@ const contentSections = [
     points: [
       "Visit thebuyzaarmart.com and fill out the franchise inquiry form, mentioning your interest in the FOCM model for Mathura.",
       "Call the franchise team directly at +91 9217991727 to discuss FOCM-specific investment and involvement details.",
-      "Email your query to [info@thebuyzaarmart.com](mailto:info@thebuyzaarmart.com) with information about your proposed property and investment budget.",
+      "Email your query to info@thebuyzaarmart.com with information about your proposed property and investment budget.",
       "Download the franchise brochure from the website for an overview of the available franchise models, including FOCM and FOCO, before applying.",
       "The franchise team typically responds within 24 hours to begin the discussion.",
     ],

@@ -71,7 +71,7 @@ const contentSections = [
     title: "Step-by-Step Process to Open a Mart Franchise in Gorakhpur",
     points: [
       "Step 1: Submit an Inquiry. Visit thebuyzaarmart.com and fill out the inquiry form with your name, phone number, email, state as Uttar Pradesh, and city as Gorakhpur.",
-      "You can also call +91 9217991727 or email [info@thebuyzaarmart.com](mailto:info@thebuyzaarmart.com). The team states a response time of 24 hours.",
+      "You can also call +91 9217991727 or email info@thebuyzaarmart.com. The team states a response time of 24 hours.",
       "Step 2: Understand the Model and Investment. Download the brochure, review the available store formats, and use the investment calculator.",
       "Discuss the FOCM model, gross-margin expectations, available support, and your budget with the franchise team.",
       "Step 3: Shortlist a Location. Identify one or two shop options in Gorakhpur and share the area, rent, frontage, and surrounding catchment details.",

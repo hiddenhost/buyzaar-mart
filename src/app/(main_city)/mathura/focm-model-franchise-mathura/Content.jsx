@@ -115,7 +115,7 @@ const contentSections = [
       "Site and format evaluation: The team assesses potential Mathura locations and recommends the most suitable Mini Mart, Super Mart, or Hyper Mart format for the property and customer catchment.",
       "Documentation: Complete KYC, legal documentation, agreement review, and franchise agreement signing.",
       "Setup and operational handover: Interior work, branding, POS installation, technology setup, staff preparation, and opening-stock procurement are completed before structured daily operations begin.",
-      "Reach out by phone at +91 9217991727, email [info@thebuyzaarmart.com](mailto:info@thebuyzaarmart.com), or visit the head office at D-43, Third Floor, Sector-6, Noida-201301.",
+      "Reach out by phone at +91 9217991727, email info@thebuyzaarmart.com, or visit the head office at D-43, Third Floor, Sector-6, Noida-201301.",
     ],
   },
 ];

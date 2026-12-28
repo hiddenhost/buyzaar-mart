@@ -107,7 +107,7 @@ const contentSections = [
       "Documentation: Once the commercial terms are agreed, complete KYC, submit legal documentation, and review and sign the franchise agreement.",
       "Cost-aligned setup: Interior work, branding, POS installation, store technology, and opening-stock procurement proceed according to the finalised investment plan.",
       "Launch: A structured store opening backed by local marketing support helps begin customer acquisition and sales activity.",
-      "For a precise location-specific quote, contact +91 9217991727, email [info@thebuyzaarmart.com](mailto:info@thebuyzaarmart.com), or visit the head office at D-43, Third Floor, Sector-6, Noida-201301.",
+      "For a precise location-specific quote, contact +91 9217991727, email info@thebuyzaarmart.com, or visit the head office at D-43, Third Floor, Sector-6, Noida-201301.",
     ],
   },
 ];

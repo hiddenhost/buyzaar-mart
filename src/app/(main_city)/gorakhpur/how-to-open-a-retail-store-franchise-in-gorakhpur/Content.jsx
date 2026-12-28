@@ -96,7 +96,7 @@ const contentSections = [
     title: "Step-by-Step Process to Open Your Retail Franchise",
     points: [
       "Step 1: Send an Inquiry. Fill out the form on thebuyzaarmart.com and select Uttar Pradesh and Gorakhpur.",
-      "You can also call +91 9217991727 or email [info@thebuyzaarmart.com](mailto:info@thebuyzaarmart.com). The brand states a response time of around 24 hours.",
+      "You can also call +91 9217991727 or email info@thebuyzaarmart.com. The brand states a response time of around 24 hours.",
       "Step 2: Study the Model. Download the brochure, use the investment calculator, and ask about FOCM, FOCO, gross-margin expectations, support, and the buyback policy.",
       "Step 3: Shortlist Your Location. Share area, rent, frontage, parking, access, photographs, and local customer-catchment details, then use site-selection assistance before committing to a lease.",
       "Step 4: Apply and Complete Documents. Fill out the application, upload the signed declaration, and complete KYC and legal formalities.",

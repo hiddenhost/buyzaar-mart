@@ -133,7 +133,7 @@ const contentSections = [
     title: "Step 5: Apply and Get Approved",
     points: [
       "Inquiry: Fill out the form on thebuyzaarmart.com and select Uttar Pradesh and Gorakhpur.",
-      "Direct contact: You can also call +91 9217991727 or email [info@thebuyzaarmart.com](mailto:info@thebuyzaarmart.com). The brand states a response time of around 24 hours.",
+      "Direct contact: You can also call +91 9217991727 or email info@thebuyzaarmart.com. The brand states a response time of around 24 hours.",
       "Application form: Provide personal details, identity proof, address proof, banking details, education information, and proposed-store details.",
       "Declaration: Upload the signed declaration and make sure every detail is accurate because false information can lead to disqualification.",
       "Site visit: The form mentions a site-visitation fee that becomes non-refundable once the visit is completed, so confirm the amount and terms first.",

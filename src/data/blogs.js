@@ -32167,7 +32167,7 @@ export const blogs = [
           { type: "bullets", items: [
             "Refrigerators, deep freezers, lighting, air conditioning and billing counters keep your meter running all day. Refrigeration alone often takes the biggest share of the bill.",
             "Add diesel for a generator or inverter battery upkeep if your area faces frequent power cuts.",
-            "Switch to LED lights, keep freezer doors closed and service coolers regularly. Our guide to [grocery store electricity and power backup costs](https://www.thebuyzaarmart.com/blog/electricity-power-backup-costs-grocery-store-reduce) explains more ways to cut this expense.",
+            "Switch to LED lights, keep freezer doors closed and service coolers regularly. Our guide to grocery store electricity and power backup costs explains more ways to cut this expense.",
             "Carry bags, paper bags, billing rolls, labels, cleaning supplies and stationery look small, but they add up quickly across hundreds of customers.",
             "Buy in bulk from a reliable supplier, and consider charging for carry bags where permitted to recover part of the cost.",
             "Include inward freight for stock, local delivery charges and fuel if you offer home delivery.",
@@ -32188,7 +32188,7 @@ export const blogs = [
             "Payment charges: UPI, card and wallet transactions can carry processing fees, and they grow as more customers pay digitally.",
             "Repairs and upkeep: Coolers, weighing scales, printers and shelves break down. Keep a small monthly repair fund rather than paying from savings.",
             "Security and cleaning: CCTV maintenance, a guard (if needed), pest control and daily housekeeping keep the store safe and presentable.",
-            "Taxes: Income tax and GST on profits are easy to overlook. Read our [income tax and GST guide for franchise owners](https://www.thebuyzaarmart.com/blog/income-tax-and-gst-on-franchise-profits-guide-for-owners) and confirm details with your CA."
+            "Taxes: Income tax and GST on profits are easy to overlook. Read our income tax and GST guide for franchise owners and confirm details with your CA."
           ]}
         ]
       },
@@ -34397,9 +34397,9 @@ export const blogs = [
             "Spreads - Chocolate and hazelnut spreads: These sell strongly to families with children and during festivals, but they carry higher pack prices.",
             "Spreads - Honey and other sweet spreads: Honey suits health-focused buyers, so stock a limited range from trusted brands.",
             "Supporting Products - Bread, rusk and bakery items: These pair naturally with spreads and tea.",
-            "Supporting Products - Tea, coffee and health drinks: These complete the breakfast basket. See our guide on the [tea, coffee and health drinks category](https://www.thebuyzaarmart.com/blog/tea-coffee-health-drinks-category-steady-seller-for-grocery-stores).",
-            "Supporting Products - Instant breakfast mixes: Poha, upma and idli mixes serve customers who prefer a traditional breakfast. Read more in our guide on [instant and ready-to-eat foods for grocery stores](https://www.thebuyzaarmart.com/blog/instant-ready-to-eat-foods-grocery-store-category).",
-            "Supporting Products - Millet and grain options: Millet-based cereals and porridge mixes appeal to wellness shoppers. See our post on [millets and healthy grains in Indian grocery stores](https://www.thebuyzaarmart.com/blog/millets-healthy-grains-demand-indian-grocery-stores)."
+            "Supporting Products - Tea, coffee and health drinks: These complete the breakfast basket. See our guide on the tea, coffee and health drinks category.",
+            "Supporting Products - Instant breakfast mixes: Poha, upma and idli mixes serve customers who prefer a traditional breakfast. Read more in our guide on instant and ready-to-eat foods for grocery stores.",
+            "Supporting Products - Millet and grain options: Millet-based cereals and porridge mixes appeal to wellness shoppers. See our post on millets and healthy grains in Indian grocery stores."
           ]}
         ]
       },
@@ -34423,7 +34423,7 @@ export const blogs = [
             "Margins vary by brand, pack size and distributor scheme. Mass-market cornflakes and oats are price-sensitive, so margins tend to be moderate.",
             "Premium muesli, speciality spreads and imported products often carry better margins, but they sell in smaller volumes.",
             "Combo schemes, free-pack offers and cash discounts can improve your effective margin when you sell the extra stock quickly.",
-            "Review your category margins each month, and compare them with your total profit. Our guide on [how to read your store's profit and loss statement](https://www.thebuyzaarmart.com/blog/how-to-read-your-stores-profit-and-loss-statement-guide) explains how."
+            "Review your category margins each month, and compare them with your total profit. Our guide on how to read your store's profit and loss statement explains how."
           ]}
         ]
       },
@@ -34439,7 +34439,7 @@ export const blogs = [
             "Keep Signage Simple and Clear: Use clear price tags and short labels such as \"High Fibre Oats\" or \"Kids' Favourites\". Only use claims that appear on the pack.",
             "Highlight offers and new arrivals with neat shelf talkers.",
             "Cross-Merchandise and Bundle: Place spreads next to bread and rusk, and cereals near milk-based or tea-related products.",
-            "Build simple combos, such as oats with a peanut butter jar or cornflakes with a honey pack. Our guide on [product bundling and combo offers for grocery stores](https://www.thebuyzaarmart.com/blog/product-bundling-combo-offers-grocery-stores) shares practical ideas."
+            "Build simple combos, such as oats with a peanut butter jar or cornflakes with a honey pack. Our guide on product bundling and combo offers for grocery stores shares practical ideas."
           ]}
         ]
       },
@@ -34465,7 +34465,7 @@ export const blogs = [
             "Summer: Cold-milk cereals and chilled breakfast options gain interest in some areas.",
             "School reopening and exam season: Kids' cereals, spreads and nutrition-focused products sell faster.",
             "Festivals and gifting: Chocolate spreads, honey and premium muesli can be packed into attractive hampers.",
-            "Early mornings: Breakfast buyers shop early, so opening on time helps. See our guide on the [best opening and closing hours for grocery stores in India](https://www.thebuyzaarmart.com/blog/best-opening-and-closing-hours-for-grocery-stores-in-india)."
+            "Early mornings: Breakfast buyers shop early, so opening on time helps. See our guide on the best opening and closing hours for grocery stores in India."
           ]}
         ]
       },
@@ -34491,7 +34491,7 @@ export const blogs = [
             "The Buyzaar Mart follows the FOCM (Franchise Owned, Company Managed) model, where the company supports purchasing, supply chain and inventory. This helps owners decide what to stock and when to reorder.",
             "The website lists brand associations with well-known names such as Saffola, Yoga Bar, Veeba, Ferrero and HUL, which reflects the kind of trusted national FMCG brands in the network.",
             "Stores use a POS-enabled billing system and CRM, so owners can see which breakfast products sell fastest and build lasting customer relationships. The stores are FSSAI certified.",
-            "The brand highlights an effective gross margin of 18 to 20%. Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock and a dedicated account manager. To learn more, visit [thebuyzaarmart.com/franchise](https://www.thebuyzaarmart.com/franchise) or call +91 9217991727."
+            "The brand highlights an effective gross margin of 18 to 20%. Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock and a dedicated account manager. To learn more, visit thebuyzaarmart.com/franchise or call +91 9217991727."
           ]}
         ]
       }
@@ -34651,7 +34651,7 @@ export const blogs = [
             "Near the Entrance and Exit: A small, attractive chocolate display near the door catches the attention of customers entering and leaving.",
             "Keep this display limited to your best-selling items, so it stays clean and focused.",
             "Beside Related Products: Place chocolates and cream biscuits next to biscuits, snacks and cold drinks, so customers connect the products naturally.",
-            "Put premium chocolates and gift boxes near tea, coffee or dry fruits, where gifting ideas come easily. See our guide on the [tea, coffee and health drinks category](https://www.thebuyzaarmart.com/blog/tea-coffee-health-drinks-category-steady-seller-for-grocery-stores).",
+            "Put premium chocolates and gift boxes near tea, coffee or dry fruits, where gifting ideas come easily. See our guide on the tea, coffee and health drinks category.",
             "In a Dedicated Gifting Corner: During festivals, create a separate gifting corner with hampers, assorted boxes and decorative packs. Move it to a high-footfall spot for a few weeks."
           ]}
         ]
@@ -34664,7 +34664,7 @@ export const blogs = [
             "Keep it clean and full: Gaps on shelves and dusty packs reduce trust. A full, tidy display looks more appealing and sells better.",
             "Use clear price tags: Impulse buyers want fast decisions. Visible prices remove doubt.",
             "Rotate displays: Change the front row every week, so regular customers see something new.",
-            "Create small combos: Pair a chocolate with a cold drink or a snack at a combined price. Our guide on [product bundling and combo offers for grocery stores](https://www.thebuyzaarmart.com/blog/product-bundling-combo-offers-grocery-stores) offers more ideas.",
+            "Create small combos: Pair a chocolate with a cold drink or a snack at a combined price. Our guide on product bundling and combo offers for grocery stores offers more ideas.",
             "Highlight new launches: Brands often release limited editions. Give them a visible spot for a short period."
           ]}
         ]
@@ -34691,7 +34691,7 @@ export const blogs = [
           { type: "bullets", items: [
             "Protect chocolates from heat: Chocolate melts and develops a white bloom when exposed to high temperature or direct sunlight. Keep displays away from windows, bright lamps and refrigerator exhausts.",
             "Keep products dry: Moisture makes candies sticky and spoils packaging. Store them in a dry, ventilated space.",
-            "Control summer risk: In hot months, consider keeping premium chocolates in a cooler area or a chiller section. Note that cooling and lighting add to your electricity bill. Read our guide on [grocery store electricity and power backup costs](https://www.thebuyzaarmart.com/blog/electricity-power-backup-costs-grocery-store-reduce) for ways to manage this expense.",
+            "Control summer risk: In hot months, consider keeping premium chocolates in a cooler area or a chiller section. Note that cooling and lighting add to your electricity bill. Read our guide on grocery store electricity and power backup costs for ways to manage this expense.",
             "Handle loose candies hygienically: Use covered jars, clean scoops and gloves, and follow food-safety rules.",
             "Check packs for damage: Reject torn, melted or dented packs at delivery."
           ]}
@@ -34729,8 +34729,8 @@ export const blogs = [
         heading: "Tracking the Category's Contribution",
         content: [
           { type: "bullets", items: [
-            "Review sales and margins of chocolates and confectionery each month, alongside your overall accounts. Our guide on [how to read your store's profit and loss statement](https://www.thebuyzaarmart.com/blog/how-to-read-your-stores-profit-and-loss-statement-guide) explains how.",
-            "Watch your total running costs too. See our list of [monthly operating expenses of a grocery store](https://www.thebuyzaarmart.com/blog/monthly-operating-expenses-of-a-grocery-store-complete-list)."
+            "Review sales and margins of chocolates and confectionery each month, alongside your overall accounts. Our guide on how to read your store's profit and loss statement explains how.",
+            "Watch your total running costs too. See our list of monthly operating expenses of a grocery store."
           ]}
         ]
       },
@@ -34742,7 +34742,7 @@ export const blogs = [
             "The Buyzaar Mart follows the FOCM (Franchise Owned, Company Managed) model, where the company supports purchasing, supply chain and inventory. This helps owners decide what to stock and when to reorder.",
             "The website lists brand associations with well-known names such as Cadbury, Ferrero, Nestle, Mondelez India and Parle, which reflects the kind of trusted national FMCG brands in the network.",
             "Stores use a POS-enabled billing system and CRM, so owners can see which products sell fastest and understand customer buying habits. The stores are FSSAI certified.",
-            "The brand highlights an effective gross margin of 18 to 20%. Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock and a dedicated account manager. To learn more, visit [thebuyzaarmart.com/franchise](https://www.thebuyzaarmart.com/franchise) or call +91 9217991727."
+            "The brand highlights an effective gross margin of 18 to 20%. Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock and a dedicated account manager. To learn more, visit thebuyzaarmart.com/franchise or call +91 9217991727."
           ]}
         ]
       }
@@ -34929,12 +34929,12 @@ export const blogs = [
         content: [
           { type: "bullets", items: [
             "Better as Loose - Rice, sugar and basic grains: High volume items with steady demand, often bought in larger quantities.",
-            "Better as Loose - Pulses and dal: Good for flexible pricing, but watch wastage and price swings. Our guide on [pulses and dal price swings](https://www.thebuyzaarmart.com/blog/pulses-and-dal-price-swings-protect-grocery-margins) explains how to protect margins.",
+            "Better as Loose - Pulses and dal: Good for flexible pricing, but watch wastage and price swings. Our guide on pulses and dal price swings explains how to protect margins.",
             "Better as Loose - Whole spices and dry fruits: Customers like to see and choose quality, and loose sales allow small quantities.",
-            "Better as Packaged - Edible oil and ghee: Packed products carry quality assurance and labelling, and customers prefer them. See our guide on the [cooking oil and ghee category](https://www.thebuyzaarmart.com/blog/cooking-oil-ghee-category-margins-and-stocking-tips).",
-            "Better as Packaged - Tea, coffee and health drinks: Brand trust drives these purchases. Read more about the [tea, coffee and health drinks category](https://www.thebuyzaarmart.com/blog/tea-coffee-health-drinks-category-steady-seller-for-grocery-stores).",
-            "Better as Packaged - Instant and ready-to-eat foods: These depend on branding and shelf life. See our guide on [instant and ready-to-eat foods](https://www.thebuyzaarmart.com/blog/instant-ready-to-eat-foods-grocery-store-category).",
-            "Better as Packaged - Millets and specialty grains: Packed formats help buyers trust quality and understand usage. See our post on [millets and healthy grains](https://www.thebuyzaarmart.com/blog/millets-healthy-grains-demand-indian-grocery-stores)."
+            "Better as Packaged - Edible oil and ghee: Packed products carry quality assurance and labelling, and customers prefer them. See our guide on the cooking oil and ghee category.",
+            "Better as Packaged - Tea, coffee and health drinks: Brand trust drives these purchases. Read more about the tea, coffee and health drinks category.",
+            "Better as Packaged - Instant and ready-to-eat foods: These depend on branding and shelf life. See our guide on instant and ready-to-eat foods.",
+            "Better as Packaged - Millets and specialty grains: Packed formats help buyers trust quality and understand usage. See our post on millets and healthy grains."
           ]}
         ]
       },
@@ -34947,7 +34947,7 @@ export const blogs = [
             "Make sure any pre-packed items follow labelling and legal requirements, and confirm the rules and GST treatment with your CA.",
             "Offer Both Formats for Key Staples: Give customers a choice between a loose option and a branded option for items like pulses and atta. Different customers will choose differently, and you protect your sales.",
             "Use Loose Items to Build Footfall: A competitive loose range can bring regular customers who then add branded products to their basket.",
-            "Bundle Smartly: Create combos that mix loose and packaged items, such as a monthly staples basket. Our guide on [product bundling and combo offers for grocery stores](https://www.thebuyzaarmart.com/blog/product-bundling-combo-offers-grocery-stores) offers practical ideas."
+            "Bundle Smartly: Create combos that mix loose and packaged items, such as a monthly staples basket. Our guide on product bundling and combo offers for grocery stores offers practical ideas."
           ]}
         ]
       },
@@ -34959,7 +34959,7 @@ export const blogs = [
             "Check your POS data: Find which items sell most in each format and which earn the best margin after costs.",
             "Calculate effective margin: Include wastage, labour and packing costs in your math, not just the buying and selling price.",
             "Know your customers: Observe whether your area prefers loose quantities or sealed packs.",
-            "Watch your costs: Review your total running costs. See our list of [monthly operating expenses of a grocery store](https://www.thebuyzaarmart.com/blog/monthly-operating-expenses-of-a-grocery-store-complete-list).",
+            "Watch your costs: Review your total running costs. See our list of monthly operating expenses of a grocery store.",
             "Start small and test: Change one category at a time, measure results over a month and then scale."
           ]}
         ]
@@ -34972,7 +34972,7 @@ export const blogs = [
             "The Buyzaar Mart follows the FOCM (Franchise Owned, Company Managed) model, where the company supports purchasing, supply chain and inventory. This helps owners decide what to stock and how much.",
             "Stores use a POS-enabled billing system and CRM, so owners can see which products earn the most and which sit on shelves. The stores are FSSAI certified.",
             "The brand highlights an effective gross margin of 18 to 20% and a wide product range of daily-need items under one roof.",
-            "Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock and a dedicated account manager. To learn more, visit [thebuyzaarmart.com/franchise](https://www.thebuyzaarmart.com/franchise) or call +91 9217991727."
+            "Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock and a dedicated account manager. To learn more, visit thebuyzaarmart.com/franchise or call +91 9217991727."
           ]}
         ]
       }
@@ -35120,8 +35120,8 @@ export const blogs = [
             "Margins vary by brand, pack size and scheme. Mainstream dry food often carries moderate margins, while treats, accessories and grooming items can carry better margins on smaller sales.",
             "Large bags carry a high pack value, so each sale brings more rupees even if the percentage margin is modest.",
             "Distributor schemes, bundle offers and cash discounts can improve your effective margin, but only if you can sell the extra stock before it ages.",
-            "Track category sales and margins every month using your POS data, and compare them with your overall profit. Our guide on [how to read your store's profit and loss statement](https://www.thebuyzaarmart.com/blog/how-to-read-your-stores-profit-and-loss-statement-guide) explains how.",
-            "Watch your running costs too. See our list of [monthly operating expenses of a grocery store](https://www.thebuyzaarmart.com/blog/monthly-operating-expenses-of-a-grocery-store-complete-list)."
+            "Track category sales and margins every month using your POS data, and compare them with your overall profit. Our guide on how to read your store's profit and loss statement explains how.",
+            "Watch your running costs too. See our list of monthly operating expenses of a grocery store."
           ]}
         ]
       },
@@ -35151,7 +35151,7 @@ export const blogs = [
             "Use shelf heights wisely: Keep heavy bags on the lower shelves or the floor, and place treats and accessories at eye level.",
             "Keep pet products away from human food: Place them on a separate shelf to avoid smell transfer and contamination worries.",
             "Display clear price tags and labels: Pet owners compare brands closely, so tidy, readable tags build trust.",
-            "Use combos: Build starter kits, such as food plus a bowl, or treats plus a toy. Our guide on [product bundling and combo offers for grocery stores](https://www.thebuyzaarmart.com/blog/product-bundling-combo-offers-grocery-stores) offers more ideas."
+            "Use combos: Build starter kits, such as food plus a bowl, or treats plus a toy. Our guide on product bundling and combo offers for grocery stores offers more ideas."
           ]}
         ]
       },
@@ -35165,7 +35165,7 @@ export const blogs = [
             "Control odour: Strong-smelling pet food should not be stored next to tea, spices or other food items.",
             "Follow first-in, first-out: Place newer stock behind older stock, and check dates weekly.",
             "Check packaging at delivery: Reject torn, damaged or leaking packs.",
-            "Protect your stock: High-value bags can be damaged by water, fire or theft. Review your cover in our post on [insurance for a grocery store](https://www.thebuyzaarmart.com/blog/insurance-for-a-grocery-store-what-cover-do-you-need)."
+            "Protect your stock: High-value bags can be damaged by water, fire or theft. Review your cover in our post on insurance for a grocery store."
           ]}
         ]
       },
@@ -35204,7 +35204,7 @@ export const blogs = [
             "The Buyzaar Mart follows the FOCM (Franchise Owned, Company Managed) model, where the company supports purchasing, supply chain and inventory. This helps owners plan what to stock and when to reorder.",
             "Stores use a POS-enabled billing system and CRM, so owners can track category sales and keep in touch with regular customers. The stores are FSSAI certified.",
             "The brand highlights an effective gross margin of 18 to 20%, with a wide range of daily-need items under one roof and a dedicated account manager for support.",
-            "Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock. To learn more, visit [thebuyzaarmart.com/franchise](https://www.thebuyzaarmart.com/franchise) or call +91 9217991727."
+            "Mini Mart franchise setup starts from ₹18.5 lakh, with 1,000 plus products in the opening stock. To learn more, visit thebuyzaarmart.com/franchise or call +91 9217991727."
           ]}
         ]
       }
@@ -35354,7 +35354,7 @@ export const blogs = [
             "Slow Movement: Demand is narrower than for rice, oil, sugar or soap.",
             "Money locked in unsold packs cannot be used for fast sellers.",
             "Expiry Losses: Imported goods spend time in shipping, clearance and distribution before reaching you.",
-            "India's import rules require at least 60% shelf life at the time of import, but the stock offered to you later may have much less left. [ficsuat.fssai.gov.in](https://ficsuat.fssai.gov.in/pdf/FAQs_Import.pdf)",
+            "India's import rules require at least 60% shelf life at the time of import, but the stock offered to you later may have much less left. ficsuat.fssai.gov.in",
             "Always check the best-before date on the actual packs.",
             "Storage Problems: Chocolate can soften or lose its finish in summer heat.",
             "Humidity can spoil crisps, biscuits and dry foods.",
@@ -35403,8 +35403,8 @@ export const blogs = [
         heading: "Label and Compliance Checks Before You Buy",
         content: [
           { type: "bullets", items: [
-            "Importer details: Look for the importer's name and address on the pack. [indiafilings](https://www.indiafilings.com/learn/fssai-labelling-guidelines-imported-foods)",
-            "FSSAI details: Check for the importer's FSSAI licence number and logo. [indiafilings](https://www.indiafilings.com/learn/fssai-labelling-guidelines-imported-foods)",
+            "Importer details: Look for the importer's name and address on the pack. indiafilings",
+            "FSSAI details: Check for the importer's FSSAI licence number and logo. indiafilings",
             "Basic declarations: Confirm the veg or non-veg logo, net quantity, retail price and consumer care details where applicable.",
             "Dates: Check that manufacturing and best-before or expiry details are clear and untampered.",
             "Invoices: Buy from authorised distributors and keep proper bills.",
@@ -35594,11 +35594,11 @@ export const blogs = [
         heading: "What to Stock for Students and PG Residents",
         content: [
           { type: "bullets", items: [
-            "Quick Meals and Breakfast - Instant foods: Keep noodles, pasta, soups, poha, upma and ready-to-eat meals. See our guide on [instant and ready-to-eat foods](https://www.thebuyzaarmart.com/blog/instant-ready-to-eat-foods-grocery-store-category).",
-            "Quick Meals and Breakfast - Breakfast basics: Stock bread, eggs where suitable, milk, oats, cornflakes, peanut butter and jam. Our [breakfast aisle guide](https://www.thebuyzaarmart.com/blog/breakfast-cereals-spreads-oats-building-a-breakfast-aisle) covers the range.",
+            "Quick Meals and Breakfast - Instant foods: Keep noodles, pasta, soups, poha, upma and ready-to-eat meals. See our guide on instant and ready-to-eat foods.",
+            "Quick Meals and Breakfast - Breakfast basics: Stock bread, eggs where suitable, milk, oats, cornflakes, peanut butter and jam. Our breakfast aisle guide covers the range.",
             "Snacks and Beverages - Study-time snacks: Biscuits, namkeen, chips, roasted makhana and chana move well. Add a few healthier choices for health-conscious buyers.",
-            "Snacks and Beverages - Drinks: Offer tea, coffee, health drinks, juices and water. Read more on the [tea, coffee and health drinks category](https://www.thebuyzaarmart.com/blog/tea-coffee-health-drinks-category-steady-seller-for-grocery-stores).",
-            "Snacks and Beverages - Small treats: Place [chocolates and confectionery](https://www.thebuyzaarmart.com/blog/chocolates-confectionery-margins-and-placement-in-a-grocery-store) near the billing counter to encourage impulse purchases.",
+            "Snacks and Beverages - Drinks: Offer tea, coffee, health drinks, juices and water. Read more on the tea, coffee and health drinks category.",
+            "Snacks and Beverages - Small treats: Place chocolates and confectionery near the billing counter to encourage impulse purchases.",
             "Personal Care and Room Essentials - Daily hygiene: Stock soap, shampoo, toothpaste, razors, deodorant and sanitary pads, displayed where customers can pick them up privately and easily.",
             "Personal Care and Room Essentials - Laundry and cleaning: Keep small detergent packs, dishwash bars, scrubbers, floor cleaner and garbage bags for residents who manage their own rooms.",
             "Personal Care and Room Essentials - Utility items: Batteries, extension boards from reliable brands, mosquito repellent, buckets, hangers and notebooks solve sudden needs."
@@ -35635,7 +35635,7 @@ export const blogs = [
         content: [
           { type: "bullets", items: [
             "Right location: Look for spots on the walking route between hostels, PGs, colleges, coaching centres and bus or metro stops.",
-            "Longer evening hours: Where local rules and safety allow, stay open later. Our guide on [opening and closing hours](https://www.thebuyzaarmart.com/blog/best-opening-and-closing-hours-for-grocery-stores-in-india) can help you plan.",
+            "Longer evening hours: Where local rules and safety allow, stay open later. Our guide on opening and closing hours can help you plan.",
             "Grab-and-go zone: Keep snacks, drinks and instant foods near the entrance so hurried customers can finish shopping in minutes.",
             "Fast billing: A POS system and a ready UPI QR code reduce queues during the morning and evening rush."
           ]}
@@ -35648,7 +35648,7 @@ export const blogs = [
           { type: "bullets", items: [
             "Digital payments: Accept UPI and cards, since many young customers carry little cash and prefer to pay by phone.",
             "WhatsApp orders: Take orders by message and offer delivery to nearby hostels and PGs above a sensible minimum bill value.",
-            "Careful credit: Students may move out without notice, so set low limits or avoid udhaar. See our tips on [safe khata management](https://www.thebuyzaarmart.com/blog/udhaar-and-khata-management-in-a-grocery-store-safe-credit).",
+            "Careful credit: Students may move out without notice, so set low limits or avoid udhaar. See our tips on safe khata management.",
             "Simple rewards: A basic loyalty offer, such as a benefit after several visits, gives residents a reason to return to your counter."
           ]}
         ]
@@ -35830,7 +35830,7 @@ export const blogs = [
             "Clear aisles: Keep cartons, sacks and display stands out of walkways so people using sticks or walkers can pass.",
             "Easy doors: Choose doors that open lightly, or keep them open during business hours when weather permits.",
             "A place to sit: Keep one or two sturdy chairs with arms near the billing counter for customers who need rest.",
-            "Our [store design and renovation guide](https://www.thebuyzaarmart.com/blog/small-grocery-store-design-renovation-guide-maximum-footfall) offers more ideas for accessible layouts."
+            "Our store design and renovation guide offers more ideas for accessible layouts."
           ]}
         ]
       },
@@ -35856,7 +35856,7 @@ export const blogs = [
             "Simple language: Write signs in English and the local language, with familiar product names that are easy to understand.",
             "Bright, even light: Light shelves, the entrance and the billing counter well, while avoiding glare from shiny surfaces.",
             "Reading help: Keep a magnifying glass at the counter and train staff to read out prices and expiry dates politely.",
-            "A tidy, well-lit shop helps every visitor. See [how cleanliness and ambience drive repeat customers](https://www.thebuyzaarmart.com/blog/why-cleanliness-store-ambience-drive-repeat-customers)."
+            "A tidy, well-lit shop helps every visitor. See how cleanliness and ambience drive repeat customers."
           ]}
         ]
       },
@@ -35866,7 +35866,7 @@ export const blogs = [
         content: [
           { type: "bullets", items: [
             "Small packs: Offer smaller sizes of staples, spices and snacks for people who live alone or as a couple.",
-            "Wholesome options: Stock oats, dalia, millets and low-sugar choices. Read about [demand for millets and healthy grains](https://www.thebuyzaarmart.com/blog/millets-healthy-grains-demand-indian-grocery-stores).",
+            "Wholesome options: Stock oats, dalia, millets and low-sugar choices. Read about demand for millets and healthy grains.",
             "Easy-to-open packs: Where brands offer them, choose containers with simple lids and pouches that do not need much force.",
             "Honest advice: Show labels clearly, but leave medical and diet advice to doctors and qualified professionals."
           ]}
@@ -35894,7 +35894,7 @@ export const blogs = [
             "Cash welcome: Keep enough change available and do not push customers towards digital payments.",
             "Safe digital help: Guide UPI users if they ask, but never request or enter their PIN or OTP.",
             "Straightforward offers: A direct price reduction is easier to understand than a deal with several conditions.",
-            "Careful credit: If you allow monthly khata, record every entry openly. Our [safe credit guide](https://www.thebuyzaarmart.com/blog/udhaar-and-khata-management-in-a-grocery-store-safe-credit) explains how."
+            "Careful credit: If you allow monthly khata, record every entry openly. Our safe credit guide explains how."
           ]}
         ]
       },
@@ -35918,7 +35918,7 @@ export const blogs = [
           { type: "bullets", items: [
             "Quiet periods: Study your billing records and tell older customers when the store is usually less crowded.",
             "Morning readiness: Keep milk, bread and daily items stocked early for those who shop after a morning walk.",
-            "Timing guide: Our article on [opening and closing hours](https://www.thebuyzaarmart.com/blog/best-opening-and-closing-hours-for-grocery-stores-in-india) can help you set a suitable schedule."
+            "Timing guide: Our article on opening and closing hours can help you set a suitable schedule."
           ]}
         ]
       },
@@ -36045,7 +36045,7 @@ export const blogs = [
             "Visible freshness: Clean, well-stored vegetables, dairy and bakery items give shoppers confidence in the rest of your store.",
             "Expiry dates: Many buyers check dates before choosing, so rotate stock and place older packs in front.",
             "Clean staples: Rice, dal, spices and atta should be free from moisture, insects, dust and damaged packaging.",
-            "Loose or packaged: Some prefer to see and choose grains, while others want sealed packs. See [loose vs packaged goods](https://www.thebuyzaarmart.com/blog/loose-vs-packaged-goods-which-earns-more-in-a-grocery-store)."
+            "Loose or packaged: Some prefer to see and choose grains, while others want sealed packs. See loose vs packaged goods."
           ]}
         ]
       },
@@ -36081,7 +36081,7 @@ export const blogs = [
           { type: "bullets", items: [
             "One-stop shopping: Vegetables, staples, dairy, personal care and cleaning items together save extra trips.",
             "Nearby location: A store on the way home from work or school fits easily into a busy day.",
-            "Suitable hours: Early and late timings help those with office or family schedules. Read about [opening and closing hours](https://www.thebuyzaarmart.com/blog/best-opening-and-closing-hours-for-grocery-stores-in-india).",
+            "Suitable hours: Early and late timings help those with office or family schedules. Read about opening and closing hours.",
             "Quick billing: UPI, a reliable POS system and an extra counter at rush hour reduce waiting.",
             "Home delivery: Phone and WhatsApp orders help customers who cannot visit or carry heavy bags."
           ]}
@@ -36092,9 +36092,9 @@ export const blogs = [
         heading: "Store Experience and Layout",
         content: [
           { type: "bullets", items: [
-            "Cleanliness and light: A bright, tidy store feels more comfortable and suggests that food is handled with care. Read [why ambience brings repeat customers](https://www.thebuyzaarmart.com/blog/why-cleanliness-store-ambience-drive-repeat-customers).",
+            "Cleanliness and light: A bright, tidy store feels more comfortable and suggests that food is handled with care. Read why ambience brings repeat customers.",
             "Easy navigation: Clear category signs and wide aisles help customers shop with children, bags or a pram.",
-            "Smart placement: Keep frequent items within easy reach and related products together. Our [planogram guide](https://www.thebuyzaarmart.com/blog/planogram-101-shelf-arrangement-increases-basket-size-indian-grocery-stores) explains how.",
+            "Smart placement: Keep frequent items within easy reach and related products together. Our planogram guide explains how.",
             "Privacy: Display sanitary and personal hygiene products where they can be picked up without asking.",
             "Comfort and safety: Good lighting outside the entrance and courteous staff make evening visits easier."
           ]}
@@ -36345,7 +36345,7 @@ export const blogs = [
             "Practice first: Let new staff complete test bills, returns, discounts and loose-item sales before working alone.",
             "Limit access: Allow only authorised employees to change prices, cancel bills or give extra discounts.",
             "Plan for failure: Keep a simple manual billing method ready, and enter those sales into the system later.",
-            "For busy periods, read our guide on [handling peak hours](https://www.thebuyzaarmart.com/blog/how-to-handle-peak-hours-grocery-store-without-losing-customers). To plan your loose-goods range, see [loose vs packaged goods](https://www.thebuyzaarmart.com/blog/loose-vs-packaged-goods-which-earns-more-in-a-grocery-store)."
+            "For busy periods, read our guide on handling peak hours. To plan your loose-goods range, see loose vs packaged goods."
           ]}
         ]
       },
@@ -36492,7 +36492,7 @@ export const blogs = [
             "Dairy and wet foods: Accept clean containers where hygiene rules and your process allow safe filling.",
             "Sweets and snacks: Use food-grade boxes or liners, and never wrap food directly in newspaper.",
             "Home delivery: Pack orders in reusable crates or bags and collect them back during the next visit.",
-            "Packaging choices also affect how you sell. Compare [loose and packaged goods](https://www.thebuyzaarmart.com/blog/loose-vs-packaged-goods-which-earns-more-in-a-grocery-store) before changing your range."
+            "Packaging choices also affect how you sell. Compare loose and packaged goods before changing your range."
           ]}
         ]
       },
@@ -36544,7 +36544,7 @@ export const blogs = [
             "Buying in bulk too early: Test quality and legality first to avoid being left with unusable stock.",
             "Ignoring food safety: Recycled or printed material is not automatically suitable for direct food contact.",
             "Sudden change: Customers may feel inconvenienced if alternatives appear without notice or explanation.",
-            "A tidy packing area supports the effort too. See [how cleanliness drives repeat customers](https://www.thebuyzaarmart.com/blog/why-cleanliness-store-ambience-drive-repeat-customers)."
+            "A tidy packing area supports the effort too. See how cleanliness drives repeat customers."
           ]}
         ]
       },
@@ -36656,7 +36656,7 @@ export const blogs = [
         heading: "Before Opening: Set the Foundation",
         content: [
           { type: "bullets", items: [
-            "Licences: Arrange the registrations your store needs and display required details clearly. See our [FSSAI, GST and MSME licence guide](https://www.thebuyzaarmart.com/blog/fssai-gst-msme-licenses-required-open-grocery-store-india).",
+            "Licences: Arrange the registrations your store needs and display required details clearly. See our FSSAI, GST and MSME licence guide.",
             "Know the neighbourhood: Visit nearby markets, note common brands and ask residents what they find hard to buy.",
             "Accurate billing: Load prices into your software and check weighing scales and scanners before the first sale.",
             "Staff preparation: Teach employees how to greet, bill, handle complaints and answer when they do not know something.",
@@ -36673,7 +36673,7 @@ export const blogs = [
             "Keep Your Basic Promises - Fixed timings: Open and close as announced, so customers never arrive to find a shut door unexpectedly.",
             "Keep Your Basic Promises - Honest prices: Never charge above MRP, and make sure the shelf price matches the final bill.",
             "Keep Your Basic Promises - Fresh products: Check expiry dates, remove damaged packs and place older stock at the front.",
-            "Keep Your Basic Promises - Clean store: Keep floors, shelves and counters tidy. Read [how ambience drives repeat visits](https://www.thebuyzaarmart.com/blog/why-cleanliness-store-ambience-drive-repeat-customers).",
+            "Keep Your Basic Promises - Clean store: Keep floors, shelves and counters tidy. Read how ambience drives repeat visits.",
             "Start Real Conversations - Warm greeting: Welcome each visitor politely without pushing them to buy more than they need.",
             "Start Real Conversations - Request book: Write down missing products and tell customers honestly whether you can arrange them.",
             "Start Real Conversations - Modest launch offers: Choose simple benefits you can afford, with clear dates and conditions."
@@ -36689,7 +36689,7 @@ export const blogs = [
             "Act on requests: Add products that several customers ask for and inform them when the items arrive.",
             "Fix repeat problems: Look for patterns in complaints, such as long queues, stock gaps or late deliveries.",
             "Improve shopping: Move common items to convenient places and make category signs and price tags easier to read.",
-            "Local sourcing: Consider dependable nearby suppliers for suitable products. Learn [why local sourcing matters](https://www.thebuyzaarmart.com/blog/why-local-sourcing-matters-neighborhood-grocery-store).",
+            "Local sourcing: Consider dependable nearby suppliers for suitable products. Learn why local sourcing matters.",
             "Ask directly: Invite regular shoppers to name one thing you should continue and one thing you should change."
           ]}
         ]
@@ -36703,7 +36703,7 @@ export const blogs = [
             "Personal service: Remember regular preferences, while respecting customers who want to shop quickly and quietly.",
             "Phone and home delivery: Offer it to nearby homes only when your team can meet the promised time.",
             "Permission-based messages: Share useful offers and new arrivals only with people who agree to receive them.",
-            "Careful credit: Do not offer udhaar merely to win customers. Follow clear limits from our [safe khata guide](https://www.thebuyzaarmart.com/blog/udhaar-and-khata-management-in-a-grocery-store-safe-credit).",
+            "Careful credit: Do not offer udhaar merely to win customers. Follow clear limits from our safe khata guide.",
             "Plan ahead: Prepare for upcoming festivals and seasons using your early sales and customer requests."
           ]}
         ]

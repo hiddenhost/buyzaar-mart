@@ -38,7 +38,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/mathura",
+    canonical: "https://www.thebuyzaarmart.com/mathura",
   },
 
 
@@ -46,7 +46,7 @@ export const metadata = {
     title: "Franchise in Mathura | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Mathura, Vrindavan or Kosi Kalan from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/mathura",
+    url: "https://www.thebuyzaarmart.com/mathura",
     siteName: "The Buyzaar Mart",
     images: [
       {

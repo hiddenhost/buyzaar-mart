@@ -33,14 +33,14 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/amroha",
+    canonical: "https://www.thebuyzaarmart.com/amroha",
   },
 
   openGraph: {
     title: "Franchise in Amroha | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Amroha from ₹15.25L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
-    url: "https://www.thebuyzaarmart.com/cities/amroha",
+    url: "https://www.thebuyzaarmart.com/amroha",
     siteName: "The Buyzaar Mart",
     images: [
       {

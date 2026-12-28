@@ -32,13 +32,13 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/ghaziabad",
+    canonical: "https://www.thebuyzaarmart.com/ghaziabad",
   },
   openGraph: {
     title: "Franchise in Ghaziabad | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Indirapuram, Vaishali or Vasundhara from ₹14.7L. Earn up to ₹30L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/ghaziabad",
+    url: "https://www.thebuyzaarmart.com/ghaziabad",
     siteName: "The Buyzaar Mart",
     images: [
       {

@@ -38,7 +38,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/moradabad",
+    canonical: "https://www.thebuyzaarmart.com/moradabad",
   },
 
 
@@ -46,7 +46,7 @@ export const metadata = {
     title: "Franchise in Moradabad | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Moradabad, Ramganga Vihar or Civil Lines from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/moradabad",
+    url: "https://www.thebuyzaarmart.com/moradabad",
     siteName: "The Buyzaar Mart",
     images: [
       {

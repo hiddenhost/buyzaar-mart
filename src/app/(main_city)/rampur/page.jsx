@@ -38,7 +38,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/rampur",
+    canonical: "https://www.thebuyzaarmart.com/rampur",
   },
 
 
@@ -46,7 +46,7 @@ export const metadata = {
     title: "Franchise in Rampur | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Rampur, Civil Lines or Shahbad Gate from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/rampur",
+    url: "https://www.thebuyzaarmart.com/rampur",
     siteName: "The Buyzaar Mart",
     images: [
       {

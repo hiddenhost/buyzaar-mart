@@ -33,14 +33,14 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/agra",
+    canonical: "https://www.thebuyzaarmart.com/agra",
   },
 
   openGraph: {
     title: "Franchise in Agra | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Agra from ₹15.25L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
-    url: "https://www.thebuyzaarmart.com/cities/agra",
+    url: "https://www.thebuyzaarmart.com/agra",
     siteName: "The Buyzaar Mart",
     images: [
       {

@@ -33,14 +33,14 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/bareilly",
+    canonical: "https://www.thebuyzaarmart.com/bareilly",
   },
 
   openGraph: {
     title: "Franchise in Bareilly | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Bareilly from ₹15.25L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
-    url: "https://www.thebuyzaarmart.com/cities/bareilly",
+    url: "https://www.thebuyzaarmart.com/bareilly",
     siteName: "The Buyzaar Mart",
     images: [
       {

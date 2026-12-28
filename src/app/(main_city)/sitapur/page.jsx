@@ -38,7 +38,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/sitapur",
+    canonical: "https://www.thebuyzaarmart.com/sitapur",
   },
 
 
@@ -46,7 +46,7 @@ export const metadata = {
     title: "Franchise in Sitapur | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Sitapur, Khairabad or Biswan from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/sitapur",
+    url: "https://www.thebuyzaarmart.com/sitapur",
     siteName: "The Buyzaar Mart",
     images: [
       {

@@ -38,7 +38,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/sambhal",
+    canonical: "https://www.thebuyzaarmart.com/sambhal",
   },
 
 
@@ -46,7 +46,7 @@ export const metadata = {
     title: "Franchise in Sambhal | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Sambhal, Chandausi or Gunnaur from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/sambhal",
+    url: "https://www.thebuyzaarmart.com/sambhal",
     siteName: "The Buyzaar Mart",
     images: [
       {

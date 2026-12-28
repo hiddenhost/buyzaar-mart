@@ -33,14 +33,14 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/aligarh",
+    canonical: "https://www.thebuyzaarmart.com/aligarh",
   },
 
   openGraph: {
     title: "Franchise in Aligarh | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Aligarh from ₹15.25L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
-    url: "https://www.thebuyzaarmart.com/cities/aligarh",
+    url: "https://www.thebuyzaarmart.com/aligarh",
     siteName: "The Buyzaar Mart",
     images: [
       {

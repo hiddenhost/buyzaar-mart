@@ -38,7 +38,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/hapur",
+    canonical: "https://www.thebuyzaarmart.com/hapur",
   },
 
 
@@ -46,7 +46,7 @@ export const metadata = {
     title: "Franchise in Hapur | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Hapur, Pilkhuwa or Garhmukteshwar from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/hapur",
+    url: "https://www.thebuyzaarmart.com/hapur",
     siteName: "The Buyzaar Mart",
     images: [
       {

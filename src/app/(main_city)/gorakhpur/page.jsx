@@ -40,7 +40,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/bulandshahr",
+    canonical: "https://www.thebuyzaarmart.com/bulandshahr",
   },
 
 
@@ -48,7 +48,7 @@ export const metadata = {
     title: "Franchise in Bulandshahr | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Bulandshahr, Khurja or Sikandrabad from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/bulandshahr",
+    url: "https://www.thebuyzaarmart.com/bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
       {

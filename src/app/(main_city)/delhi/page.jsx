@@ -35,14 +35,14 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.thebuyzaarmart.com/cities/delhi",
+    canonical: "https://www.thebuyzaarmart.com/delhi",
   },
 
   openGraph: {
     title: "Franchise in Delhi | Buyzaar Mart Supermarket",
     description:
       "Start a supermarket business in Dwarka, Rohini or Janakpuri from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
-    url: "https://www.thebuyzaarmart.com/cities/delhi",
+    url: "https://www.thebuyzaarmart.com/delhi",
     siteName: "The Buyzaar Mart",
     images: [
       {

@@ -67,7 +67,7 @@ const faqSchema = {
       name: "What is the investment range for the Super Mart franchise format in Bareilly?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Super Mart format for 1001 to 3000 square feet generally requires an investment of approximately ₹25 Lakh to ₹45 Lakh, depending on area, location, and fit-out scale.",
+        text: "The Super Mart format for 1,001 to 3,000 square feet requires an investment of ₹27 lakh to ₹76 lakh, depending on area, location, and fit-out scale.",
       },
     },
     {
@@ -75,7 +75,7 @@ const faqSchema = {
       name: "What is the Hyper Mart investment range and who is it best suited for in Bareilly?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Hyper Mart format for 3001 to 8000 square feet generally requires an investment of approximately ₹60 Lakh to ₹1.2 Crore and is best suited for investors with larger commercial spaces and higher capital capacity.",
+        text: "The Hyper Mart format for 3,001 to 8,000 square feet requires an investment of ₹77 lakh to ₹2 crore and is best suited for investors with larger commercial spaces and higher capital capacity.",
       },
     },
     {
@@ -293,7 +293,7 @@ const Content = () => {
             </p>
             <p>
               <span className="font-semibold">Investment:</span> Approximately
-              18.5 Lakh to ₹25 Lakh
+              ₹18.5 lakh to ₹26 lakh
 
             </p>
             <p>
@@ -334,7 +334,7 @@ const Content = () => {
             </p>
             <p>
               <span className="font-semibold">Investment:</span> Approximately
-              ₹25 Lakh to ₹45 Lakh or more
+              ₹27 lakh to ₹76 lakh
             </p>
             <p>
               <span className="font-semibold">Best For:</span> Main roads, busy
@@ -373,7 +373,7 @@ const Content = () => {
             </p>
             <p>
               <span className="font-semibold">Investment:</span> Approximately
-              ₹60 Lakh to ₹1.2 Crore
+              ₹77 lakh to ₹2 crore
             </p>
             <p>
               <span className="font-semibold">Best For:</span> Residential
@@ -435,7 +435,7 @@ const Content = () => {
                       600–1,000 sq ft
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹15L – ₹25L
+                      ₹18.5L – ₹26L
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       Residential colony
@@ -452,7 +452,7 @@ const Content = () => {
                       1,001–3,000 sq ft
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹25L – ₹45L
+                      ₹27L – ₹76L
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       Main roads, markets
@@ -469,7 +469,7 @@ const Content = () => {
                       3,001–8,000 sq ft
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹60L – ₹1.2Cr
+                      ₹77L – ₹2Cr
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       Townships, large zones
@@ -599,7 +599,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The Super Mart format for 1,001 to 3,000 sq ft generally
-                  requires an investment of approximately ₹25 Lakh to ₹45 Lakh,
+                  requires an investment of ₹27 lakh to ₹76 lakh,
                   covering franchise fee, security deposit, interior setup,
                   technology, and opening stock.
                 </p>
@@ -612,7 +612,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The Hyper Mart format for 3,001 to 8,000 sq ft generally
-                  requires an investment of approximately ₹60 Lakh to ₹1.2
+                  requires an investment of ₹77 lakh to ₹2 crore
                   Crore. It is best suited for investors with large commercial
                   spaces and the ambition to build a flagship neighbourhood
                   supermarket.

@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Best Mart Franchise in Rampur | Mini, Super & Hyper Mart",
   description:
-    "Looking for the best mart franchise in Rampur? Compare Mini, Super and Hyper Mart formats, the ₹15-20 lakh Mini Mart investment, margins and how to apply.",
+    "Looking for the best mart franchise in Rampur? Compare Mini, Super and Hyper Mart formats, the ₹18.5–26 lakhakh Mini Mart investment, margins and how to apply.",
   keywords: [
     "best mart franchise in Rampur",
     "mart franchise in Rampur",
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Best Mart Franchise in Rampur | Mini, Super & Hyper Mart",
     description:
-      "Looking for the best mart franchise in Rampur? Compare Mini, Super and Hyper Mart formats, the ₹15-20 lakh Mini Mart investment, margins and how to apply.",
+      "Looking for the best mart franchise in Rampur? Compare Mini, Super and Hyper Mart formats, the ₹18.5–26 lakhakh Mini Mart investment, margins and how to apply.",
     url: "https://www.thebuyzaarmart.com/rampur/best-mart-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Best Mart Franchise in Rampur | Mini, Super & Hyper Mart",
     description:
-      "Looking for the best mart franchise in Rampur? Compare Mini, Super and Hyper Mart formats, the ₹15-20 lakh Mini Mart investment, margins and how to apply.",
+      "Looking for the best mart franchise in Rampur? Compare Mini, Super and Hyper Mart formats, the ₹18.5–26 lakhakh Mini Mart investment, margins and how to apply.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

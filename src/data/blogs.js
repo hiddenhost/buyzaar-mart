@@ -1186,16 +1186,16 @@ export const blogs = [
               caption: "Buyzaar Mart Store Format Comparison",
               headers: ["Store Format", "Space", "Total Investment", "Staff Required"],
               rows: [
-                ["Mini Mart", "600–1000 sq ft", "₹18,50,000", "2–3 members"],
-                ["Super Mart", "1001–3000 sq ft", "₹25,56,640", "4–6 members"],
-                ["Hyper Mart", "3001–8000 sq ft", "₹75,69,874", "8–12 members"]
+                ["Mini Mart", "600–1,000 sq ft", "₹18.5–26 lakh", "2–3 members"],
+                ["Super Mart", "1,001–3,000 sq ft", "₹27–76 lakh", "4–6 members"],
+                ["Hyper Mart", "3,001–8,000 sq ft", "₹77 lakh–₹2 crore", "8–12 members"]
               ]
             }
           ]
         },
 
         {
-          heading: "Mini Mart (600–1000 sq ft) — Total Investment: ₹18,50,000",
+          heading: "Mini Mart (600–1,000 sq ft) — Total Investment: ₹18.5–26 lakh",
           content: [
             { type: "paragraph", text: "The Mini Mart format is a compact grocery store designed for residential areas and high-density colonies. It focuses on daily essentials and fast-moving products." },
             { type: "subheading", text: "Why Choose Mini Mart?" },
@@ -1207,7 +1207,7 @@ export const blogs = [
         },
 
         {
-          heading: "Super Mart (1001–3000 sq ft) — Total Investment: ₹ 71,40,887",
+          heading: "Super Mart (1,001–3,000 sq ft) — Total Investment: ₹27–76 lakh",
           content: [
             { type: "paragraph", text: "The Super Mart format is a mid-sized supermarket offering a wider product range across multiple categories." },
             { type: "subheading", text: "Why Choose Super Mart?" },
@@ -1220,7 +1220,7 @@ export const blogs = [
         },
 
         {
-          heading: "Hyper Mart (3001–8000 sq ft) — Total Investment: ₹75,69,874",
+          heading: "Hyper Mart (3,001–8,000 sq ft) — Total Investment: ₹77 lakh–₹2 crore",
           content: [
             { type: "paragraph", text: "The Hyper Mart format is a large-scale supermarket designed to offer a premium shopping experience with a wide product range." },
             { type: "subheading", text: "Why Choose Hyper Mart?" },
@@ -2091,11 +2091,11 @@ export const blogs = [
         },
 
         {
-          heading: "What Kind of Supermarket Format Can You Launch Under ₹25 Lakhs?",
+          heading: "What Kind of Supermarket Format Can You Launch Around ₹25 Lakhs?",
           content: [
-            { type: "paragraph", text: "The format of the store you can launch at this budget depends directly on the brand you partner with. Here is a realistic picture of the store sizes and models accessible within ₹25 lakhs." },
+            { type: "paragraph", text: "The format of the store you can launch at this budget depends directly on the brand you partner with. Here is a realistic picture of the store sizes and models available around ₹25 lakhs." },
             { type: "subheading", text: "Compact Neighborhood Store / Mini Mart Format" },
-            { type: "paragraph", text: "This is the most accessible entry point in the franchise retail category and is entirely viable under ₹25 lakhs with the right brand partner. A compact Mini Mart format focuses on the highest-turnover daily essential categories — grocery, packaged food, beverages, household essentials, and personal care — stocked efficiently within a small but well-organized store space. The lower investment does not mean a lower-quality experience — it means a leaner, smarter store built for your specific community." },
+            { type: "paragraph", text: "This is the most accessible entry point in the franchise retail category. Buyzaar Mart Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, so a ₹25 lakh budget can suit some store plans depending on location and setup. The format focuses on the highest-turnover daily essential categories — grocery, packaged food, beverages, household essentials, and personal care — stocked efficiently within a well-organized store space." },
             { type: "subheading", text: "Mid-Format Store with Strategic Product Curation" },
             { type: "paragraph", text: "Depending on your city tier, location, and the specific brand partner, some mid-format stores are also accessible at or slightly above the ₹25 lakh mark when infrastructure costs are managed well. In tier-2 and tier-3 cities where real estate and labor costs are lower than metros, your budget stretches significantly further." },
 
@@ -2118,9 +2118,9 @@ export const blogs = [
         },
 
         {
-          heading: "Why Buyzaar Mart Is One of the Strongest Choices Under ₹25 Lakhs",
+          heading: "Why Buyzaar Mart Is One of the Strongest Choices Around ₹25 Lakhs",
           content: [
-            { type: "paragraph", text: "Among the retail franchise options available in India at this investment level in 2026, Buyzaar Mart has built a franchise model that is particularly well-suited for entrepreneurs working within the ₹25 lakh range." },
+            { type: "paragraph", text: "Among the retail franchise options available in India at this investment level in 2026, Buyzaar Mart has built a franchise model that is particularly well-suited for entrepreneurs working within the ₹18.5 lakh to ₹26 lakh Mini Mart range." },
             { type: "subheading", text: "1. A Format Designed for Real Budgets" },
             { type: "paragraph", text: "Buyzaar Mart's Mini Mart format is purpose-built for entrepreneurs who want to start a genuine neighborhood retail business without overextending their finances. The format is designed to launch efficiently — with a focused product range targeting the highest-frequency daily essential categories, standardized store design that keeps setup costs predictable, and a technology backbone (POS billing system) that is included as part of the franchise setup. This is not a stripped-down version of a bigger concept — it is a model that has been engineered for the specific economics of compact neighborhood retail in India." },
             { type: "subheading", text: "2. The Inventory Assurance Policy Changes the Risk Equation" },
@@ -2163,7 +2163,7 @@ export const blogs = [
           content: [
             { type: "paragraph", text: "In 2026, ₹25 lakhs is not a limitation — it is a launchpad, provided you invest it with a brand and franchise model that genuinely works for your budget. The Indian retail market has never been more ready for well-run neighborhood grocery stores. The demand is there, the customer base is there, and the technology and supply chain infrastructure to support a modern franchise store have never been more accessible." },
             { type: "paragraph", text: "What separates successful budget franchise owners from those who struggle is not the size of their initial investment — it is the quality of the brand partner they choose. A franchisor that provides real operational support, absorbs inventory risk, drives local marketing, and gives you a tested business model from day one is worth infinitely more than a franchise that offers a bigger store blueprint but leaves you to figure out the rest alone." },
-            { type: "paragraph", text: "Buyzaar Mart's franchise model — with its community-focused brand identity, hassle-free inventory assurance policy, hyper-local marketing support, and end-to-end operational backing — makes it one of the most compelling choices for entrepreneurs entering retail with a budget under ₹25 lakhs in 2026. Your neighborhood store is waiting to be built. Start the conversation today." }
+            { type: "paragraph", text: "Buyzaar Mart's franchise model — with its community-focused brand identity, hassle-free inventory assurance policy, hyper-local marketing support, and end-to-end operational backing — makes it one of the most compelling choices for entrepreneurs entering retail with a budget near ₹25 lakhs in 2026. Your neighborhood store is waiting to be built. Start the conversation today." }
           ]
         },
 
@@ -2180,7 +2180,7 @@ export const blogs = [
     },
 
     faqs: [
-      { question: "Is ₹25 lakhs enough to open a supermarket franchise in India in 2026?", answer: "Yes, ₹25 lakhs is a viable budget for launching a compact neighborhood grocery franchise in India — particularly in tier-2 and tier-3 cities where real estate and setup costs are lower. Brands like Buyzaar Mart have designed Mini Mart formats specifically to work within this investment range." },
+      { question: "Is ₹25 lakhs enough to open a supermarket franchise in India in 2026?", answer: "₹25 lakhs can suit some compact neighborhood grocery franchise plans, depending on location and setup costs. Buyzaar Mart Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, so confirm the exact total for your store size and location." },
       { question: "What is the minimum investment required for a Buyzaar Mart franchise?", answer: "For precise investment details tailored to your specific location and store size, it is best to contact the Buyzaar Mart franchise team directly at thebuyzaarmart.com. Investment requirements vary based on city, space size, and format chosen." },
       { question: "Does a low-investment franchise mean lower quality or smaller returns?", answer: "Not necessarily. A compact Mini Mart format with strong brand backing, full operational support, and a great location can outperform a larger but poorly supported store. Investment size and profitability are not directly correlated — execution and brand quality matter far more." },
       { question: "What is the break-even timeline for a grocery franchise under ₹25 lakhs?", answer: "Break-even timelines vary based on location, footfall, and cost structure. A well-located compact neighborhood franchise with low fixed costs can realistically achieve break-even within 6 to 12 months of launch." },
@@ -3027,7 +3027,7 @@ export const blogs = [
             { "type": "subheading", "text": "Hyper-Local Marketing" },
             { "type": "paragraph", "text": "Tailored campaigns drive footfall — not generic national ads." },
             { "type": "subheading", "text": "Three Store Formats" },
-            { "type": "paragraph", "text": "Mini Mart (₹12-18L), Super Mart (₹20-25L), Hyper Mart (₹25-30L) fit every budget/market." }
+            { "type": "paragraph", "text": "Mini Mart (₹18.5–26 lakh), Super Mart (₹27–76 lakh), and Hyper Mart (₹77 lakh–₹2 crore) serve different store sizes and investment capacities." }
           ]
         },
 
@@ -3042,7 +3042,7 @@ export const blogs = [
         {
           "heading": "Final Verdict: Yes, Grocery Franchises Are Profitable in 2026",
           "content": [
-            { "type": "paragraph", "text": "<strong>Investment:</strong> ₹12-30 lakhs<br><strong>Net margin:</strong> 8-15%<br><strong>Break-even:</strong> 18-28 months<br><strong>Stabilized profit:</strong> ₹80k-1.8 lakhs monthly<br><strong>ROI:</strong> 15-22% annualized" },
+            { "type": "paragraph", "text": "<strong>Buyzaar Mart investment:</strong> Mini Mart ₹18.5–26 lakh, Super Mart ₹27–76 lakh, or Hyper Mart ₹77 lakh–₹2 crore<br><strong>Net margin:</strong> 8-15%<br><strong>Break-even:</strong> 18-28 months<br><strong>Stabilized profit:</strong> ₹80k-1.8 lakhs monthly<br><strong>ROI:</strong> 15-22% annualized" },
             { "type": "paragraph", "text": "Not get-rich-quick. Get-rich-steadily on daily essentials demand. Right partner + location = generational business." }
           ]
         },
@@ -3062,7 +3062,7 @@ export const blogs = [
     "faqs": [
       { "question": "Is grocery franchise profitable in India 2026?", "answer": "Yes. 15-22% ROI with 18-28 month breakeven for well-run Tier 2/3 neighborhood stores." },
       { "question": "What’s average grocery franchise profit margin?", "answer": "8-15% net margins after stabilization. Gross margins 12-25% typical." },
-      { "question": "How much investment for Buyzaar Mart?", "answer": "Mini Mart: ₹12-18L, Super Mart: ₹20-25L, Hyper Mart: ₹25-30L based on location." },
+      { "question": "How much investment for Buyzaar Mart?", "answer": "Mini Mart: ₹18.5–26 lakh, Super Mart: ₹27–76 lakh, and Hyper Mart: ₹77 lakh–₹2 crore, depending on store size and location." },
       { "question": "Tier 2/3 vs metro franchise profitability?", "answer": "Tier 2/3 better: 30-40% lower rentals, less competition, stronger loyalty = faster ROI." },
       { "question": "Do I need retail experience?", "answer": "No. Buyzaar Mart provides complete training, POS systems, inventory management." },
       { "question": "What’s expired goods policy?", "answer": "Buyzaar Mart buys back expired/damaged goods — protects 3-5% monthly revenue." },
@@ -3080,13 +3080,13 @@ export const blogs = [
         "type": "article",
         "url": "https://www.thebuyzaarmart.com/blog/is-grocery-franchise-profitable-india-2026-numbers",
         "title": "Is Grocery Franchise Profitable in India? 2026 Real Numbers & ROI",
-        "description": "Investment ₹12-30L, 8-15% margins, 18-28 month breakeven. Why Tier 2/3 grocery franchises deliver 15-22% returns.",
+        "description": "Buyzaar Mart investment ranges from ₹18.5 lakh to ₹2 crore by store format. Explore margins, break-even timing, and Tier 2/3 grocery franchise profitability.",
         "images": [{ "url": "https://res.cloudinary.com/dt8wjpf9e/image/upload/q_auto/f_auto/v1776322553/IstheGroceryFranchiseBusinessProfitableinIndiaRealNumbersfor202_e1zpwj.jpg", "width": 1200, "height": 630, "alt": "Grocery Franchise Profitable India 2026 ROI Numbers" }]
       },
       "twitter": {
         "card": "summary_large_image",
         "title": "Grocery Franchise India 2026: Real ROI Numbers",
-        "description": "₹12-30L investment, 15-22% ROI, 18-28 month breakeven. Tier 2/3 grocery franchise profitability revealed.",
+        "description": "Buyzaar Mart investment ranges from ₹18.5 lakh to ₹2 crore by store format. Learn about ROI, break-even timing, and Tier 2/3 grocery franchise profitability.",
         "images": ["https://res.cloudinary.com/dt8wjpf9e/image/upload/q_auto/f_auto/v1776322553/IstheGroceryFranchiseBusinessProfitableinIndiaRealNumbersfor202_e1zpwj.jpg"]
       },
       "icons": { "icon": "/favicon.ico" }
@@ -5192,7 +5192,7 @@ export const blogs = [
           "content": [
             {
               "type": "paragraph",
-              "text": "Entry Investment: Quick Commerce ₹20L–₹60L vs Grocery Franchise from ₹15L. Revenue Control: Platform-controlled vs Owner-controlled. Gross Margins: Thin and platform-dependent vs 10–20% directly owned. Geographic Flexibility: Metro-only, unproven in Tier-2 and Tier-3 vs Works across all city tiers. Profitability Timeline: Uncertain even at platform level vs 18–24 months on proven model. Risk Type: Platform-dependent and external vs Operational and owner-managed. Long-Term Value Built: Contractor relationship vs Owned business asset. Customer Relationship: None — platform owns it vs Direct, loyal, community-based."
+              "text": "Entry Investment: Quick Commerce ₹20L–₹60L vs Grocery Franchise from ₹18.5L. Revenue Control: Platform-controlled vs Owner-controlled. Gross Margins: Thin and platform-dependent vs 10–20% directly owned. Geographic Flexibility: Metro-only, unproven in Tier-2 and Tier-3 vs Works across all city tiers. Profitability Timeline: Uncertain even at platform level vs 18–24 months on proven model. Risk Type: Platform-dependent and external vs Operational and owner-managed. Long-Term Value Built: Contractor relationship vs Owned business asset. Customer Relationship: None — platform owns it vs Direct, loyal, community-based."
             }
           ]
         },
@@ -5645,7 +5645,7 @@ export const blogs = [
             },
             {
               "type": "paragraph",
-              "text": "Rental Reality: Ground-floor commercial spaces in Uttam Nagar colony lanes and main market areas are available in the ₹25,000 to ₹55,000 per month range for 500 to 700 sq. ft. — making it one of the most cost-accessible areas in the entire Delhi NCR list. Budget Fit: a complete Mini Mart setup here is achievable well within ₹25 lakh. Best sub-zones: Uttam Nagar East and West metro station areas, Nawada, Bindapur, and Kakrola colony — all densely populated with consistent daily grocery demand and limited organised competition."
+              "text": "Rental Reality: Ground-floor commercial spaces in Uttam Nagar colony lanes and main market areas are available in the ₹25,000 to ₹55,000 per month range for 500 to 700 sq. ft. — making it one of the most cost-accessible areas in the entire Delhi NCR list. Budget Fit: Buyzaar Mart Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh; confirm the total based on location and fit-out. Best sub-zones: Uttam Nagar East and West metro station areas, Nawada, Bindapur, and Kakrola colony — all densely populated with consistent daily grocery demand and limited organised competition."
             }
           ]
         },
@@ -5697,7 +5697,7 @@ export const blogs = [
             },
             {
               "type": "paragraph",
-              "text": "Rental Reality: Faridabad's commercial rental market is among the most accessible in the NCR region. Residential colony commercial spaces suitable for a Mini Mart format are available in the ₹20,000 to ₹50,000 per month range for 600 to 800 sq. ft. — the lowest rental cost in this guide. Budget Fit: with Faridabad's low rental costs, a complete Buyzaar Mart Mini Mart can be assembled for ₹20 to ₹25 lakh, leaving significant budget buffer compared to the ₹30 lakh ceiling. Best sub-zones: Sector 15, 16, 17, 19, 21, and the NIT area — all with high residential density, established middle-class communities, and very limited organised grocery retail competition."
+              "text": "Rental Reality: Faridabad's commercial rental market is among the most accessible in the NCR region. Residential colony commercial spaces suitable for a Mini Mart format are available in the ₹20,000 to ₹50,000 per month range for 600 to 800 sq. ft. — the lowest rental cost in this guide. Budget Fit: Buyzaar Mart Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh; the exact total depends on location and fit-out. Best sub-zones: Sector 15, 16, 17, 19, 21, and the NIT area — all with high residential density, established middle-class communities, and very limited organised grocery retail competition."
             }
           ]
         },
@@ -5723,7 +5723,7 @@ export const blogs = [
             },
             {
               "type": "paragraph",
-              "text": "Noida Extension and Sectors 50–62 (Noida): Rental range ₹25,000–₹55,000/month, total budget fit ₹20–₹27 lakh. Best for new apartment belt, aspirational young families, and very limited organised grocery competition. Indirapuram and Vaishali (Ghaziabad NCR): Rental range ₹35,000–₹75,000/month, total budget fit ₹23–₹29 lakh. Best for premium residential character, high income consumers, and strong brand receptivity. Faridabad (Haryana NCR): Rental range ₹20,000–₹50,000/month, total budget fit ₹18–₹25 lakh. Best for lowest rental costs in the guide, large industrial population, and high organised retail gap. Shalimar Bagh and Ashok Vihar (North Delhi): Rental range ₹35,000–₹70,000/month, total budget fit ₹22–₹28 lakh. Best for affluent established residential community, higher basket values, and moderate competition."
+              "text": "Noida Extension and Sectors 50–62 (Noida): Rental range ₹25,000–₹55,000/month. Buyzaar Mart Mini Mart investment is ₹18.5–26 lakh. Best for new apartment belt, aspirational young families, and very limited organised grocery competition. Indirapuram and Vaishali (Ghaziabad NCR): Rental range ₹35,000–₹75,000/month. Buyzaar Mart Mini Mart investment is ₹18.5–26 lakh. Best for premium residential character, high income consumers, and strong brand receptivity. Faridabad (Haryana NCR): Rental range ₹20,000–₹50,000/month. Buyzaar Mart Mini Mart investment is ₹18.5–26 lakh. Best for lowest rental costs in the guide, large industrial population, and high organised retail gap. Shalimar Bagh and Ashok Vihar (North Delhi): Rental range ₹35,000–₹70,000/month. Buyzaar Mart Mini Mart investment is ₹18.5–26 lakh. Best for affluent established residential community, higher basket values, and moderate competition."
             }
           ]
         },
@@ -5792,7 +5792,7 @@ export const blogs = [
       },
       {
         "question": "Which Delhi NCR area offers the lowest rental costs for a grocery franchise?",
-        "answer": "Faridabad offers the lowest rental costs in this guide — commercial spaces suitable for a Mini Mart are available in the ₹20,000 to ₹50,000 per month range, making a complete franchise setup achievable for ₹18 to ₹25 lakh. Uttam Nagar in West Delhi is the second most affordable, with spaces available from ₹25,000 per month. Both areas also have high residential density and significant organised retail gaps — making them strong value-for-investment locations."
+        "answer": "Faridabad offers the lowest rental costs in this guide — commercial spaces suitable for a Mini Mart are available in the ₹20,000 to ₹50,000 per month range. Buyzaar Mart Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, with the exact total depending on the store location and fit-out. Uttam Nagar in West Delhi is the second most affordable, with spaces available from ₹25,000 per month. Both areas also have high residential density and significant organised retail gaps — making them strong value-for-investment locations."
       },
       {
         "question": "Is Noida Extension a good location for a grocery franchise in 2026?",
@@ -19109,7 +19109,7 @@ export const blogs = [
           content: [
             {
               type: "bullets", items: [
-                "A Mini Mart format (600–1000 sq. ft., roughly ₹15–23 lakh investment) fits well in emerging corridors like Sikandra, Shamshabad Road, and Shastripuram, where the customer base is still expanding.",
+                "A Mini Mart format (600–1,000 sq. ft., roughly ₹18.5–26 lakh investment) fits well in emerging corridors like Sikandra, Shamshabad Road, and Shastripuram, where the customer base is still expanding.",
                 "A Super Mart format, at the higher end of a ₹30 lakh budget, is better suited to established, high-footfall zones like Kamla Nagar or Civil Lines, where the extra investment is justified by immediate customer volume.",
                 "Investors should also budget separately for inventory stocking and working capital beyond the base franchise investment to ensure smooth store operations in the first few months."
               ]
@@ -19332,7 +19332,7 @@ export const blogs = [
           content: [
             {
               type: "bullets", items: [
-                "A Mini Mart format (600–1000 sq. ft., roughly ₹15–23 lakh investment) is well suited to emerging pockets like Ganga Nagar and parts of Meerut Bypass, where the customer base is still expanding.",
+                "A Mini Mart format (600–1,000 sq. ft., roughly ₹18.5–26 lakh investment) is well suited to emerging pockets like Ganga Nagar and parts of Meerut Bypass, where the customer base is still expanding.",
                 "A Super Mart format fits established, higher-footfall localities like Shastri Nagar and Shatabdi Nagar, where the added investment is justified by a denser, higher-spending resident base.",
                 "Investors should budget separately for opening inventory and working capital in addition to the base franchise investment to ensure smooth operations through the initial ramp-up period."
               ]
@@ -19741,9 +19741,9 @@ export const blogs = [
             {
               type: "bullets", items: [
                 "The Buyzaar Mart offers flexible formats suited to different investment capacities, making it accessible for a wide range of investors in both Bareilly and Moradabad:",
-                "Mini Mart: 600–1000 sq. ft. area, investment starting around ₹15–23 lakh, ideal for residential colony locations and emerging neighborhoods",
-                "Super Mart: 1000–3000 sq. ft. area, higher investment bracket, suited for busy commercial roads and high-footfall market areas",
-                "Hyper Mart: 3000+ sq. ft. format, designed for prime commercial locations with strong catchment across the wider city",
+                "Mini Mart: 600–1,000 sq. ft. area, investment of ₹18.5–26 lakh, ideal for residential colony locations and emerging neighborhoods",
+                "Super Mart: 1,001?3,000 sq. ft. area, higher investment bracket, suited for busy commercial roads and high-footfall market areas",
+                "Hyper Mart: 3,001?8,000 sq. ft. format, designed for prime commercial locations with strong catchment across the wider city",
                 "Store format selection can be matched to specific micro-markets within Bareilly and Moradabad based on local footfall, competition, and residential density",
                 "Lower commercial rental rates in both cities compared to metro markets mean a faster path to break-even and stronger long-term margins"
               ]
@@ -19973,9 +19973,9 @@ export const blogs = [
           content: [
             {
               type: "bullets", items: [
-                "Mini Mart: 600–1000 sq. ft., investment starting around ₹15–23 lakh — well-suited to Dehradun's growing residential colonies and outer-belt localities",
-                "Super Mart: 1000–3000 sq. ft., mid-tier investment — ideal for busy commercial roads like Rajpur Road or Chakrata Road with strong daily footfall",
-                "Hyper Mart: 3000+ sq. ft., higher investment — designed for prime, high-catchment commercial zones capable of serving a wider city radius",
+                "Mini Mart: 600–1,000 sq. ft., investment of ₹18.5–26 lakh — well-suited to Dehradun's growing residential colonies and outer-belt localities",
+                "Super Mart: 1,001?3,000 sq. ft., mid-tier investment — ideal for busy commercial roads like Rajpur Road or Chakrata Road with strong daily footfall",
+                "Hyper Mart: 3,001?8,000 sq. ft., higher investment — designed for prime, high-catchment commercial zones capable of serving a wider city radius",
                 "Dehradun's comparatively lower commercial rental costs versus metro cities support faster break-even timelines and stronger long-term margins",
                 "Store format can be matched to specific micro-markets based on local population density, footfall patterns, and existing retail competition"
               ]
@@ -20412,9 +20412,9 @@ export const blogs = [
           content: [
             {
               type: "bullets", items: [
-                "Mini Mart: 600–1,000 sq. ft., investment roughly ₹15–23 lakh — well suited to emerging residential pockets like Jagatpura or Mansarovar Extension",
-                "Super Mart: 1,000–3,000 sq. ft., investment roughly ₹26.6–78 lakh — fits established, high-footfall areas like Vaishali Nagar or Malviya Nagar",
-                "Hyper Mart: 3,000+ sq. ft., investment ₹78 lakh– above — suited to prime commercial zones with citywide catchment",
+                "Mini Mart: 600–1,000 sq. ft., investment roughly ₹18.5–26 lakh — well suited to emerging residential pockets like Jagatpura or Mansarovar Extension",
+                "Super Mart: 1,001–3,000 sq. ft., investment ₹27–76 lakh — fits established, high-footfall areas like Vaishali Nagar or Malviya Nagar",
+                "Hyper Mart: 3,001–8,000 sq. ft., investment ₹77 lakh–₹2 crore — suited to prime commercial zones with citywide catchment",
                 "Reported payback periods typically run 18–24 months depending on format, footfall, and local execution",
                 "Lower commercial rents in Jaipur's growth corridors relative to metro cities support faster breakeven across all formats"
               ]
@@ -21719,8 +21719,8 @@ export const blogs = [
             {
               type: "bullets", items: [
                 "Mini Mart (600–1,000 sq. ft.) — A practical, lower-risk choice if you want to replicate your first store's proven format with minimal capital investment, ideal for testing a new locality before scaling further",
-                "Super Mart (1,000–3,000 sq. ft.) — Suitable if your target location demonstrates stronger footfall potential and you're ready to offer a wider product range, including higher-margin categories and fresh produce",
-                "Hyper Mart (3,000+ sq. ft.) — Best considered only after successfully operating multiple smaller outlets, since it requires significantly higher investment (₹80 lakh–₹2 crore) and more complex staff management",
+                "Super Mart (1,001?3,000 sq. ft.) — Suitable if your target location demonstrates stronger footfall potential and you're ready to offer a wider product range, including higher-margin categories and fresh produce",
+                "Hyper Mart (3,001–8,000 sq. ft.) — Best considered only after successfully operating multiple smaller outlets, since it requires significantly higher investment (₹77 lakh–₹2 crore) and more complex staff management",
                 "Match the format to local demand dynamics, not personal preference — The right format depends on the neighborhood's population density, purchasing power, and competitive landscape, not simply what worked for your first outlet",
                 "Consider future scalability — Choose a format that allows for potential expansion or format upgrades as the neighborhood develops and customer base grows"
               ]
@@ -21951,9 +21951,9 @@ export const blogs = [
           content: [
             {
               type: "bullets", items: [
-                "Mini Mart (Rs 15.2–26 lakh) — A practical entry format for both cities' developing residential pockets, ideal for testing a specific locality before committing to a larger footprint.",
-                "Super Mart (Rs 26–79 lakh) — Well suited to established commercial catchments in Indore or Bhopal's central sectors, where higher footfall can support a broader product range and larger floor space.",
-                "Hyper Mart (Rs 79 lakh–2 crore) — Best reserved for prime, high-visibility commercial locations once an investor has validated demand through a smaller-format outlet in the region.",
+                "Mini Mart (Rs. 18.5–26 lakh) — A practical entry format for both cities' developing residential pockets, ideal for testing a specific locality before committing to a larger footprint.",
+                "Super Mart (Rs 27–76 lakh) — Well suited to established commercial catchments in Indore or Bhopal's central sectors, where higher footfall can support a broader product range and larger floor space.",
+                "Hyper Mart (Rs 77 lakh–2 crore) — Best reserved for prime, high-visibility commercial locations once an investor has validated demand through a smaller-format outlet in the region.",
                 "Format choice should follow catchment validation, not city reputation alone — Even within the same city, different neighborhoods can support very different formats, so localized footfall and competition analysis should guide the final decision more than general city-level narratives."
               ]
             }
@@ -22012,7 +22012,7 @@ export const blogs = [
       },
       {
         question: "Q2. What investment is needed to start a grocery franchise in Indore or Bhopal?",
-        answer: "Investment starts around Rs 15.2 lakh for a Mini Mart format, scaling up to Rs 2 crore for a Hyper Mart depending on size and location."
+        answer: "Mini Mart investment starts around Rs 18.5 lakh and scales up to Rs 2 crore for a Hyper Mart depending on size and location."
       },
       {
         question: "Q3. Are Indore and Bhopal oversaturated with organized retail already?",

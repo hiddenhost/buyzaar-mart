@@ -228,8 +228,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart (600–1,000 sq ft): A compact grocery store format suited to residential colonies and smaller commercial pockets, focused on high-frequency daily essentials.</li>
-              <li>Super Mart (1,000–3,000 sq ft): A mid-sized grocery store with a wider assortment across grocery, FMCG, dairy, and household categories, suited to main market areas.</li>
-              <li>Hyper Mart (3,000+ sq ft): A large-format grocery destination store offering a complete daily-needs shopping experience, suited to high-footfall commercial zones.</li>
+              <li>Super Mart (1,001?3,000 sq ft): A mid-sized grocery store with a wider assortment across grocery, FMCG, dairy, and household categories, suited to main market areas.</li>
+              <li>Hyper Mart (3,001?8,000 sq ft): A large-format grocery destination store offering a complete daily-needs shopping experience, suited to high-footfall commercial zones.</li>
               <li>The right format for a Bulandshahr grocery store depends on the available commercial space and the residential density of the surrounding locality.</li>
             </ul>
 

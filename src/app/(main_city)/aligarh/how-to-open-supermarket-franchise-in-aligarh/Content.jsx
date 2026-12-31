@@ -31,7 +31,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Compact / Mini Mart",
         description:
-          "A compact supermarket franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs 15–23 lakh.",
+          "A compact supermarket franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs. 18.5–26 lakh.",
       },
       {
         "@type": "Offer",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the investment range for a supermarket franchise in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Depending on the format chosen, investment can range from around Rs 15–23 lakh for a compact store to Rs 1.8 crore for a large-format supermarket.",
+        text: "Depending on the format chosen, investment can range from around Rs. 18.5–26 lakh for a compact store to Rs 1.8 crore for a large-format supermarket.",
       },
     },
     {
@@ -311,7 +311,7 @@ const Content = () => {
                 </span>{" "}
                 Suitable for tighter residential markets, requiring around
                 600–1,000 sq. ft. of retail space, with an investment typically
-                between Rs 15.2–26.5 lakh including brand fees. This works well as
+                between Rs. 18.5–26 lakh including brand fees. This works well as
                 an entry point in developing colonies.
               </li>
               <li>
@@ -568,7 +568,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Depending on the format chosen, investment can range from
-                  around Rs 15–23 lakh for a compact store to Rs 1.8 crore for a
+                  around Rs. 18.5–26 lakh for a compact store to Rs 1.8 crore for a
                   large-format supermarket.
                 </p>
               </div>

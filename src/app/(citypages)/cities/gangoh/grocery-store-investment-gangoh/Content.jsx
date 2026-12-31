@@ -158,7 +158,7 @@ const Content = () => {
               </li>
             </ul>
 
-            <p className="font-bold">Total Estimated Investment: ₹ 71,40,887</p>
+            <p className="font-bold">Total Estimated Investment: ₹ 27 lakh?76 lakh</p>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">
               Minimart Model — Neighborhood Grocery Format

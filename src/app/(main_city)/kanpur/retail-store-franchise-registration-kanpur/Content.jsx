@@ -329,7 +329,7 @@ const Content = () => {
             <p>
               The investment required for a Buyzaar Mart franchise in Kanpur is
               designed for entrepreneurs with moderate financial capacity. The
-              18.5 Lakh to ₹25 lakh investment range positions the opportunity in
+              ₹18.5–26 lakh investment range positions the opportunity in
 
               a mid-range segment compared with larger supermarket setups that
               often require much higher capital.

@@ -4,7 +4,7 @@ import Content from "./Content";
 import Services from "@/app/components/Services";
 
 export const metadata = {
-  title: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹15L",
+  title: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹18.5L",
   description:
     "Start a Buyzaar Mart franchise in Gorakhpur from 18.5 Lakh. FOCM & FOCO models, POS billing, supply chain and launch support included. Apply today.",
 
@@ -37,7 +37,7 @@ export const metadata = {
       "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-franchise-gorakhpur",
   },
   openGraph: {
-    title: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹15L",
+    title: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹18.5L",
     description:
       "Start a Buyzaar Mart franchise in Gorakhpur from 18.5 Lakh. FOCM & FOCO models, POS billing, supply chain and launch support included. Apply today.",
 
@@ -48,7 +48,7 @@ export const metadata = {
         url: "https://www.thebuyzaarmart.com/images/buyzaar-logo.png",
         width: 1200,
         height: 630,
-        alt: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹15L",
+        alt: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹18.5L",
       },
     ],
     locale: "en_IN",
@@ -56,7 +56,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹15L",
+    title: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹18.5L",
     description:
       "Start a Buyzaar Mart franchise in Gorakhpur from 18.5 Lakh. FOCM & FOCO models, POS billing, supply chain and launch support included. Apply today.",
 

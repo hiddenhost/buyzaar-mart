@@ -6,7 +6,7 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "The Buyzaar Mart – Retail Store Franchise Gurgaon",
-  "description": "The Buyzaar Mart offers retail store franchise opportunities in Gurgaon with complete setup support, supply chain management, and investment starting from ₹10 lakhs.",
+  "description": "The Buyzaar Mart offers retail store franchise opportunities in Gurgaon with complete setup support, supply chain management, and Mini Mart investment from ₹18.5 lakh to ₹26 lakh.",
   "url": "https://www.thebuyzaarmart.com/gurgaon/retail-store-franchise-in-gurgaon",
   "telephone": "+919217991727",
   "email": "info@thebuyzaarmart.com",

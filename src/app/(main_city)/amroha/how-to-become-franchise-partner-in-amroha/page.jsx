@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Become a Franchise Partner in Amroha | Buyzaar Mart",
   description:
-    "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹15–20 lakh with The Buyzaar Mart.",
+    "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹18.5–26 lakhakh with The Buyzaar Mart.",
   keywords: [
     "franchise partner in Amroha",
     "how to become franchise partner in Amroha",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "How to Become a Franchise Partner in Amroha | Buyzaar Mart",
     description:
-      "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹15–20 lakh with The Buyzaar Mart.",
+      "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹18.5–26 lakhakh with The Buyzaar Mart.",
     url: "https://www.thebuyzaarmart.com/amroha/how-to-become-franchise-partner-in-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,7 +59,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Become a Franchise Partner in Amroha | Buyzaar Mart",
     description:
-      "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹15–20 lakh with The Buyzaar Mart.",
+      "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹18.5–26 lakhakh with The Buyzaar Mart.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

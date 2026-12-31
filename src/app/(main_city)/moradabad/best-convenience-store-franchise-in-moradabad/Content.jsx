@@ -68,7 +68,7 @@ const faqSchema = {
       name: "What is the total investment required for this convenience store franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment typically ranges from approximately 18.5 Lakh to ₹22 lakh, depending on store size, location, and fit-out condition.",
+        text: "Investment typically ranges from approximately 18.5 Lakh to ₹26 lakh, depending on store size, location, and fit-out condition.",
 
       },
     },
@@ -194,7 +194,7 @@ const Content = () => {
 
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>The total investment for a Mini Mart convenience store franchise in Moradabad typically starts from approximately 18.5 Lakh and extends up to around ₹22 lakh, depending on the exact store size, location, and fit-out condition of the chosen commercial premises.</li>
+              <li>The total investment for a Mini Mart convenience store franchise in Moradabad typically starts from approximately 18.5 Lakh and extends up to around ₹26 lakh, depending on the exact store size, location, and fit-out condition of the chosen commercial premises.</li>
 
               <li>This investment covers interior setup including shelving, display units, lighting, flooring, and branded signage, along with the POS technology needed for fast, efficient billing, an especially important factor for a convenience store where quick checkout directly affects the customer experience that defines this format.</li>
               <li>Opening stock investment is calibrated specifically to the convenience store model, focusing capital on the highest-turnover categories rather than spreading investment thin across an unnecessarily broad product range, which keeps the initial inventory cost proportionate to what the format actually needs to succeed.</li>
@@ -308,7 +308,7 @@ const Content = () => {
                   What is the total investment required for this convenience store franchise?
                 </h3>
                 <p className="mt-2">
-                  Investment typically ranges from approximately 18.5 Lakh to ₹22 lakh, depending on store size, location, and fit-out condition.
+                  Investment typically ranges from approximately 18.5 Lakh to ₹26 lakh, depending on store size, location, and fit-out condition.
 
                 </p>
               </div>

@@ -407,7 +407,7 @@ const Content = () => {
               </li>
               <li>
                 Store formats: Mini Mart, 600 to 1,000 sq ft, Super Mart, 1,000
-                to 3,000 sq ft, and Hyper Mart, 3,000 to 8,000 sq ft, each with
+                to 3,000 sq ft, and Hyper Mart, 3,001?8,000 sq ft, each with
                 a different product range suited to different locations.
               </li>
               <li>

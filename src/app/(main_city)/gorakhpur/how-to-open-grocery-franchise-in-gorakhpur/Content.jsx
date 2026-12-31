@@ -194,13 +194,13 @@ const Content = () => {
               <li>Categories: grocery and staples, beverages, snacks and biscuits, personal care, home care and hygiene, and stationery.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1,000 to 3,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited to main roads and busy local markets.</li>
               <li>Adds dairy items and fruits and vegetables, which increases visit frequency.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3,000 to 8,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited to large buildings and high-traffic locations with good parking.</li>
               <li>Adds gifts and toys and frozen ready-to-eat products for a complete family shopping experience.</li>

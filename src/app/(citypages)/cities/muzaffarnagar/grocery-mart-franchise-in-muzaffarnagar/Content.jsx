@@ -131,7 +131,7 @@ const Content = () => {
                   <tr className="hover:bg-gray-50">
                     <td className="p-3 border">Mini Mart</td>
                     <td className="p-3 border">600-1000 sq ft</td>
-                    <td className="p-3 border font-semibold text-blue-700">₹15-23 Lakhs</td>
+                    <td className="p-3 border font-semibold text-blue-700">₹18.5–26 lakh</td>
                     <td className="p-3 border text-sm">Franchise fee, complete interior work, initial inventory stock, basic technology setup</td>
                   </tr>
                   <tr className="hover:bg-gray-50">
@@ -341,7 +341,7 @@ const Content = () => {
                   What is the minimum investment required for a grocery mart franchise in Muzaffarnagar?
                 </h3>
                 <p className="text-sm">
-                  Investment starts from ₹15+ lakhs for Mini Mart format (600-1000 sq ft) and can go up to ₹75+ lakhs for Hyper Mart format (2000+ sq ft). The amount covers franchise fee, interior setup, initial inventory, equipment, and technology systems. Specific investment depends on chosen format and location characteristics.
+                  Mini Mart (600–1,000 sq ft) costs ₹18.5–26 lakh, Super Mart (1,001–3,000 sq ft) costs ₹27–76 lakh, and Hyper Mart (3,001–8,000 sq ft) costs ₹77 lakh–₹2 crore. The investment covers franchise fee, interior setup, initial inventory, equipment, and technology systems. Final costs depend on location and setup requirements.
                 </p>
               </div>
 

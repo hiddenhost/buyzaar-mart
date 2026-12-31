@@ -83,7 +83,7 @@ export default function MeerutContent() {
                 Pallavpuram, and new developing areas that are home to educated, affluent families seeking quality shopping
                 experiences. Modern consumers prefer one-stop shopping destinations offering variety, quality assurance,
                 and convenience. A well-located Buyzaar Mart franchise can easily capture 500-800 daily customers,
-                generating monthly revenues of ₹15-25 lakhs with healthy profit margins.
+                generating monthly revenues of ₹18.5–26 lakh with healthy profit margins.
               </p>
 
               <h3 className="text-xl font-serif font-semibold mb-3">

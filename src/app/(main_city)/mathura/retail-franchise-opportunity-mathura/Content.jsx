@@ -59,7 +59,7 @@ const faqSchema = {
       name: "How much investment is needed for a retail franchise in Mathura?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600-1000 sq ft typically needs ₹15-20 lakh. The final cost depends on size, layout and location.",
+        text: "A Mini Mart of 600-1000 sq ft typically needs ₹18.5–26 lakhakh. The final cost depends on size, layout and location.",
       },
     },
     {
@@ -75,7 +75,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart requires 600-1000 sq ft, Super Mart requires 1000-3000 sq ft, and Hyper Mart requires 3000-8000 sq ft. The minimum requirement is 600 sq ft carpet area.",
+        text: "Mini Mart requires 600-1000 sq ft, Super Mart requires 1,001?3,000 sq ft, and Hyper Mart requires 3,001?8,000 sq ft. The minimum requirement is 600 sq ft carpet area.",
       },
     },
     {
@@ -294,14 +294,14 @@ const Content = () => {
                 homecare and hygiene, stationery, snacks and biscuits.
               </li>
               <li>
-                Total investment typically ranges from 18.5 Lakh to ₹20 lakh,
+                Total investment typically ranges from 18.5 Lakh to ₹26 lakh,
 
                 depending on size, layout and site work.
               </li>
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000-3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -315,7 +315,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000-8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -671,7 +671,7 @@ const Content = () => {
                   Mathura?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart (600-1000 sq ft) typically needs ₹15-20 lakh. The
+                  A Mini Mart (600-1000 sq ft) typically needs ₹18.5–26 lakhakh. The
                   final cost depends on size, layout and location.
                 </p>
               </div>
@@ -692,7 +692,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Mini Mart requires 600-1000 sq ft, Super Mart requires
-                  1000-3000 sq ft, and Hyper Mart requires 3000-8000 sq ft. The
+                  1000-3000 sq ft, and Hyper Mart requires 3,001?8,000 sq ft. The
                   minimum requirement is 600 sq ft carpet area.
                 </p>
               </div>

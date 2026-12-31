@@ -316,7 +316,7 @@ const Content = () => {
 
             </h3>
             <p>
-              The Buyzaar Mart franchise is accessible. Starting from just ₹15
+              The Buyzaar Mart franchise is accessible. Mini Mart investment starts from ₹18.5
               Lakh, it is one of the most affordable organised retail franchise
               opportunities available in Kanpur today. This low entry point,
               combined with the brand&apos;s support model, makes it an attractive
@@ -403,7 +403,7 @@ const Content = () => {
             </ul>
 
             <p>
-              If you have the space, the intent, and a minimum investment of ₹15
+              If you have the space, the intent, and a minimum investment of ₹18.5
               Lakh, The Buyzaar Mart can help you build the rest.
             </p>
 

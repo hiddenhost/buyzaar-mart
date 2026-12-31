@@ -401,7 +401,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 <span className="font-semibold">
-                  Mini Mart (Rs 15.2–26 lakh):
+                  Mini Mart (Rs. 18.5–26 lakh):
                 </span>{" "}
                 Allows faster, lower-risk entry into multiple neighborhoods,
                 useful for investors who want to secure several strong
@@ -412,7 +412,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">
-                  Super Mart (Rs 26–79 lakh):
+                  Super Mart (Rs 27–76 lakh):
                 </span>{" "}
                 A stronger single-location bet, suited to investors who have
                 identified one standout commercial site with long-term growth
@@ -422,7 +422,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">
-                  Hyper Mart (Rs 79 lakh–2 crore):
+                  Hyper Mart (Rs 77 lakh–2 crore):
                 </span>{" "}
                 The highest-commitment option, best suited for investors
                 confident in a specific prime location and willing to establish

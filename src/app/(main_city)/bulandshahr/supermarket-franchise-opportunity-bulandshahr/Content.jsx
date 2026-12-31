@@ -188,13 +188,13 @@ const Content = () => {
               <li>Core categories: Personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000-3000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>The true supermarket experience: This is the format most people mean by a supermarket franchise. It suits main roads and busy market clusters in Bulandshahr city, Khurja and Sikandrabad.</li>
               <li>Expanded range: Adds dairy items and fruits and vegetables to the Mini Mart categories, which raises footfall and basket size.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000-8000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Destination shopping: Built for large commercial spaces on highways and in growing townships, offering a one-stop family shopping trip.</li>
               <li>Complete assortment: Adds gifts and toys and frozen ready-to-eat items to the Super Mart range.</li>

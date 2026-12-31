@@ -59,7 +59,7 @@ const faqSchema = {
       name: "How much does a Mini Mart franchise cost in Gorakhpur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from about 18.5 Lakh and generally goes up to ₹22 Lakh, depending on size and site.",
+        text: "It starts from about 18.5 Lakh and generally goes up to ₹26 Lakh, depending on size and site.",
 
       },
     },
@@ -221,7 +221,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">Investment:</span> Approximately
-                18.5 Lakh to ₹22 Lakh, depending on size, location, and the
+                18.5 Lakh to ₹26 Lakh, depending on size, location, and the
 
                 condition of the premises.
               </li>
@@ -283,7 +283,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                If your budget is around ₹15–22 Lakh: A Mini Mart is the natural
+                If your budget is around ₹18.5–26 lakhakh: A Mini Mart is the natural
                 fit, and it keeps risk contained while you learn the business.
               </li>
               <li>
@@ -581,9 +581,8 @@ const Content = () => {
                   How much does a Mini Mart franchise cost in Gorakhpur?
                 </h3>
                 <p className="mt-2">
-                  It starts from about 18.5 Lakh and generally goes up to ₹22
-
-                  Lakh, depending on size and site.
+                  Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh,
+                  depending on size and site.
                 </p>
               </div>
 

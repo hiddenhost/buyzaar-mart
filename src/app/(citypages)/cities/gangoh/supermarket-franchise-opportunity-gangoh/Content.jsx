@@ -149,7 +149,7 @@ const Content = () => {
             </h3>
 
             <p>
-              Store size: 1001–3,000 sq. ft. (Supermart). Approximate investment: ₹ 71,40,887, depending on model, size, and furniture-fitting requirements.
+              Store size: 1001–3,000 sq. ft. (Supermart). Approximate investment: ₹ 27 lakh?76 lakh, depending on model, size, and furniture-fitting requirements.
             </p>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">
@@ -186,7 +186,7 @@ const Content = () => {
                 </tr>
                 <tr className="bg-green-50 font-bold">
                   <td className="border border-gray-300 px-4 py-2 font-semibold">Total investment</td>
-                  <td className="border border-gray-300 px-4 py-2">₹ 71,40,887</td>
+                  <td className="border border-gray-300 px-4 py-2">₹ 27 lakh?76 lakh</td>
                 </tr>
               </tbody>
             </table>

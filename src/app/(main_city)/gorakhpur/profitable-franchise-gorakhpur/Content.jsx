@@ -88,7 +88,7 @@ const faqItems = [
   {
     question: "How much space do I need?",
     answer:
-      "A Mini Mart needs 600–1000 sq ft, a Super Mart 1000–3000 sq ft and a Hyper Mart 3000–8000 sq ft.",
+      "A Mini Mart needs 600–1000 sq ft, a Super Mart 1,001?3,000 sq ft and a Hyper Mart 3,001?8,000 sq ft.",
   },
   {
     question: "How long is the franchise term?",
@@ -327,7 +327,7 @@ const Content = () => {
             />
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000–3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
             <BulletList
               items={[
@@ -337,7 +337,7 @@ const Content = () => {
             />
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000–8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
             <BulletList
               items={[

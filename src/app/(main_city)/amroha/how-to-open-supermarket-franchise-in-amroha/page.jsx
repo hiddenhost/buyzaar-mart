@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Open Supermarket Franchise in Amroha | Buyzaar Mart",
   description:
-    "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply today.",
+    "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply today.",
   keywords: [
     "supermarket franchise in Amroha",
     "how to open supermarket franchise in Amroha",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "How to Open Supermarket Franchise in Amroha | Buyzaar Mart",
     description:
-      "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply today.",
+      "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply today.",
     url: "https://www.thebuyzaarmart.com/amroha/how-to-open-supermarket-franchise-in-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,7 +59,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Open Supermarket Franchise in Amroha | Buyzaar Mart",
     description:
-      "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply today.",
+      "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply today.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

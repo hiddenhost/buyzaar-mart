@@ -238,7 +238,7 @@ const Content = () => {
                 Mini Mart, 600 to 1,000 sq ft, covers grocery and staples, personal care, beverages, homecare and hygiene, stationery, and snacks and biscuits.
               </li>
               <li>
-                Super Mart, 1,000 to 3,000 sq ft, adds dairy items and fruits and vegetables, and Hyper Mart, 3,000 to 8,000 sq ft, adds gifts, toys and frozen ready-to-eat products.
+                Super Mart, 1,001?3,000 sq ft, adds dairy items and fruits and vegetables, and Hyper Mart, 3,001?8,000 sq ft, adds gifts, toys and frozen ready-to-eat products.
               </li>
               <li>
                 FOCM, Franchise Owned Company Managed, means you own the outlet and fund the setup while Buyzaar Mart manages operations, branding, technology, training and performance systems, with a five-year agreement term.

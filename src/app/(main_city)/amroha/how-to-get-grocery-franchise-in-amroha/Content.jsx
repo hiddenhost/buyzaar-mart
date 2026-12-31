@@ -59,7 +59,7 @@ const faqSchema = {
       name: "How much total investment is needed for a grocery franchise in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart starts from a total of 18.5 Lakh, generally within 18.5 Lakh to ₹20 lakh, depending on size, interior and location.",
+        text: "A Mini Mart starts from a total of 18.5 Lakh, generally within 18.5 Lakh to ₹26 lakh, depending on size, interior and location.",
 
       },
     },
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A minimum of 600 sq ft carpet area is required for a Mini Mart, while Super Mart needs 1000–3000 sq ft and Hyper Mart 3000+ sq ft.",
+        text: "A minimum of 600 sq ft carpet area is required for a Mini Mart, while Super Mart needs 1,001?3,000 sq ft and Hyper Mart 3,001?8,000 sq ft.",
       },
     },
     {
@@ -189,14 +189,14 @@ const Content = () => {
               <li>A minimum of 600 sq ft of carpet area is required, so check your shop size before you apply.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000–3000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>The Super Mart suits larger shops on main roads, near markets or in growing colonies where families want a wider choice.</li>
               <li>Along with Mini Mart categories, it adds dairy items and fruits and vegetables, which increases daily visits and basket size.</li>
               <li>It works well for owners who already hold a bigger property and want to use the space for retail.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000–8000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>The Hyper Mart is a large-format store designed for high-footfall locations with strong parking and road visibility.</li>
               <li>It adds gifts and toys and frozen ready-to-eat products on top of the Super Mart range, creating a complete family shopping destination.</li>
@@ -209,7 +209,7 @@ const Content = () => {
 
             <h3 className="font-medium text-gray-900">Mini Mart Total Investment</h3>
             <ul className="list-disc space-y-2 pl-6">
-              <li>The Buyzaar Mart grocery franchise starts from a total investment of 18.5 Lakh, and a Mini Mart of 600–1000 sq ft generally falls in the 18.5 Lakh to ₹20 lakh total range.</li>
+              <li>The Buyzaar Mart grocery franchise starts from a total investment of 18.5 Lakh, and a Mini Mart of 600–1000 sq ft generally falls in the 18.5 Lakh to ₹26 lakh total range.</li>
 
               <li>This total covers the full set of store needs, including opening stock, interior, billing software, franchise fee with GST and security deposit, so you can plan one clear budget.</li>
               <li>The final total depends on store size, shop condition, interior work required and location.</li>
@@ -378,7 +378,7 @@ const Content = () => {
                   How much total investment is needed for a grocery franchise in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart starts from a total of 18.5 Lakh, generally within 18.5 Lakh to ₹20 lakh, depending on size, interior and location.
+                  A Mini Mart starts from a total of 18.5 Lakh, generally within 18.5 Lakh to ₹26 lakh, depending on size, interior and location.
 
                 </p>
               </div>
@@ -386,7 +386,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">How much space do I need?</h3>
                 <p className="mt-2">
-                  A minimum of 600 sq ft carpet area is required for a Mini Mart, while Super Mart needs 1000–3000 sq ft and Hyper Mart 3000+ sq ft.
+                  A minimum of 600 sq ft carpet area is required for a Mini Mart, while Super Mart needs 1,001?3,000 sq ft and Hyper Mart 3,001?8,000 sq ft.
                 </p>
               </div>
 

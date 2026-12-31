@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Grocery Store Franchise Cost in Rampur | The Buyzaar Mart",
   description:
-    "Grocery store franchise cost in Rampur: ₹15–20 lakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
+    "Grocery store franchise cost in Rampur: ₹18.5–26 lakhakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
   keywords: [
     "grocery store franchise cost Rampur",
     "grocery franchise cost in Rampur",
@@ -42,7 +42,7 @@ export const metadata = {
   openGraph: {
     title: "Grocery Store Franchise Cost in Rampur | The Buyzaar Mart",
     description:
-      "Grocery store franchise cost in Rampur: ₹15–20 lakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
+      "Grocery store franchise cost in Rampur: ₹18.5–26 lakhakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
     url: "https://www.thebuyzaarmart.com/rampur/grocery-store-franchise-cost-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,7 +60,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Grocery Store Franchise Cost in Rampur | The Buyzaar Mart",
     description:
-      "Grocery store franchise cost in Rampur: ₹15–20 lakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
+      "Grocery store franchise cost in Rampur: ₹18.5–26 lakhakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

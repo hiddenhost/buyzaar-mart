@@ -8,7 +8,7 @@ const localBusinessSchema = {
     "@type": "LocalBusiness",
     name: "Profitable Franchise in Amroha | The Buyzaar Mart",
     description:
-        "Explore a profitable franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, full training and supply support.",
+        "Explore a profitable franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, full training and supply support.",
     url: "https://www.thebuyzaarmart.com/amroha/profitable-franchise-amroha",
     telephone: "+919217991727",
     email: "info@thebuyzaarmart.com",
@@ -68,7 +68,7 @@ const faqSchema = {
             name: "What is the total investment?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹20 lakh in total, depending on size, location and work required.",
+                text: "A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹26 lakh in total, depending on size, location and work required.",
             },
         },
         {
@@ -212,7 +212,7 @@ const Content = () => {
 
                         <ul className="list-disc space-y-2 pl-6">
                             <li>
-                                The total investment for a Buyzaar Mart Mini Store (600–1000 sq ft) typically ranges from 18.5 to ₹20 lakh, depending on store size and arrangement, location and the work required at the premises.
+                                The total investment for a Buyzaar Mart Mini Store (600–1000 sq ft) typically ranges from 18.5 to ₹26 lakh, depending on store size and arrangement, location and the work required at the premises.
                             </li>
                             <li>
                                 A lower entry point helps profitability because a smaller capital base means the store can reach a reasonable return on investment sooner than a very large setup.
@@ -478,7 +478,7 @@ const Content = () => {
                                     What is the total investment?
                                 </h3>
                                 <p className="mt-2">
-                                    A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹20 lakh in total, depending on size, location and work required.
+                                    A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹26 lakh in total, depending on size, location and work required.
                                 </p>
                             </div>
 

@@ -68,7 +68,7 @@ const faqSchema = {
       name: "How much investment is needed for a Buyzaar Mart grocery franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment depends on the format: Super Mart starts around ₹26.6 lakh, Hyper Mart starts around ₹78.9 lakh, and Mini Mart requires comparatively less.",
+        text: "Investment depends on the format: Mini Mart is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore.",
       },
     },
     {
@@ -333,7 +333,7 @@ const Content = () => {
                   Q2. How much investment is needed for a Buyzaar Mart grocery franchise?
                 </h3>
                 <p className="mt-2">
-                  Investment depends on the format: Super Mart (1001+ sq. ft.) starts around ₹26.6 lakh, and Hyper Mart (3001+ sq. ft.) starts around ₹78.9 lakh; Mini Mart requires comparatively less.
+                  Investment depends on the format: Mini Mart (600–1,000 sq. ft.) is ₹18.5–26 lakh, Super Mart (1,001–3,000 sq. ft.) is ₹27–76 lakh, and Hyper Mart (3,001–8,000 sq. ft.) is ₹77 lakh–₹2 crore.
                 </p>
               </div>
 

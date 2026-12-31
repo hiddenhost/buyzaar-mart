@@ -164,8 +164,8 @@ const Content = () => {
 
             <ul className="list-disc pl-5 space-y-2">
               <li>Mini Mart (600-1000 sqft): Starts at ₹18,50,000 — the lowest entry point, suited for residential colony locations and first-time franchise investors.</li>
-              <li>Super Mart (1000-3000 sqft): Requires a higher investment than Mini Mart, scaled to a larger commercial space and broader product range, suited to main market roads and busier commercial pockets.</li>
-              <li>Hyper Mart (3000-8000 sqft): The highest investment tier, reflecting the largest store size and most comprehensive product range, suited to high-traffic commercial zones and premium residential areas.</li>
+              <li>Super Mart (1,001?3,000 sqft): Requires a higher investment than Mini Mart, scaled to a larger commercial space and broader product range, suited to main market roads and busier commercial pockets.</li>
+              <li>Hyper Mart (3,001?8,000 sqft): The highest investment tier, reflecting the largest store size and most comprehensive product range, suited to high-traffic commercial zones and premium residential areas.</li>
               <li>Exact figures for Super Mart and Hyper Mart are confirmed during consultation based on the specific commercial space and location identified, since larger formats vary more by site-specific factors like rental structure and store size.</li>
               <li>Across all formats, Prayagraj&apos;s relatively affordable commercial real estate compared to Lucknow or NCR means the investment stretches further here than in larger, more expensive markets.</li>
             </ul>

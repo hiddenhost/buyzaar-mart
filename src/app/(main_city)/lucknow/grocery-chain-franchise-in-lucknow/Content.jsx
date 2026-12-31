@@ -230,7 +230,7 @@ const Content = () => {
                                 Requires a store area of approximately <strong>1,001 to 3,000 sq. ft.</strong>, suitable for full-service neighbourhood supermarkets.
                             </li>
                             <li>
-                                Investment starts from approximately <strong>₹26.63 lakh</strong> and may vary based on location, store size, and interior specifications.
+                                Investment starts from approximately <strong>₹27 lakh</strong> and may vary based on location, store size, and interior specifications.
                             </li>
                             <li>
                                 Offers a wider product assortment, including fresh produce, dairy, frozen foods, bakery items, personal care products, and household essentials.

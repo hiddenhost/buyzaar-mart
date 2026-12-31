@@ -288,9 +288,8 @@ const Content = () => {
             </p>
 
             <p>
-              For a Mini Mart format with investment around 18.5 Lakh to ₹20
-
-              Lakh and projected monthly profits of ₹1.5 Lakh to ₹2.5 Lakh, the
+              For a Mini Mart format with investment around ₹18.5 lakh to ₹26 lakh
+              and projected monthly profits of ₹1.5 Lakh to ₹2.5 Lakh, the
               payback period is commonly estimated at 10 to 15 months.
             </p>
 

@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What is the investment required to open this franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment ranges from a lower amount for Mini Mart to around ₹26.63 lakh for Super Mart and ₹78.89 lakh for Hyper Mart.",
+        text: "Mini Mart investment ranges from ₹18.5–26 lakh, Super Mart from ₹27–76 lakh, and Hyper Mart from ₹77 lakh–₹2 crore.",
       },
     },
     {
@@ -326,7 +326,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">What is the investment required to open this franchise?</h3>
                 <p className="mt-2">
-                  Investment ranges from a lower amount for Mini Mart to around 18.5 for Super Mart and ₹78.89 lakh for Hyper Mart.
+                  Mini Mart investment ranges from ₹18.5–26 lakh, Super Mart from ₹27–76 lakh, and Hyper Mart from ₹77 lakh–₹2 crore.
                 </p>
               </div>
 

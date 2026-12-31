@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Mart Franchise Cost in Amroha | The Buyzaar Mart",
   description:
-    "Mart franchise cost in Amroha: Buyzaar Mini Mart total investment ₹15–20 lakh. Get 18–20% gross margin, 5-year FOCM model, POS, training and full store support.",
+    "Mart franchise cost in Amroha: Buyzaar Mini Mart total investment ₹18.5–26 lakhakh. Get 18–20% gross margin, 5-year FOCM model, POS, training and full store support.",
   keywords: [
     "mart franchise cost Amroha",
     "mart franchise in Amroha",
@@ -40,7 +40,7 @@ export const metadata = {
   openGraph: {
     title: "Mart Franchise Cost in Amroha | The Buyzaar Mart",
     description:
-      "Mart franchise cost in Amroha: Buyzaar Mini Mart total investment ₹15–20 lakh. Get 18–20% gross margin, 5-year FOCM model, POS, training and full store support.",
+      "Mart franchise cost in Amroha: Buyzaar Mini Mart total investment ₹18.5–26 lakhakh. Get 18–20% gross margin, 5-year FOCM model, POS, training and full store support.",
     url: "https://www.thebuyzaarmart.com/amroha/mart-franchise-cost-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,7 +58,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Mart Franchise Cost in Amroha | The Buyzaar Mart",
     description:
-      "Mart franchise cost in Amroha: Buyzaar Mini Mart total investment ₹15–20 lakh. Get 18–20% gross margin, 5-year FOCM model, POS, training and full store support.",
+      "Mart franchise cost in Amroha: Buyzaar Mini Mart total investment ₹18.5–26 lakhakh. Get 18–20% gross margin, 5-year FOCM model, POS, training and full store support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

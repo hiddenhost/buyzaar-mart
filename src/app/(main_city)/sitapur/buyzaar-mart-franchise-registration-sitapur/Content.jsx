@@ -68,8 +68,8 @@ const sections = [
         title: "Store Format",
         items: [
           "A Mini Mart of 600 to 1,000 square feet carries groceries, personal care, beverages, home care, stationery, snacks and biscuits.",
-          "A Super Mart of 1,000 to 3,000 square feet adds dairy products, fruits and vegetables to the range.",
-          "A Hyper Mart of 3,000 to 8,000 square feet also adds gifts, toys and frozen ready-to-eat products.",
+          "A Super Mart of 1,001?3,000 square feet adds dairy products, fruits and vegetables to the range.",
+          "A Hyper Mart of 3,001?8,000 square feet also adds gifts, toys and frozen ready-to-eat products.",
         ],
       },
     ],

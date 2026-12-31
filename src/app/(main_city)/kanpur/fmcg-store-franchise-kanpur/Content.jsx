@@ -318,7 +318,7 @@ const Content = () => {
             </p>
 
             <p>
-              <strong>Total Estimated Investment: &#8377;71,40,887</strong>
+              <strong>Total Estimated Investment: &#8377;27 lakh?76 lakh</strong>
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">

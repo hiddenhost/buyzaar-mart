@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "How to Open a Mart Franchise in Amroha | Buyzaar Mart",
   description:
-    "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh, 18–20% gross margin, full setup and support. Apply now.",
+    "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh, 18–20% gross margin, full setup and support. Apply now.",
   url: "https://www.thebuyzaarmart.com/amroha/how-to-open-mart-franchise-in-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "How much is the total investment for a Buyzaar Mart in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600–1000 sq ft requires a total investment of about ₹15–20 lakh, depending on size, location and interiors.",
+        text: "A Mini Mart of 600–1000 sq ft requires a total investment of about ₹18.5–26 lakhakh, depending on size, location and interiors.",
       },
     },
     {
@@ -66,7 +66,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A minimum carpet area of 600 sq ft is required; Super Mart needs 1000–3000 sq ft and Hyper Mart 3000+ sq ft.",
+        text: "A minimum carpet area of 600 sq ft is required; Super Mart needs 1,001?3,000 sq ft and Hyper Mart 3,001?8,000 sq ft.",
       },
     },
     {
@@ -189,9 +189,9 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart (600–1000 sq ft):</strong> Ideal for residential colonies, lanes near markets and tehsil towns around Amroha where a compact format can serve daily needs.</li>
               <li>Categories include grocery and staples, beverages, snacks and biscuits, personal care, homecare and hygiene, and stationery.</li>
-              <li><strong>Super Mart (1000–3000 sq ft):</strong> Suitable for main roads, busy chowks and larger neighbourhoods where customers expect a wider range and more variety.</li>
+              <li><strong>Super Mart (1,001?3,000 sq ft):</strong> Suitable for main roads, busy chowks and larger neighbourhoods where customers expect a wider range and more variety.</li>
               <li>Adds dairy items and fruits and vegetables to the Mini Mart range, which increases footfall and repeat visits.</li>
-              <li><strong>Hyper Mart (3000–8000 sq ft):</strong> Best for high-traffic commercial areas with strong parking, such as highway-facing locations and major market zones.</li>
+              <li><strong>Hyper Mart (3,001?8,000 sq ft):</strong> Best for high-traffic commercial areas with strong parking, such as highway-facing locations and major market zones.</li>
               <li>Adds gifts and toys and frozen ready-to-eat products, giving families a complete shopping destination under one roof.</li>
             </ul>
 
@@ -199,7 +199,7 @@ const Content = () => {
               Total Investment to Open a Mart Franchise in Amroha
             </h2>
             <ul className="list-disc space-y-2 pl-6">
-              <li>The total investment for a Buyzaar Mart Mini Store of 600–1000 sq ft is expected to be between 18.5 Lakh and ₹20 lakh.</li>
+              <li>The total investment for a Buyzaar Mart Mini Store of 600–1000 sq ft is expected to be between 18.5 Lakh and ₹26 lakh.</li>
 
               <li>The final figure depends on store size, location, store arrangement and the amount of interior work needed at your chosen premises.</li>
               <li>Larger Super Mart and Hyper Mart formats require a higher total investment, which the Buyzaar team can calculate for your exact area.</li>
@@ -311,7 +311,7 @@ const Content = () => {
                   Q1. How much is the total investment for a Buyzaar Mart in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600–1000 sq ft requires a total investment of about ₹15–20 lakh, depending on size, location and interiors.
+                  A Mini Mart of 600–1000 sq ft requires a total investment of about ₹18.5–26 lakhakh, depending on size, location and interiors.
                 </p>
               </div>
 
@@ -320,7 +320,7 @@ const Content = () => {
                   Q2. How much space do I need?
                 </h3>
                 <p className="mt-2">
-                  A minimum carpet area of 600 sq ft is required; Super Mart needs 1000–3000 sq ft and Hyper Mart 3000+ sq ft.
+                  A minimum carpet area of 600 sq ft is required; Super Mart needs 1,001?3,000 sq ft and Hyper Mart 3,001?8,000 sq ft.
                 </p>
               </div>
 

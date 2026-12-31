@@ -7,7 +7,7 @@ export const metadata = {
   title: "Supermarket Business in Muzaffarnagar | The Buyzaar Mart",
 
   description:
-    "Want to start a supermarket business in Muzaffarnagar? Join The Buyzaar Mart franchise with Mini Mart from just Rs. 15.25 Lakhs. Full support, proven model. Apply now!",
+    "Want to start a supermarket business in Muzaffarnagar? Join The Buyzaar Mart franchise with Mini Mart from just Rs. 18.5 Lakhs. Full support, proven model. Apply now!",
 
   keywords:
     "grocery store investment muzaffarnagar, buyzaar mart muzaffarnagar, grocery investment muzaffarnagar, high returns grocery muzaffarnagar, low risk grocery franchise muzaffarnagar, grocery business guide 2026 muzaffarnagar",
@@ -22,7 +22,7 @@ export const metadata = {
     title: "Supermarket Business in Muzaffarnagar | The Buyzaar Mart",
 
     description:
-      "Want to start a supermarket business in Muzaffarnagar? Join The Buyzaar Mart franchise with Mini Mart from just Rs. 15.25 Lakhs. Full support, proven model. Apply now!",
+      "Want to start a supermarket business in Muzaffarnagar? Join The Buyzaar Mart franchise with Mini Mart from just Rs. 18.5 Lakhs. Full support, proven model. Apply now!",
 
     url: "https://www.thebuyzaarmart.com/cities/muzaffarnagar/grocery-mart-franchise-in-muzaffarnagar",
 
@@ -47,7 +47,7 @@ export const metadata = {
     title: "Supermarket Business in Muzaffarnagar | The Buyzaar Mart",
 
     description:
-      "Want to start a supermarket business in Muzaffarnagar? Join The Buyzaar Mart franchise with Mini Mart from just Rs. 15.25 Lakhs. Full support, proven model. Apply now!",
+      "Want to start a supermarket business in Muzaffarnagar? Join The Buyzaar Mart franchise with Mini Mart from just Rs. 18.5 Lakhs. Full support, proven model. Apply now!",
 
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },

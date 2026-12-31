@@ -266,8 +266,8 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>The Buyzaar Mart&apos;s online product range is powered by three physical store formats, each stocking a different depth of inventory:</li>
               <li><strong>Mini Mart (600–1000 sq. ft.)</strong> – Personal Care, Beverages, Grocery &amp; Staples, Homecare &amp; Hygiene, Stationery, Snacks &amp; Biscuits.</li>
-              <li><strong>Super Mart (1000–3000 sq. ft.)</strong> – Everything in Mini Mart, plus Dairy Items and Fruits &amp; Vegetables (F&amp;V).</li>
-              <li><strong>Hyper Mart (3000–8000 sq. ft.)</strong> – Everything in Super Mart, plus Frozen Ready-to-Eat Items.</li>
+              <li><strong>Super Mart (1,001?3,000 sq. ft.)</strong> – Everything in Mini Mart, plus Dairy Items and Fruits &amp; Vegetables (F&amp;V).</li>
+              <li><strong>Hyper Mart (3,001?8,000 sq. ft.)</strong> – Everything in Super Mart, plus Frozen Ready-to-Eat Items.</li>
               <li>Larger formats (Super Mart and Hyper Mart) typically offer a wider online catalog, including fresh produce, dairy, and frozen items.</li>
               <li>Smaller Mini Mart locations focus on fast-moving essentials for quick online reordering in space-constrained neighborhoods.</li>
             </ul>

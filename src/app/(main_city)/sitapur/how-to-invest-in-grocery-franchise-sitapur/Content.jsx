@@ -248,13 +248,13 @@ const Content = () => {
                 and smaller town markets.
               </li>
               <li>
-                Super Mart, 1,000 to 3,000 sq ft: Along with everyday
+                Super Mart, 1,001?3,000 sq ft: Along with everyday
                 categories, this format adds dairy items, fruits and vegetables,
                 giving families more reasons to complete their regular shopping
                 at one outlet.
               </li>
               <li>
-                Hyper Mart, 3,000 to 8,000 sq ft: This large format further
+                Hyper Mart, 3,001?8,000 sq ft: This large format further
                 includes gifts, toys and frozen ready-to-eat products, and
                 requires a strong catchment capable of supporting a wider range.
               </li>

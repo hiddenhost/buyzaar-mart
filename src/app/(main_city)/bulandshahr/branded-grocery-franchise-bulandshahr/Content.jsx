@@ -181,13 +181,13 @@ const Content = () => {
               <li>Categories covered: Grocery and staples, personal care, beverages, home care and hygiene, stationery, snacks and biscuits.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000-3000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Best for: Main roads, busy market clusters and larger neighbourhoods in Bulandshahr city, Khurja and Sikandrabad where you can draw families from a wider area.</li>
               <li>Added categories: On top of Mini Mart categories, this format adds dairy items and fruits and vegetables, which raise footfall and basket size.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000-8000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Best for: Large commercial spaces on highways or in growing townships that can support a one-stop family shopping destination.</li>
               <li>Full range: Adds gifts and toys and frozen ready-to-eat items to the Super Mart list, making it a complete destination store.</li>

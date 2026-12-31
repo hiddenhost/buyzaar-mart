@@ -59,7 +59,7 @@ const faqSchema = {
       name: "How much does a supermarket franchise cost in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart typically costs ₹15–20 lakh. Super Mart and Hyper Mart cost more, depending on size and location.",
+        text: "A Mini Mart typically costs ₹18.5–26 lakhakh. Super Mart and Hyper Mart cost more, depending on size and location.",
       },
     },
     {
@@ -67,7 +67,7 @@ const faqSchema = {
       name: "Which supermarket format is right for me?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Choose by space: Mini Mart for 600–1000 sq ft, Super Mart for 1000–3000 sq ft and Hyper Mart for 3000–8000 sq ft.",
+        text: "Choose by space: Mini Mart for 600–1000 sq ft, Super Mart for 1,001?3,000 sq ft and Hyper Mart for 3,001?8,000 sq ft.",
       },
     },
     {
@@ -197,7 +197,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The compact format fits colony lanes, society shops and neighbourhood units. It is the lowest-cost entry, typically between 18.5 Lakh and ₹20 lakh.
+                The compact format fits colony lanes, society shops and neighbourhood units. It is the lowest-cost entry, typically between 18.5 Lakh and ₹26 lakh.
 
               </li>
               <li>
@@ -206,7 +206,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000–3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -219,7 +219,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000–8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -297,7 +297,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Mini Mart investment typically ranges from 18.5 Lakh to ₹20 lakh. Store size, interior needs and location decide the final amount.
+                Mini Mart investment typically ranges from 18.5 Lakh to ₹26 lakh. Store size, interior needs and location decide the final amount.
 
               </li>
               <li>
@@ -478,7 +478,7 @@ const Content = () => {
                   How much does a supermarket franchise cost in Aligarh?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart typically costs ₹15–20 lakh. Super Mart and Hyper Mart cost more, depending on size and location.
+                  A Mini Mart typically costs ₹18.5–26 lakhakh. Super Mart and Hyper Mart cost more, depending on size and location.
                 </p>
               </div>
 
@@ -487,7 +487,7 @@ const Content = () => {
                   Which supermarket format is right for me?
                 </h3>
                 <p className="mt-2">
-                  Choose by space: Mini Mart for 600–1000 sq ft, Super Mart for 1000–3000 sq ft and Hyper Mart for 3000–8000 sq ft.
+                  Choose by space: Mini Mart for 600–1000 sq ft, Super Mart for 1,001?3,000 sq ft and Hyper Mart for 3,001?8,000 sq ft.
                 </p>
               </div>
 

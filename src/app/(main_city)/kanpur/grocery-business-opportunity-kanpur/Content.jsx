@@ -231,7 +231,7 @@ const Content = () => {
                 <p className="mt-2">
                   The Mini Mart is the entry-level format and is suited to
                   dense residential localities, narrower market lanes, and
-                  smaller urban pockets. With investment beginning around ₹15
+                  smaller urban pockets. With Mini Mart investment beginning around ₹18.5
                   lakh, it is intended to deliver a complete branded grocery
                   experience in areas traditionally served by unorganised shops.
                 </p>

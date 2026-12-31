@@ -77,7 +77,7 @@ const faqSchema = {
       name: "What store sizes can I choose?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart is 600-1,000 sq ft, Super Mart is 1,000-3,000 sq ft and Hyper Mart is 3,000-8,000 sq ft.",
+        text: "Mini Mart is 600-1,000 sq ft, Super Mart is 1,001?3,000 sq ft and Hyper Mart is 3,001?8,000 sq ft.",
       },
     },
     {
@@ -157,7 +157,7 @@ const Content = () => {
                 instead of starting a store from nothing.
               </li>
               <li>
-                The supermarket franchise starts from a total investment of ₹15
+                The supermarket franchise starts from a total investment of ₹18.5
                 lakh, and the final amount depends on the store format and the
                 area you select for your Amroha outlet.
               </li>
@@ -285,12 +285,12 @@ const Content = () => {
                 and residential colonies.
               </li>
               <li>
-                Super Mart, 1,000 to 3,000 sq ft, adds dairy items and fruits
+                Super Mart, 1,001?3,000 sq ft, adds dairy items and fruits
                 and vegetables, turning the store into a complete daily-shopping
                 destination for families.
               </li>
               <li>
-                Hyper Mart, 3,000 to 8,000 sq ft, adds gifts, toys and frozen
+                Hyper Mart, 3,001?8,000 sq ft, adds gifts, toys and frozen
                 ready-to-eat products, and suits large commercial buildings on
                 main roads.
               </li>
@@ -648,7 +648,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   Mini Mart is 600 to 1,000 sq ft, Super Mart is 1,000 to 3,000
-                  sq ft and Hyper Mart is 3,000 to 8,000 sq ft.
+                  sq ft and Hyper Mart is 3,001?8,000 sq ft.
                 </p>
               </div>
 

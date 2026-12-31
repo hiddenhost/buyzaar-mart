@@ -36,13 +36,13 @@ const localBusinessSchema = {
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1,000–3,000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Adds dairy items and fruits and vegetables, making the store a complete daily-shopping stop for families.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3,000–8,000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Adds gifts, toys and frozen ready-to-eat products, suited to large commercial buildings on main roads.",
       },
@@ -216,10 +216,10 @@ const Content = () => {
                 <span className="font-semibold">Mini Mart (600–1,000 sq ft)</span> covers personal care, beverages, grocery and staples, home care and hygiene, stationery, and snacks and biscuits, and suits compact commercial spaces and residential colonies in Amroha.
               </li>
               <li>
-                <span className="font-semibold">Super Mart (1,000–3,000 sq ft)</span> adds dairy items and fruits and vegetables, which makes the store a complete daily-shopping stop for families who want everything under one roof.
+                <span className="font-semibold">Super Mart (1,001?3,000 sq ft)</span> adds dairy items and fruits and vegetables, which makes the store a complete daily-shopping stop for families who want everything under one roof.
               </li>
               <li>
-                <span className="font-semibold">Hyper Mart (3,000–8,000 sq ft)</span> adds gifts, toys and frozen ready-to-eat products, and is the right choice for large commercial buildings on main roads where shoppers prefer a one-stop experience.
+                <span className="font-semibold">Hyper Mart (3,001?8,000 sq ft)</span> adds gifts, toys and frozen ready-to-eat products, and is the right choice for large commercial buildings on main roads where shoppers prefer a one-stop experience.
               </li>
               <li>
                 Your chosen format should match your available space and budget, and the team helps you select the one that gives your Amroha site the best chance of strong sales.

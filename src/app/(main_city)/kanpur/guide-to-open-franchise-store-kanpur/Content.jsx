@@ -50,7 +50,7 @@ const faqSchema = {
       name: "What is the estimated investment required to open a store in Kanpur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The estimated investment typically ranges from 18.5 Lakhs to ₹20 lakhs depending on store size, property condition, fixtures, POS setup, and initial inventory requirements.",
+        text: "The estimated investment typically ranges from 18.5 Lakhs to ₹26 lakhs depending on store size, property condition, fixtures, POS setup, and initial inventory requirements.",
 
       },
     },
@@ -296,8 +296,7 @@ const Content = () => {
                 <strong>Security deposit:</strong> ₹1,42,497.
               </li>
               <li>
-                <strong>Total estimated capital:</strong> Usually between ₹15
-                lakhs and ₹22 lakhs depending on property size and condition.
+                <strong>Total estimated capital:</strong> Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, depending on property size and condition.
               </li>
             </ul>
 
@@ -515,9 +514,8 @@ const Content = () => {
                   store in Kanpur?
                 </h3>
                 <p className="mt-2">
-                  The estimated investment usually ranges from 18.5 Lakhs to ₹20
-
-                  lakhs, depending on the site, format, fixtures, POS setup,
+                  The estimated investment usually ranges from ₹18.5 lakh to ₹26 lakh,
+                  depending on the site, format, fixtures, POS setup,
                   and initial stock requirement.
                 </p>
               </div>

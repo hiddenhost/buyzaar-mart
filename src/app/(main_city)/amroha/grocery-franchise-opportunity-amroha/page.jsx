@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Grocery Franchise Opportunity in Amroha | The Buyzaar Mart",
   description:
-    "Looking for the Grocery Franchise Opportunity in Amroha? Open a Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, training and full support.",
+    "Looking for the Grocery Franchise Opportunity in Amroha? Open a Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, training and full support.",
   keywords: [
     "best grocery franchise amroha",
     "Grocery Franchise Opportunity in Amroha",
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Grocery Franchise Opportunity in Amroha | The Buyzaar Mart",
     description:
-      "Looking for the Grocery Franchise Opportunity in Amroha? Open a Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, training and full support.",
+      "Looking for the Grocery Franchise Opportunity in Amroha? Open a Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, training and full support.",
     url: "https://www.thebuyzaarmart.com/amroha/grocery-franchise-opportunity-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Grocery Franchise Opportunity in Amroha | The Buyzaar Mart",
     description:
-      "Looking for the Grocery Franchise Opportunity in Amroha? Open a Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, training and full support.",
+      "Looking for the Grocery Franchise Opportunity in Amroha? Open a Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, training and full support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

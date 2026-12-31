@@ -67,7 +67,7 @@ const faqSchema = {
       name: "What is the minimum investment to open a SuperMart franchise in Bareilly?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The estimated investment for a SuperMart ranges from approximately ₹25 Lakh to ₹50 Lakh, covering franchise fee, interior fit-out, POS technology, opening stock, and security deposit. Exact figures are shared after a site evaluation.",
+        text: "The estimated investment for a SuperMart ranges from ₹27 lakh to ₹76 lakh, covering franchise fee, interior fit-out, POS technology, opening stock, and security deposit. Exact figures are shared after a site evaluation.",
       },
     },
     {
@@ -347,7 +347,7 @@ const Content = () => {
               <span className="font-semibold">
                 Estimated Total Investment Range — SuperMart:
               </span>{" "}
-              Approximately ₹25 Lakh to ₹50 Lakh, inclusive of the components
+              ₹27 lakh to ₹76 lakh, inclusive of the components
               above, depending on location, store size, and fit-out
               requirements. Exact figures are typically shared during franchise
               consultation after site evaluation.
@@ -453,7 +453,7 @@ const Content = () => {
               <span className="font-semibold">
                 Estimated Total Investment Range — HyperMart:
               </span>{" "}
-              Approximately ₹50 Lakh to ₹1.2 Crore, inclusive of all major
+              ₹77 lakh to ₹2 crore, inclusive of all major
               components, depending on store size, location type, and fit-out
               specifications. Exact investment details are usually shared during
               consultation.
@@ -510,10 +510,10 @@ const Content = () => {
                       Estimated Investment
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹25L – ₹50L
+                      ₹27L – ₹76L
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹50L – ₹1.2Cr
+                      ₹77L – ₹2Cr
                     </td>
                   </tr>
                   <tr>
@@ -713,7 +713,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The estimated investment for a SuperMart ranges from
-                  approximately ₹25 Lakh to ₹50 Lakh, covering franchise fee,
+                  ₹27 lakh to ₹76 lakh, covering franchise fee,
                   interior fit-out, POS technology, opening stock, and security
                   deposit. Exact figures are usually shared after a site
                   evaluation.

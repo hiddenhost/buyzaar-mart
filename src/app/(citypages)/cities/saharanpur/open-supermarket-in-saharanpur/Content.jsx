@@ -113,7 +113,7 @@ const Content = () => {
               care, beverages, snacks, homecare, and stationery.
             </p>
             <h3 className="text-lg font-semibold text-gray-900">
-              Super Mart (1000–3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
             <p>
               Larger scale for main roads. Adds dairy, fresh fruits, and veggies
@@ -420,7 +420,7 @@ const Content = () => {
                   What formats are available for Saharanpur?
                 </h3>
                 <p>
-                  Mini Mart (600–1000 sq ft) or Super Mart (1000–3000 sq ft),
+                  Mini Mart (600–1000 sq ft) or Super Mart (1,001?3,000 sq ft),
                   both fully supported.
                 </p>
               </div>

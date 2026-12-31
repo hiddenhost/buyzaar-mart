@@ -403,7 +403,7 @@ const Content = () => {
                 neighbourhood commercial pockets.
               </li>
               <li>
-                Investment for the Mini Mart format generally starts from ₹15
+                Investment for the Mini Mart format generally starts from ₹18.5
                 lakh.
               </li>
               <li>

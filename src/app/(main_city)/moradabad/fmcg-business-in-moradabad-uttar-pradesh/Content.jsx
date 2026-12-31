@@ -91,7 +91,7 @@ const faqSchema = {
             name: "How much area is needed for a Hyper Mart?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "A Hyper Mart typically requires approximately 3,000 to 8,000 sq. ft.",
+                text: "A Hyper Mart typically requires approximately 3,001?8,000 sq. ft.",
             },
         },
         {
@@ -253,7 +253,7 @@ const Content = () => {
                         <h3 className="font-medium text-gray-900">1. Mini Mart</h3>
                         <ul className="list-disc space-y-2 pl-6">
                             <li>Area required: approximately 600 to 1,000 sq. ft.</li>
-                            <li>Approximate investment: 18.5 Lakh to ₹25 lakh, depending on location, size, and store condition.</li>
+                            <li>Approximate Mini Mart investment: ₹18.5 lakh to ₹26 lakh, depending on location, size, and store condition.</li>
 
                             <li>Best suited for: residential colonies, housing societies, and neighbourhood-level markets in Moradabad.</li>
                             <li>Product focus: groceries, packaged food, dairy, beverages, personal care, and household essentials — the core high-frequency FMCG categories.</li>
@@ -390,7 +390,7 @@ const Content = () => {
 
                             <div>
                                 <h3 className="font-medium text-gray-900">Q5. How much area is needed for a Hyper Mart?</h3>
-                                <p className="mt-2">A Hyper Mart typically requires approximately 3,000 to 8,000 sq. ft.</p>
+                                <p className="mt-2">A Hyper Mart typically requires approximately 3,001?8,000 sq. ft.</p>
                             </div>
 
                             <div>

@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Buyzaar Mart Franchise in Greater Noida - Own Your Neighbourhood Store Today",
   description:
-    "Explore The Buyzaar Mart supermarket franchise in Greater Noida. Start with investment from ₹13 Lakh to ₹18 Lakh, modern store systems, full support, and a scalable grocery retail business model.",
+    "Explore The Buyzaar Mart supermarket franchise in Greater Noida. Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, with modern store systems and full support.",
   url: "https://www.thebuyzaarmart.com/greaternoida/buyzaar-mart-franchise-greater-noida",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -34,7 +34,7 @@ const faqSchema = {
       name: "What is the total investment required to open a Buyzaar Mart in Greater Noida?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment for a Mini Mart (600–900 sq. ft.) is approximately ₹13 Lakh to ₹18 Lakh, covering franchise fee, setup, branding, POS, inventory, and working capital. Property rent and advance are separate and vary by location.",
+        text: "The total investment for a Mini Mart (600–1,000 sq. ft.) ranges from ₹18.5 lakh to ₹26 lakh, covering franchise fee, setup, branding, POS, inventory, and working capital. Property rent and advance are separate and vary by location.",
       },
     },
     {
@@ -361,7 +361,7 @@ const Content = () => {
                 without building from scratch.
               </li>
               <li>
-                An investor looking to deploy ₹15 to ₹18 Lakh in a growing
+                An investor looking to deploy ₹18.5 to ₹26 lakh in a growing
                 retail brand with tangible assets and recurring revenue.
               </li>
             </ul>
@@ -474,7 +474,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The total investment for a Mini Mart (600&ndash;1000 sq. ft.)
-                  is approximately ₹15+ Lakh, covering franchise fee,
+                  is approximately ₹18.5 lakh and ranges up to ₹26 lakh, covering franchise fee,
                   setup, branding, POS, inventory, and working capital. Property
                   rent and advance are separate and vary by location.
                 </p>

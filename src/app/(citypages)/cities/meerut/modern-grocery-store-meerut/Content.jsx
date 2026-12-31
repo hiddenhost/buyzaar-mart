@@ -267,11 +267,11 @@ const Content = () => {
             </h2>
 
             <p>
-              Our turnkey model requires ₹15+ lakhs investment (depending on size), covering store setup, inventory, and training. We provide prime locations, supply chain access, and marketing support—no experience needed, as our experts handle operations.
+              Our turnkey model starts at ₹18.5 lakh for a Mini Mart and scales up to ₹2 crore for a Hyper Mart, depending on store size. It covers store setup, inventory, and training. We provide prime locations, supply chain access, and marketing support—no experience needed, as our experts handle operations.
             </p>
 
             <ul className="list-disc list-inside ml-4 space-y-2">
-              <li>Low-Risk Entry: ₹15-23 lakh investment. We handle setup, training, marketing.</li>
+              <li>Low-Risk Entry: ₹18.5–26 lakhakh investment. We handle setup, training, marketing.</li>
               <li>Proven Success: 90% franchisees profitable in 6 months. Access our supply chain for margins up to 25%.</li>
               <li>Ongoing Support: 24/7 helpline, quarterly audits, digital tools.</li>
             </ul>
@@ -316,7 +316,7 @@ const Content = () => {
                   How much does a The Buyzaar Mart franchise cost in Meerut?
                 </h3>
                 <p>
-                  Investment starts at ₹15+ lakhs, including setup and training, with quick ROI through our proven model and supply support.
+                  Mini Mart investment starts at ₹18.5 lakh, including setup and training, with ongoing operational and supply support.
                 </p>
               </div>
 

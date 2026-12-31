@@ -29,13 +29,13 @@ const localBusinessSchema = {
     itemListElement: [
       {
         "@type": "Offer",
-        name: "FOCO Super Mart (1000–3000 sq ft)",
+        name: "FOCO Super Mart (1,001?3,000 sq ft)",
         description:
           "Full-scale supermarket format of at least 2,000 sq ft, carrying personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits, plus dairy items with fruits and vegetables.",
       },
       {
         "@type": "Offer",
-        name: "FOCO Hyper Mart (3000–8000 sq ft)",
+        name: "FOCO Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Adds gifts, toys and frozen ready-to-eat items, suited to prime roads with strong footfall and parking.",
       },
@@ -214,7 +214,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Store Size and Format</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                FOCO stores follow a full-scale supermarket format of at least 2,000 sq ft. This size falls within the Super Mart range of 1000–3000 sq ft, and larger premises can move into the Hyper Mart range of 3000–8000 sq ft.
+                FOCO stores follow a full-scale supermarket format of at least 2,000 sq ft. This size falls within the Super Mart range of 1,001?3,000 sq ft, and larger premises can move into the Hyper Mart range of 3,001?8,000 sq ft.
               </li>
               <li>
                 The Super Mart carries personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits, and adds dairy items with fruits and vegetables.

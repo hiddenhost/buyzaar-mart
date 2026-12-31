@@ -206,13 +206,13 @@ const Content = () => {
               <li>A sensible starting point for first-time retail owners.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1,000 to 3,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited to busy roads and larger local markets.</li>
               <li>Adds dairy items and fruits and vegetables to increase visit frequency.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3,000 to 8,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited to large commercial buildings with strong parking and visibility.</li>
               <li>Adds gifts and toys and frozen ready-to-eat items for a complete family shopping stop.</li>

@@ -200,7 +200,7 @@ const Content = () => {
               <li>Covers daily essentials — staples, dairy, packaged foods, personal care.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000-3000 sqft):</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sqft):</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Mid-size format suited for busier market roads or colony chowks.</li>
               <li>Locations like Naini or George Town offer strong footfall for this format.</li>
@@ -208,7 +208,7 @@ const Content = () => {
               <li>Suited for housewives with a larger investment capacity or family support for a bigger venture.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000-8000 sqft):</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sqft):</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Large-format store for high-traffic commercial zones.</li>
               <li>Suited for premium areas like Civil Lines or developing belts in Jhusi.</li>

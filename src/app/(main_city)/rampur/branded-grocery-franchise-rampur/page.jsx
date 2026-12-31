@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Branded Grocery Franchise in Rampur | The Buyzaar Mart",
   description:
-    "Branded grocery franchise in Rampur: open a trusted Buyzaar Mart with known brands, POS billing and supply support. ₹15–20 lakh total for Mini Mart. Apply now.",
+    "Branded grocery franchise in Rampur: open a trusted Buyzaar Mart with known brands, POS billing and supply support. ₹18.5–26 lakhakh total for Mini Mart. Apply now.",
   keywords: [
     "branded grocery franchise Rampur",
     "branded grocery store franchise Rampur",
@@ -42,7 +42,7 @@ export const metadata = {
   openGraph: {
     title: "Branded Grocery Franchise in Rampur | The Buyzaar Mart",
     description:
-      "Branded grocery franchise in Rampur: open a trusted Buyzaar Mart with known brands, POS billing and supply support. ₹15–20 lakh total for Mini Mart. Apply now.",
+      "Branded grocery franchise in Rampur: open a trusted Buyzaar Mart with known brands, POS billing and supply support. ₹18.5–26 lakhakh total for Mini Mart. Apply now.",
     url: "https://www.thebuyzaarmart.com/rampur/branded-grocery-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,7 +60,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Branded Grocery Franchise in Rampur | The Buyzaar Mart",
     description:
-      "Branded grocery franchise in Rampur: open a trusted Buyzaar Mart with known brands, POS billing and supply support. ₹15–20 lakh total for Mini Mart. Apply now.",
+      "Branded grocery franchise in Rampur: open a trusted Buyzaar Mart with known brands, POS billing and supply support. ₹18.5–26 lakhakh total for Mini Mart. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

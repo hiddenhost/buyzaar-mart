@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Start a Retail Franchise in Rampur | Buyzaar Mart",
   description:
-    "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart gives owners.",
+    "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart gives owners.",
   keywords: [
     "how to start retail franchise in Rampur",
     "retail franchise in Rampur",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "How to Start a Retail Franchise in Rampur | Buyzaar Mart",
     description:
-      "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart gives owners.",
+      "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart gives owners.",
     url: "https://www.thebuyzaarmart.com/rampur/how-to-start-retail-franchise-in-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Start a Retail Franchise in Rampur | Buyzaar Mart",
     description:
-      "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart gives owners.",
+      "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart gives owners.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

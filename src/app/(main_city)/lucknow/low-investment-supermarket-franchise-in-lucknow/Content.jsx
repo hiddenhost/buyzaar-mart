@@ -199,7 +199,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Super Mart Format</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Store size typically ranges from 1,001 to 3,000 square feet, positioning it as a full-service neighbourhood supermarket.</li>
-              <li>Investment starts from approximately ₹26.63 lakh, scaling upward depending on store size, location, and interior specifications.</li>
+              <li>Investment starts from approximately ₹27 lakh, scaling upward depending on store size, location, and interior specifications.</li>
               <li>Product range is broader than Mini Mart, covering fresh produce, frozen foods, dairy and bakery, personal care, and household essentials alongside daily staples.</li>
               <li>A practical middle-ground option for FOCO investors with access to slightly larger commercial properties and higher capital availability.</li>
             </ul>

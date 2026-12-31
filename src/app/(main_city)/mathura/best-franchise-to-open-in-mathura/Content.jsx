@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much space is needed?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, Hyper Mart 3,000+ sq ft.",
+        text: "Mini Mart 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, Hyper Mart 3,001?8,000 sq ft.",
       },
     },
     {
@@ -197,7 +197,7 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart:</strong> Roughly 600–1,000 sq ft. The most practical starting point for colonies, market lanes and compact shops.</li>
-              <li><strong>Super Mart:</strong> Roughly 1,000–3,000 sq ft. Suitable for busy roads and larger residential societies, with a wider product range.</li>
+              <li><strong>Super Mart:</strong> Roughly 1,001?3,000 sq ft. Suitable for busy roads and larger residential societies, with a wider product range.</li>
               <li><strong>Hyper Mart:</strong> 3,000 sq ft and above. Intended for large commercial locations and investors ready for a bigger operation.</li>
             </ul>
 
@@ -354,7 +354,7 @@ const Content = () => {
                   Q3. How much space is needed?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, Hyper Mart 3,000+ sq ft.
+                  Mini Mart 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, Hyper Mart 3,001?8,000 sq ft.
                 </p>
               </div>
 

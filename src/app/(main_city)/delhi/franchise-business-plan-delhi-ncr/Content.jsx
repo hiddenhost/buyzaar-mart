@@ -266,8 +266,8 @@ const Content = () => {
                 dairy, bread, eggs, and emergency household items.
               </li>
               <li>
-                <strong>Investment Profile:</strong> Ideal for investors with a
-                budget of &#8377;18.5 lakhs to &#8377;25 Lakhs.
+                <strong>Investment Profile:</strong> Ideal for Mini Mart investors
+                with a budget of &#8377;18.5 lakh to &#8377;26 lakh.
               </li>
               <li>
                 <strong>Revenue Driver:</strong> High footfall and frequency.

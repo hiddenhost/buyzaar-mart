@@ -260,7 +260,7 @@ const Content = () => {
 
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Accessible entry point: A ₹15-lakh starting investment makes grocery retail ownership realistic for local entrepreneurs, not just large investors.</li>
+              <li>Accessible entry point: A ₹18-lakh starting investment makes grocery retail ownership realistic for local entrepreneurs, not just large investors.</li>
               <li>Ready supply chain: Access to 50+ FMCG brand partnerships means franchise owners don&apos;t need to independently negotiate vendor relationships from scratch.</li>
               <li>Modern grocery operations: POS billing and CRM replace manual ledger-based tracking common in traditional kirana stores, reducing stock discrepancies and losses.</li>
               <li>Compliance built in: FSSAI, GST, and MSME credentials remove the burden of navigating food-safety and regulatory paperwork independently.</li>

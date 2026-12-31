@@ -201,8 +201,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart (600–1,000 sq ft): The most accessible entry point, focused on high-frequency daily essentials, suited to residential colonies and smaller commercial pockets in Bulandshahr.</li>
-              <li>Super Mart (1,000–3,000 sq ft): A mid-sized format with a broader product assortment, requiring a larger space and investment, suited to busier main-market areas.</li>
-              <li>Hyper Mart (3,000+ sq ft): A large-format destination store for high-footfall commercial corridors, requiring the highest investment among the three formats.</li>
+              <li>Super Mart (1,001?3,000 sq ft): A mid-sized format with a broader product assortment, requiring a larger space and investment, suited to busier main-market areas.</li>
+              <li>Hyper Mart (3,001?8,000 sq ft): A large-format destination store for high-footfall commercial corridors, requiring the highest investment among the three formats.</li>
               <li>Choosing between formats depends on available capital, access to suitable commercial space, and the residential density of the target Bulandshahr locality.</li>
               <li>The Buyzaar Mart&apos;s site survey process helps match the right format to a specific location rather than leaving the decision to guesswork.</li>
             </ul>

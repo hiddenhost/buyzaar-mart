@@ -32,7 +32,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "A 600 to 1,000 sq. ft. mart format in Gorakhpur with approximate investment from 18.5 Lakh to ₹22 Lakh, depending on shop size, location, and fit-out condition.",
+          "A 600 to 1,000 sq. ft. mart format in Gorakhpur with approximate investment from 18.5 Lakh to ₹26 Lakh, depending on shop size, location, and fit-out condition.",
 
       },
       {
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the starting cost of a Mini Mart in Gorakhpur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from about 18.5 Lakh and generally goes up to ₹22 Lakh, depending on size and location.",
+        text: "It starts from about 18.5 Lakh and generally goes up to ₹26 Lakh, depending on size and location.",
 
       },
     },
@@ -174,13 +174,13 @@ const Content = () => {
                 <span className="font-semibold">
                   Mini Mart (600–1,000 sq. ft.):
                 </span>{" "}
-                Approximately 18.5 Lakh to ₹22 Lakh, depending on exact size,
+                Approximately 18.5 Lakh to ₹26 Lakh, depending on exact size,
 
                 location, and fit-out condition of the premises.
               </li>
               <li>
                 <span className="font-semibold">
-                  Super Mart (1,000–3,000 sq. ft.):
+                  Super Mart (1,001?3,000 sq. ft.):
                 </span>{" "}
                 A mid-size budget that depends on area and assortment. The
                 company confirms the figure after reviewing your site.
@@ -210,7 +210,7 @@ const Content = () => {
             </h2>
 
             <h3 className="font-medium text-gray-900">
-              What Shapes the ₹15–22 Lakh Range
+              What Shapes the ₹18.5–26 lakhakh Range
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -381,7 +381,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                <span className="font-semibold">Around ₹15–22 Lakh:</span> A Mini
+                <span className="font-semibold">Around ₹18.5–26 lakhakh:</span> A Mini
                 Mart is the natural fit and keeps risk contained while you learn
                 the business.
               </li>
@@ -559,9 +559,8 @@ const Content = () => {
                   What is the starting cost of a Mini Mart in Gorakhpur?
                 </h3>
                 <p className="mt-2">
-                  It starts from about 18.5 Lakh and generally goes up to ₹22
-
-                  Lakh, depending on size and location.
+                  Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh,
+                  depending on size and location.
                 </p>
               </div>
 

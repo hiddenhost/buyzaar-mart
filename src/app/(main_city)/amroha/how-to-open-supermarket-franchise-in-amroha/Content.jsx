@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "How to Open Supermarket Franchise in Amroha | Buyzaar Mart",
   description:
-    "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply today.",
+    "Looking to open a supermarket franchise in Amroha? Know formats, models, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply today.",
   url: "https://www.thebuyzaarmart.com/amroha/how-to-open-supermarket-franchise-in-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What total investment is needed to open a supermarket franchise in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600–1000 sq ft needs about ₹15–20 lakh in total, depending on size, location and interiors.",
+        text: "A Mini Mart of 600–1000 sq ft needs about ₹18.5–26 lakhakh in total, depending on size, location and interiors.",
       },
     },
     {
@@ -179,9 +179,9 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart: 600–1000 sq ft</strong> — A compact supermarket for residential lanes, market corners and smaller commercial spaces.</li>
               <li>Covers grocery and staples, beverages, snacks and biscuits, personal care, homecare and hygiene, and stationery.</li>
-              <li><strong>Super Mart: 1000–3000 sq ft</strong> — A fuller supermarket for main roads, busy chowks and larger neighbourhoods.</li>
+              <li><strong>Super Mart: 1,001?3,000 sq ft</strong> — A fuller supermarket for main roads, busy chowks and larger neighbourhoods.</li>
               <li>Adds dairy items and fruits and vegetables for more frequent visits.</li>
-              <li><strong>Hyper Mart: 3000–8000 sq ft</strong> — A large-format store for high-traffic commercial areas with parking space.</li>
+              <li><strong>Hyper Mart: 3,001?8,000 sq ft</strong> — A large-format store for high-traffic commercial areas with parking space.</li>
               <li>Adds gifts and toys and frozen ready-to-eat items, making it a complete family shopping destination.</li>
               <li>Choose the format according to your property, local demand, capital and the time you can give.</li>
             </ul>
@@ -201,7 +201,7 @@ const Content = () => {
               Total Investment to Open a Supermarket Franchise in Amroha
             </h2>
             <ul className="list-disc space-y-2 pl-6">
-              <li>A Buyzaar Mart Mini Store of 600–1000 sq ft needs a total investment of roughly 18.5 Lakh to ₹20 lakh.</li>
+              <li>A Buyzaar Mart Mini Store of 600–1000 sq ft needs a total investment of roughly 18.5 Lakh to ₹26 lakh.</li>
 
               <li>The final figure depends on the store size, the location, the planned arrangement and the interior work needed.</li>
               <li>Super Mart and Hyper Mart formats need a higher total investment, which the team can estimate for your property.</li>
@@ -339,7 +339,7 @@ const Content = () => {
                   Q1. What total investment is needed to open a supermarket franchise in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600–1000 sq ft needs about ₹15–20 lakh in total, depending on size, location and interiors.
+                  A Mini Mart of 600–1000 sq ft needs about ₹18.5–26 lakhakh in total, depending on size, location and interiors.
                 </p>
               </div>
 

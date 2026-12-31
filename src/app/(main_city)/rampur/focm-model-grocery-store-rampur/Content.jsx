@@ -36,13 +36,13 @@ const localBusinessSchema = {
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1000–3000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Adds dairy items and fruits and vegetables to the Mini Mart range, suited to busy roads and market areas with good parking.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3000–8000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Adds gifts, toys and frozen ready-to-eat items to the Super Mart range, suited to large premises on prime roads.",
       },
@@ -85,7 +85,7 @@ const faqSchema = {
       name: "Which store sizes are available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart is 600–1000 sq ft, Super Mart is 1000–3000 sq ft and Hyper Mart is 3000–8000 sq ft.",
+        text: "Mini Mart is 600–1000 sq ft, Super Mart is 1,001?3,000 sq ft and Hyper Mart is 3,001?8,000 sq ft.",
       },
     },
     {
@@ -255,7 +255,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000–3000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Super Mart adds dairy items and fruits and vegetables to the Mini Mart range. These fresh categories bring families in more often and raise the number of items in each shopping basket.
@@ -266,7 +266,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000–8000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The Hyper Mart adds gifts, toys and frozen ready-to-eat items to the Super Mart range. It suits large premises on prime roads where families plan bigger monthly purchases.
@@ -551,7 +551,7 @@ const Content = () => {
                   Q4. Which store sizes are available?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart is 600–1000 sq ft, Super Mart is 1000–3000 sq ft and Hyper Mart is 3000–8000 sq ft.
+                  Mini Mart is 600–1000 sq ft, Super Mart is 1,001?3,000 sq ft and Hyper Mart is 3,001?8,000 sq ft.
                 </p>
               </div>
 

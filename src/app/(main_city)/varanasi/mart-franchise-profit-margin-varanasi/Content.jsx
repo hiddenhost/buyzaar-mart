@@ -68,7 +68,7 @@ const faqSchema = {
       name: "How much investment is needed to open a Buyzaar Mart franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It depends on the format: a Mini Mart needs the least capital, a Super Mart starts around ₹26.6 lakh, and a Hyper Mart starts around ₹78.9 lakh.",
+        text: "It depends on the format: Mini Mart requires ₹18.5–26 lakh, Super Mart ₹27–76 lakh, and Hyper Mart ₹77 lakh–₹2 crore.",
       },
     },
     {
@@ -344,7 +344,7 @@ const Content = () => {
               <li><strong>Q1. What is the average profit margin of a mart franchise in Varanasi?</strong></li>
               <li>Typically, gross margin ranges from 12% to 18% on total sales, with net profit margin around 5% to 10% after deducting all operational expenses including rent, salaries, and utilities.</li>
               <li><strong>Q2. How much investment is needed to open a Buyzaar Mart franchise in Varanasi?</strong></li>
-              <li>It depends on the format: a Mini Mart needs the least capital investment, a Super Mart starts around ₹26.6 lakh for 1,001 sq. ft., and a Hyper Mart starts around ₹78.9 lakh for 3,001 sq. ft.</li>
+              <li>It depends on the format: a Mini Mart requires ₹18.5–26 lakh, a Super Mart ₹27–76 lakh, and a Hyper Mart ₹77 lakh–₹2 crore, depending on store size.</li>
               <li><strong>Q3. Which product category offers the highest margin in a mart franchise business?</strong></li>
               <li>Personal care products, cosmetics, skincare items, and stationery or gift items usually offer the highest margins, often ranging from 15% to 30% on MRP.</li>
               <li><strong>Q4. How long does it take to break even in a mart franchise business in Varanasi?</strong></li>

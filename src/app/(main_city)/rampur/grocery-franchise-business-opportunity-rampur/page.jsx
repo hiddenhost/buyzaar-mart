@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Grocery Franchise Business Opportunity Rampur | Buyzaar",
   description:
-    "Plan a grocery franchise business in Rampur. See customers, competition, a 90-day launch plan, the ₹15-20 lakh Mini Mart investment, support and how to apply.",
+    "Plan a grocery franchise business in Rampur. See customers, competition, a 90-day launch plan, the ₹18.5–26 lakhakh Mini Mart investment, support and how to apply.",
   keywords: [
     "grocery franchise business opportunity Rampur",
     "grocery franchise opportunity Rampur",
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Grocery Franchise Business Opportunity Rampur | Buyzaar",
     description:
-      "Plan a grocery franchise business in Rampur. See customers, competition, a 90-day launch plan, the ₹15-20 lakh Mini Mart investment, support and how to apply.",
+      "Plan a grocery franchise business in Rampur. See customers, competition, a 90-day launch plan, the ₹18.5–26 lakhakh Mini Mart investment, support and how to apply.",
     url: "https://www.thebuyzaarmart.com/rampur/grocery-franchise-business-opportunity-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Grocery Franchise Business Opportunity Rampur | Buyzaar",
     description:
-      "Plan a grocery franchise business in Rampur. See customers, competition, a 90-day launch plan, the ₹15-20 lakh Mini Mart investment, support and how to apply.",
+      "Plan a grocery franchise business in Rampur. See customers, competition, a 90-day launch plan, the ₹18.5–26 lakhakh Mini Mart investment, support and how to apply.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

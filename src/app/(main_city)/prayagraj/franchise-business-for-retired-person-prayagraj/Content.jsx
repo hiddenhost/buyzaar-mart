@@ -188,7 +188,7 @@ const Content = () => {
               <li>Smaller footprint means lower oversight requirement even if the franchisee chooses to visit occasionally.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000-3000 sqft):</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sqft):</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Mid-size format for those comfortable with a slightly larger investment and oversight role.</li>
               <li>Suited for main market roads such as Naini or George Town.</li>
@@ -196,7 +196,7 @@ const Content = () => {
               <li>A reasonable option for retirees with a larger corpus who still want manageable complexity.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000-8000 sqft):</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sqft):</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Larger format for retirees with significant capital who want to maximize returns.</li>
               <li>Suited for high-footfall zones like Civil Lines or developing areas in Jhusi.</li>

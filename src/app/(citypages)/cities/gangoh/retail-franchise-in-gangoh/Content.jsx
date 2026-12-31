@@ -175,7 +175,7 @@ const Content = () => {
                 <strong>Store Size:</strong> Typically 1,000–3,000 sq. ft.
               </li>
               <li>
-                <strong>Investment Range:</strong> Around ₹ 71,40,887 for a
+                <strong>Investment Range:</strong> Around ₹ 27 lakh?76 lakh for a
                 single-unit supermarket franchise, including franchise fee,
                 interior, equipment, software, and initial stock.
               </li>

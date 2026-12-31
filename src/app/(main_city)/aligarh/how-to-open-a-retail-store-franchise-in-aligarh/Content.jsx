@@ -31,7 +31,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "A compact retail franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs 15.2–26.5 lakh.",
+          "A compact retail franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs. 18.5–26 lakh.",
       },
       {
         "@type": "Offer",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "How much does it cost to open a retail store franchise in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment typically ranges from around Rs 15.2–26.5 lakh for a compact format up to Rs 78.8–2 crore for a large-format store.",
+        text: "Investment typically ranges from around Rs. 18.5–26 lakh for a compact format up to Rs 78.8–2 crore for a large-format store.",
       },
     },
     {
@@ -305,7 +305,7 @@ const Content = () => {
                 </span>{" "}
                 Best suited for smaller residential markets, requiring
                 approximately 600–1,000 sq. ft. of retail space, with an
-                investment typically between Rs 15.2–26.5 lakh, including the brand
+                investment typically between Rs. 18.5–26 lakh, including the brand
                 fee. This is a practical entry point for first-time franchise
                 owners.
               </li>
@@ -521,7 +521,7 @@ const Content = () => {
                   Aligarh?
                 </h3>
                 <p className="mt-2">
-                  Investment typically ranges from around Rs 15.2–26.5 lakh for a
+                  Investment typically ranges from around Rs. 18.5–26 lakh for a
                   compact format up to Rs 78.8–2 crore for a large-format store.
                 </p>
               </div>

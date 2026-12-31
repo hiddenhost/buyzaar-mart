@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Open a Mart Franchise in Amroha | Buyzaar Mart",
   description:
-    "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh, 18–20% gross margin, full setup and support. Apply now.",
+    "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh, 18–20% gross margin, full setup and support. Apply now.",
   keywords: [
     "mart franchise in Amroha",
     "how to open mart franchise in Amroha",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "How to Open a Mart Franchise in Amroha | Buyzaar Mart",
     description:
-      "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh, 18–20% gross margin, full setup and support. Apply now.",
+      "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh, 18–20% gross margin, full setup and support. Apply now.",
     url: "https://www.thebuyzaarmart.com/amroha/how-to-open-mart-franchise-in-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,7 +59,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Open a Mart Franchise in Amroha | Buyzaar Mart",
     description:
-      "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh, 18–20% gross margin, full setup and support. Apply now.",
+      "Learn how to open a mart franchise in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh, 18–20% gross margin, full setup and support. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

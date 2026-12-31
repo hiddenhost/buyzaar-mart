@@ -167,7 +167,7 @@ const Content = () => {
                   How much does it cost to start a Buyzaar Mart franchise supermarket in Muzaffarnagar?
                 </h3>
                 <p className="text-sm">
-                  You can start small around ₹15–20 lakhs, or go big up to ₹75 lakhs+ depending on your budget and store size.
+                  Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, Super Mart from ₹27 lakh to ₹76 lakh, and Hyper Mart from ₹77 lakh to ₹2 crore.
                 </p>
               </div>
 

@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much investment is needed for a Buyzaar Mart franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart starts at approximately 18.5 Lakh, Super Mart starts around ₹26.6 lakh, and Hyper Mart starts around ₹78.9 lakh.",
+        text: "Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore.",
 
       },
     },
@@ -193,7 +193,7 @@ const Content = () => {
               <li>Best suited for residential colonies and smaller neighbourhood markets.</li>
               <li>Lowest investment format, ideal for first-time franchise owners.</li>
               <li>Focused product range covering daily essentials and fast-moving items.</li>
-              <li>Investment for a store in this range starts at approximately ₹15,00,000.</li>
+              <li>Mini Mart investment ranges from approximately ₹18.5 lakh to ₹26 lakh.</li>
             </ul>
 
             <h3 className="font-medium text-gray-900">Super Mart (1001 – 3000 sq. ft.)</h3>
@@ -219,7 +219,7 @@ const Content = () => {
             </h2>
 
             <p>
-              Investment varies based on the store format and total carpet area selected by the franchise partner. The Mini Mart format offers the lowest entry investment, starting at approximately ₹15,00,000, making it accessible for entrepreneurs with limited capital, while the Super Mart and Hyper Mart formats require a higher investment but offer a larger product range and higher revenue potential.
+              Investment varies based on the store format and total carpet area selected by the franchise partner. Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, Super Mart from ₹27 lakh to ₹76 lakh, and Hyper Mart from ₹77 lakh to ₹2 crore.
             </p>
 
             <p>
@@ -319,7 +319,7 @@ const Content = () => {
                   Q3. How much investment is needed for a Buyzaar Mart franchise?
                 </h3>
                 <p className="mt-2">
-                  Investment varies by format: Mini Mart starts at approximately 18.5 Lakh, Super Mart starts around ₹26.6 lakh, and Hyper Mart starts around ₹78.9 lakh.
+                  Investment varies by format: Mini Mart is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore.
 
                 </p>
               </div>

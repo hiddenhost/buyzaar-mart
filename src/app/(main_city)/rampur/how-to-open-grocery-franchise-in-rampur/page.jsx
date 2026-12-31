@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Open Grocery Franchise in Rampur | Buyzaar Mart",
   description:
-    "Want to open a grocery franchise in Rampur? See the steps, documents, store formats, ₹15-20 lakh Mini Mart investment and launch support from Buyzaar Mart.",
+    "Want to open a grocery franchise in Rampur? See the steps, documents, store formats, ₹18.5–26 lakhakh Mini Mart investment and launch support from Buyzaar Mart.",
   keywords: [
     "how to open grocery franchise in Rampur",
     "open grocery franchise Rampur",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "How to Open Grocery Franchise in Rampur | Buyzaar Mart",
     description:
-      "Want to open a grocery franchise in Rampur? See the steps, documents, store formats, ₹15-20 lakh Mini Mart investment and launch support from Buyzaar Mart.",
+      "Want to open a grocery franchise in Rampur? See the steps, documents, store formats, ₹18.5–26 lakhakh Mini Mart investment and launch support from Buyzaar Mart.",
     url: "https://www.thebuyzaarmart.com/rampur/how-to-open-grocery-franchise-in-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Open Grocery Franchise in Rampur | Buyzaar Mart",
     description:
-      "Want to open a grocery franchise in Rampur? See the steps, documents, store formats, ₹15-20 lakh Mini Mart investment and launch support from Buyzaar Mart.",
+      "Want to open a grocery franchise in Rampur? See the steps, documents, store formats, ₹18.5–26 lakhakh Mini Mart investment and launch support from Buyzaar Mart.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

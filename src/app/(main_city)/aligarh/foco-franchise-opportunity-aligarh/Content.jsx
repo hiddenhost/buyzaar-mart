@@ -32,20 +32,20 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart FOCO Franchise",
         description:
-          "A company-operated Mini Mart franchise in Aligarh for residential colonies and dense neighbourhoods, with investment approximately ranging from 18.5 Lakh to ₹22 lakh.",
+          "A company-operated Mini Mart franchise in Aligarh for residential colonies and dense neighbourhoods, with investment approximately ranging from 18.5 Lakh to ₹26 lakh.",
 
       },
       {
         "@type": "Offer",
         name: "Super Mart FOCO Franchise",
         description:
-          "A company-operated Super Mart franchise in Aligarh for busy market roads and mixed-use zones, with investment starting from approximately ₹26.63 lakh.",
+          "A company-operated Super Mart franchise in Aligarh for busy market roads and mixed-use zones, with investment starting from approximately ₹27 lakh.",
       },
       {
         "@type": "Offer",
         name: "Hyper Mart FOCO Franchise",
         description:
-          "A company-operated Hyper Mart franchise in Aligarh for large high-footfall locations, with approximately ₹90 lakh total investment for a 3,000 sq. ft. store subject to site survey.",
+          "A company-operated Hyper Mart franchise in Aligarh for large high-footfall locations, with investment from ₹77 lakh to ₹2 crore for 3,001–8,000 sq. ft. stores, subject to site survey.",
       },
     ],
   },
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "What is the investment for a FOCO franchise in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart starts from 18.5 Lakh to ₹22 lakh, Super Mart from about ₹26.63 lakh, and Hyper Mart about ₹90 lakh.",
+        text: "Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore.",
 
       },
     },
@@ -388,7 +388,7 @@ const Content = () => {
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Investment: Approximately 18.5 Lakh to ₹22 lakh.</li>
+              <li>Investment: Approximately 18.5 Lakh to ₹26 lakh.</li>
 
               <li>Best for: Residential colonies and dense neighbourhoods.</li>
               <li>
@@ -403,7 +403,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Investment: Starts from approximately ₹26.63 lakh, depending on
+                Investment: Starts from approximately ₹27 lakh, depending on
                 area and interiors.
               </li>
               <li>Best for: Busy market roads and mixed-use zones.</li>
@@ -419,7 +419,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Investment: Approximately ₹90 lakh total for a 3,000 sq. ft.
+                Investment: ₹77 lakh to ₹2 crore for a 3,001–8,000 sq. ft.
                 store, with the final amount confirmed after the site survey.
               </li>
               <li>
@@ -710,9 +710,9 @@ const Content = () => {
                   What is the investment for a FOCO franchise in Aligarh?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart starts from 18.5 Lakh to ₹22 lakh, Super Mart from
+                  Mini Mart starts from 18.5 Lakh to ₹26 lakh, Super Mart from
 
-                  about ₹26.63 lakh, and Hyper Mart about ₹90 lakh.
+                  ₹27–76 lakh, and Hyper Mart ₹77 lakh–₹2 crore.
                 </p>
               </div>
 

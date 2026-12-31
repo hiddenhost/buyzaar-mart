@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "How to Invest in Grocery Franchise in Rampur | Buyzaar Mart",
   description:
-    "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹15-20 lakh Mini Mart investment, margins, risks and the steps to apply.",
+    "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹18.5–26 lakhakh Mini Mart investment, margins, risks and the steps to apply.",
   url: "https://www.thebuyzaarmart.com/rampur/how-to-invest-in-grocery-franchise-rampur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the total investment for a grocery franchise in Rampur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹20 lakh in total, and larger formats cost more.",
+        text: "A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹26 lakh in total, and larger formats cost more.",
 
       },
     },
@@ -69,7 +69,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The minimum carpet area is 600 sq ft, with Super Mart at 1000-3000 sq ft and Hyper Mart at 3000+ sq ft.",
+        text: "The minimum carpet area is 600 sq ft, with Super Mart at 1,001?3,000 sq ft and Hyper Mart at 3,001?8,000 sq ft.",
       },
     },
     {
@@ -230,7 +230,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The total investment for a Buyzaar Mart Mini Mart franchise (600-1000 sq ft) is about 18.5 Lakh to ₹20 lakh.
+                The total investment for a Buyzaar Mart Mini Mart franchise (600-1000 sq ft) is about 18.5 Lakh to ₹26 lakh.
 
               </li>
               <li>
@@ -301,7 +301,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000-3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -314,7 +314,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000-8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -674,7 +674,7 @@ const Content = () => {
                   What is the total investment for a grocery franchise in Rampur?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹20 lakh in total, and larger formats cost more.
+                  A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹26 lakh in total, and larger formats cost more.
 
                 </p>
               </div>
@@ -684,7 +684,7 @@ const Content = () => {
                   How much space do I need?
                 </h3>
                 <p className="mt-2">
-                  The minimum carpet area is 600 sq ft, with Super Mart at 1000-3000 sq ft and Hyper Mart at 3000+ sq ft.
+                  The minimum carpet area is 600 sq ft, with Super Mart at 1,001?3,000 sq ft and Hyper Mart at 3,001?8,000 sq ft.
                 </p>
               </div>
 

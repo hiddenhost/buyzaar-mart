@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Branded Grocery Franchise in Amroha | The Buyzaar Mart",
   description:
-    "Open a branded grocery franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, 50+ FMCG brands, full support.",
+    "Open a branded grocery franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, 50+ FMCG brands, full support.",
   keywords: [
     "branded grocery franchise amroha",
     "branded grocery store franchise amroha",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "Branded Grocery Franchise in Amroha | The Buyzaar Mart",
     description:
-      "Open a branded grocery franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, 50+ FMCG brands, full support.",
+      "Open a branded grocery franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, 50+ FMCG brands, full support.",
     url: "https://www.thebuyzaarmart.com/amroha/branded-grocery-franchise-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Branded Grocery Franchise in Amroha | The Buyzaar Mart",
     description:
-      "Open a branded grocery franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, 50+ FMCG brands, full support.",
+      "Open a branded grocery franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, 50+ FMCG brands, full support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

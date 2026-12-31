@@ -226,7 +226,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart (600–1000 sq ft): Best for quick, everyday fruit and grocery runs in residential colonies.</li>
-              <li>Super Mart (1000–3000 sq ft): A larger format with a bigger fresh produce section and more variety in imported and seasonal fruits.</li>
+              <li>Super Mart (1,001?3,000 sq ft): A larger format with a bigger fresh produce section and more variety in imported and seasonal fruits.</li>
               <li>Hyper Mart (3,000 sq ft and above): The full experience — the widest fruit selection, dedicated fresh produce zones, and bulk-buy options for larger families.</li>
             </ul>
 

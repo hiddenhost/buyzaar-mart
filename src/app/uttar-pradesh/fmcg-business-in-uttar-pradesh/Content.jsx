@@ -77,14 +77,14 @@ Additionally, the organized retail sector in many districts is still expanding, 
     <thead>
       <tr className="bg-gray-200 text-gray-900 text-left">
         <th className="py-3 px-4">Particulars</th>
-        <th className="py-3 px-4">Hypermart (3001 sq ft)</th>
-        <th className="py-3 px-4">Supermart (1000 sq ft)</th>
+        <th className="py-3 px-4">Hypermart (3,001–8,000 sq ft)</th>
+        <th className="py-3 px-4">Supermart (1,001–3,000 sq ft)</th>
       </tr>
     </thead>
     <tbody className="text-sm">
       <tr className="border-t">
         <td className="py-3 px-4 font-semibold">Total Investment</td>
-        <td className="py-3 px-4 font-bold">₹75,69,874</td>
+        <td className="py-3 px-4 font-bold">₹77 lakh–₹2 crore</td>
         <td className="py-3 px-4 font-bold">₹27,00,000</td>
       </tr>
       <tr className="border-t">
@@ -140,7 +140,7 @@ Additionally, the organized retail sector in many districts is still expanding, 
                 <h3 className="font-semibold text-gray-900 mb-3">
                   1. What investment for supermart in UP?
                 </h3>
-                <p>₹15-40 lakh depending on size/location. The Buyzaar Mart supermart: ₹26+ lakh complete setup.</p>
+                <p>Mini Mart: ₹18.5–26 lakh; Super Mart: ₹27–76 lakh; Hyper Mart: ₹77 lakh–₹2 crore, depending on size and location.</p>
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-3">

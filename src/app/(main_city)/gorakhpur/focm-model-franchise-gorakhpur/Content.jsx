@@ -32,7 +32,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "FOCM Mini Mart",
         description:
-          "A Franchise Owned, Company Managed Mini Mart format in Gorakhpur, with investment generally ranging from 18.5 Lakh to ₹22 Lakh depending on site, size, and setup requirements.",
+          "A Franchise Owned, Company Managed Mini Mart format in Gorakhpur, with investment generally ranging from 18.5 Lakh to ₹26 Lakh depending on site, size, and setup requirements.",
 
       },
       {
@@ -84,7 +84,7 @@ const faqSchema = {
       name: "How much is the minimum investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹26 Lakh.",
 
       },
     },
@@ -315,7 +315,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart franchise starts from 18.5 Lakh, and a Mini Mart
 
-                generally falls in the ₹15–22 Lakh range depending on size,
+                generally falls in the ₹18.5–26 lakhakh range depending on size,
                 location, and the condition of the premises.
               </li>
               <li>

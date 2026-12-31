@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the total investment for a Buyzaar Mart franchise in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart starts from 18.5 Lakh and generally ranges up to ₹20 lakh, depending on size and location.",
+        text: "A Mini Mart starts from 18.5 Lakh and generally ranges up to ₹26 lakh, depending on size and location.",
 
       },
     },
@@ -385,8 +385,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The total investment for a Mini Mart franchise starts from ₹15
-                lakh and generally stays within 18.5 Lakh to ₹20 lakh, depending
+                The total investment for a Mini Mart franchise ranges from ₹18.5
+                lakh to ₹26 lakh, depending
 
                 on store size, interior work and location.
               </li>
@@ -661,9 +661,8 @@ const Content = () => {
                   in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart starts from 18.5 Lakh and generally ranges up to ₹20
-
-                  lakh, depending on size and location.
+                  A Mini Mart ranges from ₹18.5 lakh to ₹26 lakh, depending on
+                  size and location.
                 </p>
               </div>
 

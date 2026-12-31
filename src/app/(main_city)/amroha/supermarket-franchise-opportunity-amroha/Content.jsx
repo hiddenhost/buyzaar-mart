@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Supermarket Franchise Opportunity in Amroha | Buyzaar Mart",
   description:
-    "Start a supermarket franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, POS, training and full support.",
+    "Start a supermarket franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, POS, training and full support.",
   url: "https://www.thebuyzaarmart.com/amroha/supermarket-franchise-opportunity-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -318,12 +318,12 @@ const Content = () => {
                 and hygiene, stationery, snacks and biscuits.
               </li>
               <li>
-                Super Mart (1000-3000 sq ft): adds dairy items and fruits and
+                Super Mart (1,001?3,000 sq ft): adds dairy items and fruits and
                 vegetables, which bring customers in more often and suit main
                 roads and busy markets.
               </li>
               <li>
-                Hyper Mart (3000-8000 sq ft): the widest assortment, including
+                Hyper Mart (3,001?8,000 sq ft): the widest assortment, including
                 gifts and toys and frozen ready-to-eat items, built for large
                 premises and destination shopping.
               </li>

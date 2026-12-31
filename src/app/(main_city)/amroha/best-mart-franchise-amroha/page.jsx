@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Best Mart Franchise in Amroha | The Buyzaar Mart",
   description:
-    "Find the best mart franchise in Amroha. Choose Mini, Super or Hyper Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, full support.",
+    "Find the best mart franchise in Amroha. Choose Mini, Super or Hyper Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, full support.",
   keywords: [
     "best mart franchise amroha",
     "best mart franchise in amroha",
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Best Mart Franchise in Amroha | The Buyzaar Mart",
     description:
-      "Find the best mart franchise in Amroha. Choose Mini, Super or Hyper Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, full support.",
+      "Find the best mart franchise in Amroha. Choose Mini, Super or Hyper Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, full support.",
     url: "https://www.thebuyzaarmart.com/amroha/best-mart-franchise-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Best Mart Franchise in Amroha | The Buyzaar Mart",
     description:
-      "Find the best mart franchise in Amroha. Choose Mini, Super or Hyper Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, full support.",
+      "Find the best mart franchise in Amroha. Choose Mini, Super or Hyper Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, full support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

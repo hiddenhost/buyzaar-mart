@@ -36,13 +36,13 @@ const localBusinessSchema = {
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1,000–3,000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Adds dairy items and fruits and vegetables, turning the store into a complete daily-shopping destination for families.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3,000–8,000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Adds gifts, toys and frozen ready-to-eat products, ideal for main roads or large commercial buildings.",
       },
@@ -77,7 +77,7 @@ const faqSchema = {
       name: "What store sizes are available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart is 600–1,000 sq ft, Super Mart is 1,000–3,000 sq ft and Hyper Mart is 3,000–8,000 sq ft.",
+        text: "Mini Mart is 600–1,000 sq ft, Super Mart is 1,001?3,000 sq ft and Hyper Mart is 3,001?8,000 sq ft.",
       },
     },
     {
@@ -216,10 +216,10 @@ const Content = () => {
                 <span className="font-semibold">Mini Mart (600–1,000 sq ft)</span> works well in compact commercial spots and residential colonies, and covers personal care, beverages, grocery and staples, home care and hygiene, stationery, and snacks and biscuits.
               </li>
               <li>
-                <span className="font-semibold">Super Mart (1,000–3,000 sq ft)</span> adds dairy items and fruits and vegetables, turning the store into a complete daily-shopping destination for families who want everything under one roof.
+                <span className="font-semibold">Super Mart (1,001?3,000 sq ft)</span> adds dairy items and fruits and vegetables, turning the store into a complete daily-shopping destination for families who want everything under one roof.
               </li>
               <li>
-                <span className="font-semibold">Hyper Mart (3,000–8,000 sq ft)</span> adds gifts, toys and frozen ready-to-eat products, and is ideal for main roads or large commercial buildings where customers prefer a one-stop shopping experience.
+                <span className="font-semibold">Hyper Mart (3,001?8,000 sq ft)</span> adds gifts, toys and frozen ready-to-eat products, and is ideal for main roads or large commercial buildings where customers prefer a one-stop shopping experience.
               </li>
               <li>
                 The right format depends on your available space, location and budget, and the Buyzaar Mart team guides you in choosing the one that fits your Rampur site best.
@@ -494,7 +494,7 @@ const Content = () => {
                   Q3. What store sizes are available?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart is 600–1,000 sq ft, Super Mart is 1,000–3,000 sq ft and Hyper Mart is 3,000–8,000 sq ft.
+                  Mini Mart is 600–1,000 sq ft, Super Mart is 1,001?3,000 sq ft and Hyper Mart is 3,001?8,000 sq ft.
                 </p>
               </div>
 

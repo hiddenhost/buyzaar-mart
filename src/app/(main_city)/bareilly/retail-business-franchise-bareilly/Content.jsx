@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the total Mini Mart investment for a Buyzaar Mart retail franchise in Bareilly?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total Mini Mart investment is commonly presented in the range of approximately 18.5 Lakh to ₹22.87 Lakh depending on store size, location condition, and stock planning.",
+        text: "The total Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, depending on store size, location condition, and stock planning.",
 
       },
     },
@@ -620,7 +620,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The investment is commonly presented in the range of
-                  approximately 18.5 Lakh to ₹22.87 Lakh depending on store size,
+                  ₹18.5 lakh to ₹26 lakh depending on store size,
 
                   location condition, and stock planning.
                 </p>

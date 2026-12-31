@@ -172,7 +172,7 @@ This combination of high demand, growing purchasing power, and structured suppor
                 <h3 className="font-semibold text-gray-900 mb-3">
                   1. What is the initial investment required to start a grocery mart in Noida?
                 </h3>
-                <p>Typically ₹15–35 lakh for medium-sized mart including rent, interior setup, and initial stock.</p>
+                <p>Typically ₹27–76 lakh for a Super Mart, including rent, interior setup, and initial stock.</p>
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-3">

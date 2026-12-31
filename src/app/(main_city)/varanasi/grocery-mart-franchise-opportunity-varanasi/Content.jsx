@@ -82,7 +82,7 @@ const faqSchema = {
       name: "How much investment and area are needed?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart needs 600 to 1,000 sq. ft. from approximately 18.5; Super Mart needs 1,001 to 3,000 sq. ft. from approximately ₹26.63 lakh; Hyper Mart needs approximately 3,000 to 8,000 sq. ft. with higher investment.",
+        text: "Mini Mart needs 600 to 1,000 sq. ft. and costs ₹18.5–26 lakh; Super Mart needs 1,001 to 3,000 sq. ft. and costs ₹27–76 lakh; Hyper Mart needs 3,001 to 8,000 sq. ft. and costs ₹77 lakh–₹2 crore.",
       },
     },
     {
@@ -166,7 +166,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Super Mart</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: approximately 1,001 to 3,000 sq. ft.</li>
-              <li>Investment: starts from approximately ₹26.63 lakh, going higher based on store size and interior fit-out.</li>
+              <li>Investment: ₹27–76 lakh, depending on store size and interior fit-out.</li>
               <li>Ideal for: residential colonies and semi-commercial zones needing a broader product assortment.</li>
               <li>Suitable Varanasi micro-markets: Lanka, Chandpur, and similar mid-density residential areas.</li>
             </ul>
@@ -312,7 +312,7 @@ const Content = () => {
                   Q4. How much investment and area are needed?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart needs 600 to 1,000 sq. ft. from approximately 18.5; Super Mart needs 1,001 to 3,000 sq. ft. from approximately ₹26.63 lakh; Hyper Mart needs approximately 3,000 to 8,000 sq. ft. with higher investment.
+                  Mini Mart needs 600 to 1,000 sq. ft. and costs ₹18.5–26 lakh; Super Mart needs 1,001 to 3,000 sq. ft. and costs ₹27–76 lakh; Hyper Mart needs 3,001 to 8,000 sq. ft. and costs ₹77 lakh–₹2 crore.
                 </p>
               </div>
 

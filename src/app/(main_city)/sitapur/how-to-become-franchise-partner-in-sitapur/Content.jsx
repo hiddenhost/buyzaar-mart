@@ -248,11 +248,11 @@ const Content = () => {
                 snacks and biscuits.
               </li>
               <li>
-                Super Mart, 1,000 to 3,000 square feet: adds dairy and fruits
+                Super Mart, 1,001?3,000 square feet: adds dairy and fruits
                 and vegetables for more frequent visits.
               </li>
               <li>
-                Hyper Mart, 3,000 to 8,000 square feet: adds gifts and toys and
+                Hyper Mart, 3,001?8,000 square feet: adds gifts and toys and
                 frozen ready-to-eat items for a wider basket.
               </li>
               <li>

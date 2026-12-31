@@ -71,7 +71,7 @@ const Content = () => {
             </h2>
             <p>What makes us Muzaffarnagar's premier new grocery store?</p>
             <ul className="list-disc list-inside ml-4 space-y-2">
-              <li><strong>Franchise Expertise:</strong> Proven model with low-risk entry from Rs. 15.25 lakhs—ideal for entrepreneurs.</li>
+              <li><strong>Franchise Expertise:</strong> Proven model with low-risk entry from Rs. 18.5 lakhs—ideal for entrepreneurs.</li>
               <li><strong>Brand Power:</strong> Stocked with HUL, Nestle, P&G, and more for instant customer pull.</li>
               <li><strong>Community Ties:</strong> Direct farmer partnerships for fresher, cheaper produce.</li>
               <li><strong>Scalable Growth:</strong> High footfall from necessity-driven groceries ensures steady returns.</li>
@@ -134,7 +134,7 @@ const Content = () => {
                   </tr>
                   <tr className="bg-gray-50 font-semibold">
                     <td className="px-4 py-3 text-sm text-gray-900">Total Investment</td>
-                    <td className="px-4 py-3 text-sm text-gray-900">₹71,40,887</td>
+                    <td className="px-4 py-3 text-sm text-gray-900">₹27 lakh?76 lakh</td>
                     <td className="px-4 py-3 text-sm text-gray-700">supermart ready to operate.</td>
                   </tr>
                 </tbody>

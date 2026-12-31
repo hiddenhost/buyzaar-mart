@@ -148,7 +148,7 @@ const Content = () => {
                 <h3 className="font-semibold text-gray-900">
                   2. What is the ideal investment for a beginner grocery store?
                 </h3>
-                <p className="mt-2">Investment depends on store size: Mini Mart (₹15–25 lakhs), Super Mart (₹25–40 lakhs), and Hyper Mart (₹40+ lakhs). Costs cover store setup, inventory, technology, and initial operations.</p>
+                <p className="mt-2">Investment depends on store size: Mini Mart (₹18.5–26 lakh), Super Mart (₹27–76 lakh), and Hyper Mart (₹77 lakh–₹2 crore). Costs cover store setup, inventory, technology, and initial operations.</p>
               </div>
 
               <div>

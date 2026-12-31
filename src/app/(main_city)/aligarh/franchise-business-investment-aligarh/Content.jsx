@@ -186,8 +186,8 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>The franchise business investment is structured around three store formats — Mini Mart, Super Mart, and Hyper Mart — allowing investors to size their commitment to their available capital.</li>
               <li>Mini Mart formats require roughly 600–1,000 sq. ft. and represent the lowest entry point into the franchise business model.</li>
-              <li>Super Mart formats require roughly 1,000–3,000 sq. ft., suited to investors seeking a mid-scale business with higher revenue potential.</li>
-              <li>Hyper Mart formats require roughly 3,000–8,000 sq. ft., aimed at investors treating this as a larger, flagship-scale business commitment.</li>
+              <li>Super Mart formats require roughly 1,001?3,000 sq. ft., suited to investors seeking a mid-scale business with higher revenue potential.</li>
+              <li>Hyper Mart formats require roughly 3,001?8,000 sq. ft., aimed at investors treating this as a larger, flagship-scale business commitment.</li>
               <li>The total franchise business investment typically includes initial stock, interior and store setup, a one-time software/POS fee, the franchise fee (inclusive of GST), and a refundable security deposit.</li>
               <li>Working capital beyond the initial investment should be planned for the first few operating months, as most retail businesses take time to reach a stable daily sales rhythm.</li>
               <li>The business is structured around an effective gross margin of 18–20%, giving investors a clear benchmark for evaluating expected returns against their investment.</li>

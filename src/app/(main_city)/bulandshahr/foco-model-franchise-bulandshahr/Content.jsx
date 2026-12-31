@@ -303,7 +303,7 @@ const Content = () => {
                 size and location.
               </li>
               <li>
-                A Mini Mart under FOCO generally starts from approximately ₹15
+                A Mini Mart under FOCO generally starts from approximately ₹18.5
                 lakh, covering setup essentials for a 600–1,000 sq. ft. store.
               </li>
               <li>

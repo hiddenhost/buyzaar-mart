@@ -32,7 +32,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "A compact 600–1000 sq ft format ideal for residential colonies and smaller towns, with typical investment ranging from 18.5 Lakh to ₹20 Lakh.",
+          "A compact 600–1000 sq ft format ideal for residential colonies and smaller towns, with typical investment ranging from 18.5 Lakh to ₹26 Lakh.",
 
       },
       {
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "What is the starting investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.",
+        text: "About 18.5 Lakh to ₹26 Lakh for a Mini Mart, depending on size and location.",
 
       },
     },
@@ -199,17 +199,17 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>A compact, low-entry-cost format ideal for residential colonies and smaller towns.</li>
               <li>Categories include grocery and staples, personal care, beverages, homecare and hygiene, stationery, and snacks and biscuits.</li>
-              <li>Typical investment ranges from 18.5 Lakh to ₹20 Lakh depending on size, arrangement, location and the work needed.</li>
+              <li>Typical investment ranges from 18.5 Lakh to ₹26 Lakh depending on size, arrangement, location and the work needed.</li>
 
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000–3000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>A wider format that adds dairy items and fruits and vegetables, giving customers a near-complete family shopping stop.</li>
               <li>Suited to busy roads and larger catchments where footfall and basket size can be higher.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000–8000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>The largest format, which also adds gifts, toys and frozen ready-to-eat products.</li>
               <li>Best for high-visibility sites with parking, where a destination-style store can attract customers from several neighbourhoods.</li>
@@ -222,7 +222,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>The investment covers stock, interior, software fee, franchise fee (inclusive of 18% GST) and a security deposit.</li>
               <li>The website&apos;s investment calculator estimates each of these heads once you select your format and area between 600 and 8,000 sq ft.</li>
-              <li>A Mini Mart usually requires 18.5 Lakh to ₹20 Lakh, and larger formats scale with area, so ask the team for a written estimate for your exact site.</li>
+              <li>A Mini Mart usually requires 18.5 Lakh to ₹26 Lakh, and larger formats scale with area, so ask the team for a written estimate for your exact site.</li>
 
               <li>Keep extra working capital for the first months of rent, salaries and electricity, since these remain with the franchisee.</li>
               <li>A minimum carpet area of 600 sq ft is required, and the premises can be owned or rented with valid documents.</li>
@@ -396,7 +396,7 @@ const Content = () => {
                   What is the starting investment?
                 </h3>
                 <p className="mt-2">
-                  About 18.5 Lakh to ₹20 Lakh for a Mini Mart, depending on size and location.
+                  About 18.5 Lakh to ₹26 Lakh for a Mini Mart, depending on size and location.
 
                 </p>
               </div>

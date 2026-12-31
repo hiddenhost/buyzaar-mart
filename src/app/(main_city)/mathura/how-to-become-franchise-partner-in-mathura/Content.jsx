@@ -372,7 +372,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Minimum investment to become a franchise partner starts from ₹15
+                Minimum investment to become a franchise partner starts from ₹18.5
                 lakh onwards, depending on the store format.
               </li>
               <li>

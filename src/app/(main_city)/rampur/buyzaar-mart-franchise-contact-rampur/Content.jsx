@@ -78,7 +78,7 @@ const faqSchema = {
       name: "Which store size can I open in Rampur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "You can choose a Mini Mart of 600–1000 sq ft, a Super Mart of 1000–3000 sq ft or a Hyper Mart of 3000–8000 sq ft, depending on your space.",
+        text: "You can choose a Mini Mart of 600–1000 sq ft, a Super Mart of 1,001?3,000 sq ft or a Hyper Mart of 3,001?8,000 sq ft, depending on your space.",
       },
     },
     {
@@ -324,7 +324,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000–3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -337,7 +337,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000–8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -615,7 +615,7 @@ const Content = () => {
                   Q3. Which store size can I open in Rampur?
                 </h3>
                 <p className="mt-2">
-                  You can choose a Mini Mart of 600–1000 sq ft, a Super Mart of 1000–3000 sq ft or a Hyper Mart of 3000–8000 sq ft, depending on your space.
+                  You can choose a Mini Mart of 600–1000 sq ft, a Super Mart of 1,001?3,000 sq ft or a Hyper Mart of 3,001?8,000 sq ft, depending on your space.
                 </p>
               </div>
 

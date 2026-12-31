@@ -47,7 +47,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Bulandshahr | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Bulandshahr, Khurja or Sikandrabad from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
+      "Start a supermarket business in Bulandshahr, Khurja or Sikandrabad from ₹18.5L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
     url: "https://www.thebuyzaarmart.com/bulandshahr",
     siteName: "The Buyzaar Mart",
     images: [
@@ -67,7 +67,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Bulandshahr | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Bulandshahr from ₹15.25L. Fast-growing NCR market. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Bulandshahr from ₹18.5L. Fast-growing NCR market. Full training + ops support. Limited slots open.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

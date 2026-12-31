@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Franchise Business Investment in Amroha | The Buyzaar Mart",
   description:
-    "Looking for a franchise business in Amroha? Buyzaar Mart Mini Mart total investment ₹15–20 lakh, 18–20% gross margin, training, POS and full support. Apply today.",
+    "Looking for a franchise business in Amroha? Buyzaar Mart Mini Mart total investment ₹18.5–26 lakhakh, 18–20% gross margin, training, POS and full support. Apply today.",
   keywords: [
     "franchise business investment Amroha",
     "franchise business in Amroha",
@@ -40,7 +40,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise Business Investment in Amroha | The Buyzaar Mart",
     description:
-      "Looking for a franchise business in Amroha? Buyzaar Mart Mini Mart total investment ₹15–20 lakh, 18–20% gross margin, training, POS and full support. Apply today.",
+      "Looking for a franchise business in Amroha? Buyzaar Mart Mini Mart total investment ₹18.5–26 lakhakh, 18–20% gross margin, training, POS and full support. Apply today.",
     url: "https://www.thebuyzaarmart.com/amroha/franchise-business-investment-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,7 +58,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Franchise Business Investment in Amroha | The Buyzaar Mart",
     description:
-      "Looking for a franchise business in Amroha? Buyzaar Mart Mini Mart total investment ₹15–20 lakh, 18–20% gross margin, training, POS and full support. Apply today.",
+      "Looking for a franchise business in Amroha? Buyzaar Mart Mini Mart total investment ₹18.5–26 lakhakh, 18–20% gross margin, training, POS and full support. Apply today.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

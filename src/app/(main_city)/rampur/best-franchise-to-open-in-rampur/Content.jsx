@@ -70,7 +70,7 @@ const faqSchema = {
       name: "What is the total investment for a Buyzaar Mart?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.",
+        text: "The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹26 Lakh, depending on size and location.",
 
       },
     },
@@ -313,10 +313,10 @@ const Content = () => {
                 The Mini Mart covers 600–1000 sq ft and carries personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits. It suits neighbourhood locations and first-time owners.
               </li>
               <li>
-                The Super Mart covers 1000–3000 sq ft and adds dairy items and fruits and vegetables, which bring families in more often.
+                The Super Mart covers 1,001?3,000 sq ft and adds dairy items and fruits and vegetables, which bring families in more often.
               </li>
               <li>
-                The Hyper Mart covers 3000–8000 sq ft and adds gifts, toys and frozen ready-to-eat items for large premises on prime roads.
+                The Hyper Mart covers 3,001?8,000 sq ft and adds gifts, toys and frozen ready-to-eat items for large premises on prime roads.
               </li>
               <li>
                 A minimum of 600 sq ft of carpet area is required, and the site survey checks whether local demand supports the format you choose.
@@ -331,7 +331,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The Buyzaar Mart franchise starts from 18.5 Lakh as a total investment. The FAQ page says a Mini Mart of 600–1000 sq ft might range between 18.5 Lakh and ₹20 Lakh, depending on size, layout and location.
+                The Buyzaar Mart franchise starts from 18.5 Lakh as a total investment. The FAQ page says a Mini Mart of 600–1000 sq ft might range between 18.5 Lakh and ₹26 Lakh, depending on size, layout and location.
 
               </li>
               <li>
@@ -502,7 +502,7 @@ const Content = () => {
                   Q2. What is the total investment for a Buyzaar Mart?
                 </h3>
                 <p className="mt-2">
-                  The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.
+                  The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹26 Lakh, depending on size and location.
 
                 </p>
               </div>

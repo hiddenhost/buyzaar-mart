@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Invest in Grocery Franchise in Amroha | Buyzaar Mart",
   description:
-    "Planning to invest in a grocery franchise in Amroha? Compare models, formats, risks and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply today.",
+    "Planning to invest in a grocery franchise in Amroha? Compare models, formats, risks and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply today.",
   keywords: [
     "invest in grocery franchise in Amroha",
     "how to invest in grocery franchise Amroha",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "How to Invest in Grocery Franchise in Amroha | Buyzaar Mart",
     description:
-      "Planning to invest in a grocery franchise in Amroha? Compare models, formats, risks and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply today.",
+      "Planning to invest in a grocery franchise in Amroha? Compare models, formats, risks and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply today.",
     url: "https://www.thebuyzaarmart.com/amroha/how-to-invest-in-grocery-franchise-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,7 +59,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Invest in Grocery Franchise in Amroha | Buyzaar Mart",
     description:
-      "Planning to invest in a grocery franchise in Amroha? Compare models, formats, risks and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply today.",
+      "Planning to invest in a grocery franchise in Amroha? Compare models, formats, risks and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply today.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

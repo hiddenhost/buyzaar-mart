@@ -226,7 +226,7 @@ const Content = () => {
               </table>
             </div>
             <p className="font-semibold mt-2">
-              Total approximate investment | ₹15,00,000 – ₹22,87,857 | Typical range for a The Buyzaar Mart Mini Mart in small-town markets like Muzaffarnagar
+              Total approximate investment | ₹18,50,000 – ₹26,00,000 | Typical range for a Buyzaar Mart Mini Mart in small-town markets like Muzaffarnagar
             </p>
 
             <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">
@@ -337,7 +337,7 @@ const Content = () => {
                   5. How much does it cost to open a Mini Mart in Muzaffarnagar with The Buyzaar Mart?
                 </h3>
                 <p className="text-sm">
-                  The investment for a Mini Mart with The Buyzaar Mart starts from a manageable range (around ₹15-20 lakhs or as per official plan), depending on store size, location, and lease terms.
+                  The investment for a Mini Mart with The Buyzaar Mart ranges from ₹18.5 lakh to ₹26 lakh, depending on store size, location, and lease terms.
                 </p>
               </div>
 

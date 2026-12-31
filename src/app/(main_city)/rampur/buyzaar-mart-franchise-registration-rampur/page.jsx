@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Buyzaar Mart Franchise Registration Rampur | Checklist",
   description:
-    "Buyzaar Mart franchise registration in Rampur? Use this checklist for documents, declaration, site survey, ₹15-20 lakh Mini Mart investment and support.",
+    "Buyzaar Mart franchise registration in Rampur? Use this checklist for documents, declaration, site survey, ₹18.5–26 lakhakh Mini Mart investment and support.",
   keywords: [
     "Buyzaar Mart franchise registration Rampur",
     "franchise registration checklist",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "Buyzaar Mart Franchise Registration Rampur | Checklist",
     description:
-      "Buyzaar Mart franchise registration in Rampur? Use this checklist for documents, declaration, site survey, ₹15-20 lakh Mini Mart investment and support.",
+      "Buyzaar Mart franchise registration in Rampur? Use this checklist for documents, declaration, site survey, ₹18.5–26 lakhakh Mini Mart investment and support.",
     url: "https://www.thebuyzaarmart.com/rampur/buyzaar-mart-franchise-registration-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Buyzaar Mart Franchise Registration Rampur | Checklist",
     description:
-      "Buyzaar Mart franchise registration in Rampur? Use this checklist for documents, declaration, site survey, ₹15-20 lakh Mini Mart investment and support.",
+      "Buyzaar Mart franchise registration in Rampur? Use this checklist for documents, declaration, site survey, ₹18.5–26 lakhakh Mini Mart investment and support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

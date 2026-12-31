@@ -231,7 +231,7 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart:</strong> Roughly 600–1,000 sq ft. Lower investment, simpler stock and quicker setup make it a practical start for first-time owners.</li>
-              <li><strong>Super Mart:</strong> Roughly 1,000–3,000 sq ft. A wider range can raise average bill value in busy roads and larger societies.</li>
+              <li><strong>Super Mart:</strong> Roughly 1,001?3,000 sq ft. A wider range can raise average bill value in busy roads and larger societies.</li>
               <li><strong>Hyper Mart:</strong> 3,000 sq ft and above. Bigger scale and higher bulk potential, but also higher stock, staff and rent needs.</li>
               <li>The most profitable format is the one that matches your location and capital, not simply the biggest one.</li>
             </ul>

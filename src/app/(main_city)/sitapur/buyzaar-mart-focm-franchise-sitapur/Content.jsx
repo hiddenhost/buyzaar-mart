@@ -96,14 +96,14 @@ const sections = [
       {
         title: "Super Mart",
         items: [
-          "A Super Mart uses 1,000 to 3,000 square feet and adds dairy items and fruits and vegetables to the Mini Mart range.",
+          "A Super Mart uses 1,001?3,000 square feet and adds dairy items and fruits and vegetables to the Mini Mart range.",
           "It suits busy roads where customers prefer a larger basket, but fresh items need daily care to control wastage.",
         ],
       },
       {
         title: "Hyper Mart",
         items: [
-          "A Hyper Mart uses 3,000 to 8,000 square feet and further adds gifts, toys and frozen ready-to-eat products.",
+          "A Hyper Mart uses 3,001?8,000 square feet and further adds gifts, toys and frozen ready-to-eat products.",
           "It needs strong footfall, parking and larger working capital, so test the demand before choosing it.",
         ],
       },

@@ -147,8 +147,8 @@ const Content = () => {
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900 border-r border-gray-300">Total Estimated Investment</td>
-                  <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900 border-r border-gray-300">₹15 – ₹23 Lakhs</td>
-                  <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">₹ 71,40,887</td>
+                  <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900 border-r border-gray-300">₹18.5 – ₹26 Lakhs</td>
+                  <td className="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-900">₹ 27 lakh?76 lakh</td>
                 </tr>
               </tbody>
             </table>

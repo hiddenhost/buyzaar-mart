@@ -67,7 +67,7 @@ const faqSchema = {
       name: "How much does it cost in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart typically costs ₹15–20 lakh. Super Mart and Hyper Mart cost more, depending on size.",
+        text: "Mini Mart typically costs ₹18.5–26 lakhakh. Super Mart and Hyper Mart cost more, depending on size.",
       },
     },
     {
@@ -91,7 +91,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart needs 600–1000 sq ft, Super Mart 1000–3000 sq ft and Hyper Mart 3000–8000 sq ft. The minimum carpet area is 600 sq ft.",
+        text: "Mini Mart needs 600–1000 sq ft, Super Mart 1,001?3,000 sq ft and Hyper Mart 3,001?8,000 sq ft. The minimum carpet area is 600 sq ft.",
       },
     },
     {
@@ -247,7 +247,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                This is the entry level, built for colony lanes, society shops and neighbourhood units. Typical investment is 18.5 Lakh to ₹20 lakh.
+                This is the entry level, built for colony lanes, society shops and neighbourhood units. Typical investment is 18.5 Lakh to ₹26 lakh.
 
               </li>
               <li>
@@ -256,7 +256,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000–3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -269,7 +269,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000–8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -347,7 +347,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Mini Mart investment typically ranges from 18.5 Lakh to ₹20 lakh. Store size, interior needs and location decide the final amount.
+                Mini Mart investment typically ranges from 18.5 Lakh to ₹26 lakh. Store size, interior needs and location decide the final amount.
 
               </li>
               <li>
@@ -499,7 +499,7 @@ const Content = () => {
                   How much does it cost in Aligarh?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart typically costs ₹15–20 lakh. Super Mart and Hyper Mart cost more, depending on size.
+                  Mini Mart typically costs ₹18.5–26 lakhakh. Super Mart and Hyper Mart cost more, depending on size.
                 </p>
               </div>
 
@@ -526,7 +526,7 @@ const Content = () => {
                   How much space do I need?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart needs 600–1000 sq ft, Super Mart 1000–3000 sq ft and Hyper Mart 3000–8000 sq ft. The minimum carpet area is 600 sq ft.
+                  Mini Mart needs 600–1000 sq ft, Super Mart 1,001?3,000 sq ft and Hyper Mart 3,001?8,000 sq ft. The minimum carpet area is 600 sq ft.
                 </p>
               </div>
 

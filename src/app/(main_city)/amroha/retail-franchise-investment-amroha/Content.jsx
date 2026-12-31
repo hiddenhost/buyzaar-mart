@@ -61,7 +61,7 @@ const faqSchema = {
       name: "What is the total retail franchise investment in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Buyzaar Mart franchise starts from a total of 18.5 Lakh, and a Mini Mart generally falls within 18.5 Lakh to ₹20 lakh depending on size and location.",
+        text: "The Buyzaar Mart franchise starts from a total of 18.5 Lakh, and a Mini Mart generally falls within 18.5 Lakh to ₹26 lakh depending on size and location.",
 
       },
     },
@@ -476,7 +476,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000-3000 sq ft) and Hyper Mart (3000-8000 sq ft)
+              Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -702,7 +702,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Buyzaar Mart franchise starts from a total of 18.5 Lakh,
-                  and a Mini Mart generally falls within 18.5 Lakh to ₹20 lakh
+                  and a Mini Mart generally falls within 18.5 Lakh to ₹26 lakh
 
                   depending on size and location.
                 </p>

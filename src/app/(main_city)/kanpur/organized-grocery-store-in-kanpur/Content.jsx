@@ -309,7 +309,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Mini Mart</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: 600–1,000 sq. ft.</li>
-              <li>Total estimated investment: approximately ₹15.2 lakh–₹24+ lakh, with 18.5 Lakh commonly cited as the starting investment.</li>
+              <li>Total estimated investment for a Mini Mart is approximately ₹18.5–26 lakh, depending on store size and location.</li>
 
             </ul>
 
@@ -317,7 +317,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: 1,001–3,000 sq. ft.</li>
               <li>Format: Full-service neighbourhood supermarket covering grocery and staples, dairy, bakery, personal care, beverages, snacks, household essentials, fresh produce, frozen foods, and stationery.</li>
-              <li>Indicative investment range: approximately ₹26.6 lakh and above, scaling with chosen area, stock depth, and interior specification.</li>
+              <li>Indicative investment range: ₹27–76 lakh, scaling with chosen area, stock depth, and interior specification.</li>
               <li>Well suited to: Kanpur localities like Govind Nagar, Kidwai Nagar, Kalyanpur, Armapur Estate, Shyam Nagar, Rama Devi, Rawatpur, and Vikas Nagar.</li>
             </ul>
 
@@ -325,7 +325,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: 3,001–8,000 sq. ft.</li>
               <li>Format: Full department-style supermarket with maximum product breadth and highest stock depth.</li>
-              <li>Indicative investment range: approximately ₹80 lakh or more, depending on final area and specific Kanpur location.</li>
+              <li>Indicative investment range: ₹77 lakh–₹2 crore, depending on final area and specific Kanpur location.</li>
               <li>Well suited to: High-density commercial or mixed-use spaces capable of drawing footfall from a wider catchment area.</li>
             </ul>
 

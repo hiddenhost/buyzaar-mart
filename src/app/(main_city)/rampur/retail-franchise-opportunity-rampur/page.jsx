@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Retail Franchise Opportunity in Rampur | Buyzaar Mart",
   description:
-    "Explore a retail franchise opportunity in Rampur. See how organised retail works, store formats, the ₹15-20 lakh Mini Mart investment and how to apply.",
+    "Explore a retail franchise opportunity in Rampur. See how organised retail works, store formats, the ₹18.5–26 lakhakh Mini Mart investment and how to apply.",
   keywords: [
     "retail franchise opportunity Rampur",
     "retail franchise in Rampur",
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Retail Franchise Opportunity in Rampur | Buyzaar Mart",
     description:
-      "Explore a retail franchise opportunity in Rampur. See how organised retail works, store formats, the ₹15-20 lakh Mini Mart investment and how to apply.",
+      "Explore a retail franchise opportunity in Rampur. See how organised retail works, store formats, the ₹18.5–26 lakhakh Mini Mart investment and how to apply.",
     url: "https://www.thebuyzaarmart.com/rampur/retail-franchise-opportunity-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Retail Franchise Opportunity in Rampur | Buyzaar Mart",
     description:
-      "Explore a retail franchise opportunity in Rampur. See how organised retail works, store formats, the ₹15-20 lakh Mini Mart investment and how to apply.",
+      "Explore a retail franchise opportunity in Rampur. See how organised retail works, store formats, the ₹18.5–26 lakhakh Mini Mart investment and how to apply.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

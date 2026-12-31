@@ -62,7 +62,7 @@ const Content = () => {
                 <strong>Your monthly operating budget:</strong> Beyond the initial investment, you need to sustain the store for the first 2–3 months before it achieves steady revenue. This means staff salaries, rent, electricity bills, utility costs, and restocking expenses. Keep a working capital buffer of at least 2–3 months of operating expenses separate from your investment capital.
               </li>
               <li>
-                <strong>Your investment range for Ghaziabad:</strong> Franchise opportunities in Ghaziabad start from as low as ₹5–10 Lakhs and can go up significantly based on the brand and format. For a well-supported retail franchise at the neighbourhood store level — like The Buyzaar Mart — the investment range is ₹10 Lakh to ₹20 Lakh, which covers store setup, branding, initial inventory, technology, and support.
+                <strong>Your investment range for Ghaziabad:</strong> Franchise opportunities in Ghaziabad vary by brand and format. For The Buyzaar Mart, the Mini Mart range is ₹18.5 lakh to ₹26 lakh, Super Mart is ₹27 lakh to ₹76 lakh, and Hyper Mart is ₹77 lakh to ₹2 crore, covering store setup, branding, initial inventory, technology, and support.
               </li>
               <li>
                 <strong>Your break-even horizon:</strong> Most grocery and convenience retail franchise models now enable breakeven within 12 to 24 months, with average margins typically falling between 12% and 25% depending on scale and operations. High-footfall residential locations in Ghaziabad tend to achieve faster breakeven.
@@ -255,7 +255,7 @@ const Content = () => {
                 The brand is actively expanding in Ghaziabad and surrounding NCR areas — meaning you are not a footnote in a national rollout but a priority franchise partner in a city the brand is focused on growing in.
               </li>
               <li>
-                The investment of ₹10 Lakh to ₹20 Lakh is among the most accessible for a full-featured, well-supported retail franchise in the daily-needs segment in India.
+                The Mini Mart investment of ₹18.5 lakh to ₹26 lakh is among the most accessible for a full-featured, well-supported retail franchise in the daily-needs segment in India.
               </li>
               <li>
                 The hassle-free expired and damaged goods return policy protects your capital from the biggest operational risk in FMCG and grocery retail.
@@ -315,7 +315,7 @@ const Content = () => {
                   What is the minimum investment to open a retail franchise in Ghaziabad?
                 </h3>
                 <p className="text-sm">
-                  Franchise opportunities in Ghaziabad start from as low as ₹15 to₹20 Lakhs depending on the brand and format. The Buyzaar Mart&apos;s investment range is ₹10 Lakh to ₹20 Lakh for a complete neighbourhood convenience store franchise.
+                  The Buyzaar Mart Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh. Super Mart formats range from ₹27 lakh to ₹76 lakh, and Hyper Mart formats from ₹77 lakh to ₹2 crore, depending on store size and location.
                 </p>
               </div>
 

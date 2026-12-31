@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What is the investment range for the FOCO model?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Roughly 18.5s to ₹78.89 lakhs and above, depending on the store format chosen.",
+        text: "Investment ranges from ₹18.5–26 lakh for Mini Mart to ₹77 lakh–₹2 crore for Hyper Mart, depending on the store format chosen.",
       },
     },
     {
@@ -221,13 +221,13 @@ const Content = () => {
             </p>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart: 600–1,000 sq. ft. Entry-level investment starts around 18.5s, covering stock, interior, software fee, franchise fee, and security deposit.</li>
-              <li>Super Mart: 1,001–3,000 sq. ft. Entry-level investment starts around ₹26.63 lakhs for this mid-sized format.</li>
-              <li>Hyper Mart: 3,001–8,000 sq. ft. Entry-level investment starts around ₹78.89 lakhs, scaling higher for larger outlets closer to 8,000 sq. ft.</li>
+              <li>Mini Mart: 600–1,000 sq. ft. Entry-level investment starts around ₹18.5 lakh, covering stock, interior, software fee, franchise fee, and security deposit.</li>
+              <li>Super Mart: 1,001–3,000 sq. ft. Entry-level investment starts around ₹27 lakhs for this mid-sized format.</li>
+              <li>Hyper Mart: 3,001–8,000 sq. ft. Investment ranges from ₹77 lakh to ₹2 crore, scaling with store size.</li>
             </ul>
 
             <p>
-              Overall, across all three formats, the investment range spans roughly 18.5s to ₹78.89 lakhs and above, and the area requirement ranges from 600 sq. ft. to 8,000 sq. ft., depending on the format chosen.
+              Overall, investments range from ₹18.5 lakh for Mini Mart to ₹2 crore for Hyper Mart, and the area requirement ranges from 600 sq. ft. to 8,000 sq. ft.
 
             </p>
 
@@ -356,7 +356,7 @@ const Content = () => {
                   What is the investment range for the FOCO model?
                 </h3>
                 <p className="mt-2">
-                  Roughly 18.5s to ₹78.89 lakhs and above, depending on the store format chosen.
+                  Investment ranges from ₹18.5–26 lakh for Mini Mart to ₹77 lakh–₹2 crore for Hyper Mart, depending on the store format chosen.
                 </p>
               </div>
 

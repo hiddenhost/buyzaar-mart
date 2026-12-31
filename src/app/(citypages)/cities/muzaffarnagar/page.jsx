@@ -4,7 +4,7 @@ import Content from "./Content";
 export const metadata = {
   title: "Buyzaar Mart Franchise in Muzaffarnagar | Supermarket Franchise Opportunity",
   description:
-    "Open a profitable Buyzaar Mart supermarket franchise in Muzaffarnagar. Investment: ₹15-25 lakhs. Complete training, supply chain support, and marketing assistance. Apply now!",
+    "Open a profitable Buyzaar Mart supermarket franchise in Muzaffarnagar. Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, with larger formats up to ₹2 crore. Complete training and supply chain support.",
   keywords: [
     "buyzaar mart franchise muzaffarnagar",
     "supermarket franchise muzaffarnagar",
@@ -22,7 +22,7 @@ export const metadata = {
   openGraph: {
     title: "Buyzaar Mart Franchise in Muzaffarnagar | Supermarket Franchise Opportunity",
     description:
-      "Open a profitable Buyzaar Mart supermarket franchise in Muzaffarnagar. Investment: ₹15-25 lakhs. Complete training, supply chain support, and marketing assistance.",
+      "Open a profitable Buyzaar Mart supermarket franchise in Muzaffarnagar. Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, with larger formats up to ₹2 crore. Complete training and supply chain support.",
     url: "https://www.thebuyzaarmart.com/cities/muzaffarnagar",
     siteName: "The Buyzaar Mart",
     images: [

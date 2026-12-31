@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Best Franchise to Open in Amroha | The Buyzaar Mart",
   description:
-    "Looking for the best franchise to open in Amroha? Start a Buyzaar Mart supermarket. Investment ₹15–20 lakh, 18–20% margin, full support.",
+    "Looking for the best franchise to open in Amroha? Start a Buyzaar Mart supermarket. Investment ₹18.5–26 lakhakh, 18–20% margin, full support.",
   keywords: [
     "best franchise to open in amroha",
     "best franchise in amroha",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "Best Franchise to Open in Amroha | The Buyzaar Mart",
     description:
-      "Looking for the best franchise to open in Amroha? Start a Buyzaar Mart supermarket. Investment ₹15–20 lakh, 18–20% margin, full support.",
+      "Looking for the best franchise to open in Amroha? Start a Buyzaar Mart supermarket. Investment ₹18.5–26 lakhakh, 18–20% margin, full support.",
     url: "https://www.thebuyzaarmart.com/amroha/best-franchise-to-open-in-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Best Franchise to Open in Amroha | The Buyzaar Mart",
     description:
-      "Looking for the best franchise to open in Amroha? Start a Buyzaar Mart supermarket. Investment ₹15–20 lakh, 18–20% margin, full support.",
+      "Looking for the best franchise to open in Amroha? Start a Buyzaar Mart supermarket. Investment ₹18.5–26 lakhakh, 18–20% margin, full support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

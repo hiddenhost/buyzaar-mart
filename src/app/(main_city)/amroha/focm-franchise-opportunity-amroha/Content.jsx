@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "FOCM Franchise Opportunity in Amroha | The Buyzaar Mart",
   description:
-    "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹15–20 lakh, 18–20% margin, full training and support.",
+    "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹18.5–26 lakhakh, 18–20% margin, full training and support.",
   url: "https://www.thebuyzaarmart.com/amroha/focm-franchise-opportunity-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -66,7 +66,7 @@ const faqSchema = {
       name: "What is the total investment in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹20 lakh in total, depending on size, location and work required.",
+        text: "A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹26 lakh in total, depending on size, location and work required.",
       },
     },
     {
@@ -181,7 +181,7 @@ const Content = () => {
               Total Investment for the FOCM Opportunity
             </h2>
             <ul className="list-disc space-y-2 pl-6">
-              <li>The total investment for a Buyzaar Mart Mini Store (600–1000 sq ft) typically ranges from 18.5 to ₹20 lakh, depending on store size and arrangement, location and the amount of work required.</li>
+              <li>The total investment for a Buyzaar Mart Mini Store (600–1000 sq ft) typically ranges from 18.5 to ₹26 lakh, depending on store size and arrangement, location and the amount of work required.</li>
               <li>Larger Super Mart and Hyper Mart formats require a higher total, which the franchise team can calculate once your premises and format are confirmed.</li>
               <li>Running costs such as rent, staff salaries and electricity are separate from the franchise investment, so plan your working capital for the early months of operation.</li>
               <li>Ask for a written estimate for your Amroha property so that you can evaluate the whole commitment before you sign.</li>
@@ -202,8 +202,8 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart (600–1000 sq ft):</strong> Suited to residential colonies and neighbourhood lanes, with personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits.</li>
-              <li><strong>Super Mart (1000–3000 sq ft):</strong> Adds dairy items and fruits and vegetables, making it a stronger fit for main roads and busy markets.</li>
-              <li><strong>Hyper Mart (3000–8000 sq ft):</strong> The widest range, including gifts and toys and frozen ready-to-eat items, built for larger premises and destination shopping.</li>
+              <li><strong>Super Mart (1,001?3,000 sq ft):</strong> Adds dairy items and fruits and vegetables, making it a stronger fit for main roads and busy markets.</li>
+              <li><strong>Hyper Mart (3,001?8,000 sq ft):</strong> The widest range, including gifts and toys and frozen ready-to-eat items, built for larger premises and destination shopping.</li>
               <li>The minimum carpet area is 600 square feet, and the company recommends the right format after surveying your proposed Amroha site.</li>
             </ul>
 
@@ -296,7 +296,7 @@ const Content = () => {
                   What is the total investment in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹20 lakh in total, depending on size, location and work required.
+                  A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹26 lakh in total, depending on size, location and work required.
                 </p>
               </div>
 

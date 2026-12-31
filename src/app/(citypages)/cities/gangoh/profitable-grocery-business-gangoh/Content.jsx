@@ -132,7 +132,7 @@ const Content = () => {
               <li>Security Deposit</li>
             </ul>
 
-            <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">Super Mart — 1,000 to 3,000 Sq. Ft.</h3>
+            <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">Super Mart — 1,001?3,000 Sq. Ft.</h3>
             <p>
               The Super Mart is the mid-range format for entrepreneurs who want a broader product range and higher daily revenue potential. It includes everything in the Mini Mart plus Dairy Items and Fresh Fruits & Vegetables — two high-demand, high-footfall categories that drive customers into stores multiple times a week.
             </p>
@@ -140,7 +140,7 @@ const Content = () => {
               A Super Mart in Gangoh is ideal for main market areas, near bus stands, or in neighborhoods with higher population density. The larger floor space also allows for better in-store display, promotional zones, and a more immersive shopping experience.
             </p>
 
-            <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">Hyper Mart — 3,000 to 8,000 Sq. Ft.</h3>
+            <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">Hyper Mart — 3,001?8,000 Sq. Ft.</h3>
             <p>
               The Hyper Mart is the premium format — a full-scale neighborhood supermarket that competes directly with organized retail chains. In addition to everything the Super Mart carries, it adds Gifts & Toys and Frozen Ready-to-Eat categories, making it a one-stop destination for families.
             </p>
@@ -219,7 +219,7 @@ const Content = () => {
               <div>
                 <h3 className="font-semibold text-gray-900 text-lg">Q1. What is the minimum investment required to open a Buyzaar Mart grocery franchise in Gangoh?</h3>
                 <p className="mt-2">
-                  The investment depends on the store format you choose. A Mini Mart (600–1,000 sq. ft.) requires the lowest capital and covers franchise fees, opening stock, interior setup, software, and security deposit. A Hyper Mart (3,000–8,000 sq. ft.) requires higher investment but offers larger revenue potential. Visit{" "}
+                  The investment depends on the store format you choose. A Mini Mart (600–1,000 sq. ft.) requires the lowest capital and covers franchise fees, opening stock, interior setup, software, and security deposit. A Hyper Mart (3,001?8,000 sq. ft.) requires higher investment but offers larger revenue potential. Visit{" "}
                   <a href="https://www.thebuyzaarmart.com" className="text-green-600 hover:underline">thebuyzaarmart.com</a> for exact current figures using the investment calculator.
                 </p>
               </div>

@@ -58,7 +58,7 @@ const faqSchema = {
       name: "How much does it cost to open a Mini Mart franchise with The Buyzaar Mart in Lucknow?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment for a Mini Mart starts from approximately 18.5 Lakh for a 300 sq ft store and can go up to ₹25 lakh for an 800 sq ft store, depending on setup scope, opening stock, and location.",
+        text: "The total investment for a Mini Mart (600–1,000 sq. ft.) ranges from ₹18.5 lakh to ₹26 lakh, depending on setup scope, opening stock, and location.",
 
       },
     },
@@ -406,10 +406,9 @@ const Content = () => {
                   Mart in Lucknow?
                 </h3>
                 <p className="mt-2">
-                  The total investment for a Mini Mart starts from approximately 18.5 Lakh
-
-                  for a 300 sq ft store and can go up to ₹25 lakh for an 800 sq ft store,
-                  depending on setup scope, opening stock, and location.
+                  The total investment for a Mini Mart (600–1,000 sq. ft.) ranges from
+                  ₹18.5 lakh to ₹26 lakh, depending on setup scope, opening stock, and
+                  location.
                 </p>
               </div>
 

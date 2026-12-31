@@ -193,8 +193,8 @@ const Content = () => {
             </h2>
             <ul className="list-disc pl-5 space-y-2">
               <li>Mini Mart (600-1000 sqft): The most natural fit for a daily needs-focused store, sized for residential colony locations such as Tagore Town, Colonyganj, or Allahpur — covering the core daily needs categories efficiently within a compact footprint.</li>
-              <li>Super Mart (1000-3000 sqft): A larger daily needs offering suited to main market roads and busier commercial pockets such as Naini or George Town, expanding the product range while still anchored around daily essentials.</li>
-              <li>Hyper Mart (3000-8000 sqft): The most comprehensive daily needs destination, suited for high-traffic zones like Civil Lines or developing belts in Jhusi, offering the widest range across staples, FMCG, dairy, and household categories.</li>
+              <li>Super Mart (1,001?3,000 sqft): A larger daily needs offering suited to main market roads and busier commercial pockets such as Naini or George Town, expanding the product range while still anchored around daily essentials.</li>
+              <li>Hyper Mart (3,001?8,000 sqft): The most comprehensive daily needs destination, suited for high-traffic zones like Civil Lines or developing belts in Jhusi, offering the widest range across staples, FMCG, dairy, and household categories.</li>
               <li>Regardless of format, the daily needs category remains the core revenue driver, with format size primarily affecting how broad the surrounding product range can be.</li>
             </ul>
 

@@ -235,7 +235,7 @@ const Content = () => {
                     <strong>Security Deposit (Refundable):</strong> ₹ 4,45,887
                   </li>
                   <li>
-                    <strong>Total Estimated Investment:</strong> ₹ 71,40,887
+                    <strong>Total Estimated Investment:</strong> ₹ 27 lakh?76 lakh
                   </li>
                 </ul>
               </div>
@@ -462,7 +462,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The minimum investment for a Mini Mart franchise usually
-                  starts around ₹15 to 18 lakhs. The exact amount can vary
+                  starts at ₹18.5 lakh and ranges up to ₹26 lakh. The exact amount can vary
                   depending on site size, location conditions, and setup scope.
                 </p>
               </div>

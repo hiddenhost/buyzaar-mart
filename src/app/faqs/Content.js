@@ -46,12 +46,12 @@ export default function FAQPage() {
       faqs: [
         {
           question: "How Much Money Do I need to Start a The Buyzaar Mart?",
-          answer: "Your total investment might range between 18.5 Lakhs to ₹20 lakhs, to start a TThe Buyzaar Mart Mini Store (600-1000 sq ft). However, the total investment required is also dependent on store size and arrangement, location, and the amount of work to be done in it."
+          answer: "The total investment for a Buyzaar Mart Mini Mart (600–1,000 sq. ft.) ranges from ₹18.5 lakh to ₹26 lakh. The exact amount depends on location and setup requirements."
 
         },
         {
           question: "How much Space is needed for a The Buyzaar Mart Franchise?",
-          answer: "Mini Mart 600 - 1000 square feet, Super Mart 1000 - 3000 square feet, Hyper Mart 3000+ square feet. Note: A minimum of 600 square feet of carpet Area is required."
+          answer: "Mini Mart: 600–1,000 sq. ft.; Super Mart: 1,001–3,000 sq. ft.; Hyper Mart: 3,001–8,000 sq. ft."
         },
         {
           question: "What profit Margin Can I expect from The Buyzaar Mart?",

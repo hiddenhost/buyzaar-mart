@@ -4,7 +4,7 @@ import Content from "./Content";
 export const metadata = {
   title: "Buyzaar Mart Franchise in Noida | Premium Supermarket Franchise NCR",
   description:
-    "Launch a premium Buyzaar Mart supermarket franchise in Noida. Investment ₹35-75 lakhs. Monthly revenue up to ₹60 lakhs. Complete support for NCR's most lucrative market. Apply now!",
+    "Launch a premium Buyzaar Mart supermarket franchise in Noida. Investment ranges from ₹18.5 lakh to ₹2 crore across Mini, Super, and Hyper Mart formats. Complete support for NCR's most lucrative market. Apply now!",
   keywords: [
     "buyzaar mart franchise noida",
     "supermarket franchise noida",

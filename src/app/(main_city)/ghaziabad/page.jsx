@@ -8,7 +8,7 @@ export const metadata = {
 
   // ✅ DESCRIPTION — 154 chars | Keyword + USP + CTA + urgency
   description:
-    "Own a Buyzaar Mart franchise in Ghaziabad from ₹18,50,000 Lakhs. Earn ₹18–30L/month in NCR's top retail market. Full support included. Limited slots — apply now!",
+    "Own a Buyzaar Mart franchise in Ghaziabad from ₹18.5 lakh. Mini Mart investment ranges up to ₹26 lakh, with Super and Hyper Mart formats available. Full support included.",
 
  
   keywords: [
@@ -37,7 +37,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Ghaziabad | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Indirapuram, Vaishali or Vasundhara from ₹14.7L. Earn up to ₹30L/month with Buyzaar Mart. Apply today.",
+      "Start a supermarket business in Indirapuram, Vaishali or Vasundhara with Buyzaar Mart Mini Mart investment from ₹18.5 lakh to ₹26 lakh. Apply today.",
     url: "https://www.thebuyzaarmart.com/ghaziabad",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Ghaziabad | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Ghaziabad from ₹14.7L. High-footfall NCR market. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Ghaziabad with Mini Mart investment from ₹18.5 lakh to ₹26 lakh. High-footfall NCR market with full training and operations support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

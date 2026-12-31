@@ -325,7 +325,7 @@ const Content = () => {
                 FOCO, Franchise Owned Company Operated, suits investors who prefer a hands-off role, starts from 2,000 sq ft and runs on a 10-year agreement, with around 10 percent revenue share on monthly sales as shown on the website.
               </li>
               <li>
-                Mini Mart covers 600 to 1,000 sq ft, Super Mart covers 1,000 to 3,000 sq ft, and Hyper Mart covers 3,000 to 8,000 sq ft, with product ranges growing as the store size increases.
+                Mini Mart covers 600 to 1,000 sq ft, Super Mart covers 1,001?3,000 sq ft, and Hyper Mart covers 3,001?8,000 sq ft, with product ranges growing as the store size increases.
               </li>
             </ul>
 

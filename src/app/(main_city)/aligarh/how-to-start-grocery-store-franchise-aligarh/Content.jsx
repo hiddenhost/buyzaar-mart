@@ -31,7 +31,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "A compact grocery franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs 15.2–26.5 lakh.",
+          "A compact grocery franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs. 18.5–26 lakh.",
       },
       {
         "@type": "Offer",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "How much investment is needed to start a grocery franchise in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment typically ranges from Rs 15.2–26.5 lakh for a Mini Mart, up to Rs 78.8–2 crore for a Hyper Mart, depending on the format chosen.",
+        text: "Investment typically ranges from Rs. 18.5–26 lakh for a Mini Mart, up to Rs 78.8–2 crore for a Hyper Mart, depending on the format chosen.",
       },
     },
     {
@@ -66,7 +66,7 @@ const faqSchema = {
       name: "What is the minimum space required for a franchise store?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart needs around 600–1,000 sq. ft., while larger formats like Super Mart and Hyper Mart require up to 3,000+ sq. ft.",
+        text: "A Mini Mart needs around 600–1,000 sq. ft., while larger formats like Super Mart and Hyper Mart require up to 3,001?8,000 sq. ft.",
       },
     },
     {
@@ -289,7 +289,7 @@ const Content = () => {
                 <span className="font-semibold">Mini Mart:</span> Ideal for
                 compact neighborhood locations. This format needs around
                 600–1,000 sq. ft. of retail space and an investment in the range
-                of Rs 15.2-26.5 lakh, including the brand fee. It suits residential
+                of Rs. 18.5–26 lakh, including the brand fee. It suits residential
                 colonies and mid-density markets where footfall is steady but
                 space is limited.
               </li>
@@ -535,7 +535,7 @@ const Content = () => {
                   franchise in Aligarh?
                 </h3>
                 <p className="mt-2">
-                  Investment typically ranges from Rs 15.2–26.5 lakh for a Mini
+                  Investment typically ranges from Rs. 18.5–26 lakh for a Mini
                   Mart, up to Rs 78.8–2 crore for a Hyper Mart, depending on the
                   format chosen.
                 </p>

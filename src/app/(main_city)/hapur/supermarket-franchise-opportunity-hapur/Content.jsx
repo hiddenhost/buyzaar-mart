@@ -70,7 +70,7 @@ const faqSchema = {
       name: "Which formats are supermarket-scale?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Super Mart (1,000–3,000 sq ft) and Hyper Mart (3,000–8,000 sq ft).",
+        text: "Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft).",
       },
     },
     {
@@ -177,13 +177,13 @@ const Content = () => {
               Supermarket Formats Available for Hapur
             </h2>
 
-            <h3 className="font-medium text-gray-900">Super Mart: 1,000–3,000 sq ft</h3>
+            <h3 className="font-medium text-gray-900">Super Mart: 1,001?3,000 sq ft</h3>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The core supermarket format for larger residential catchments and semi-urban markets. It covers personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits, plus dairy items and fruits and vegetables for fuller weekly shopping.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart: 3,000–8,000 sq ft</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart: 3,001?8,000 sq ft</h3>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The one-stop destination for high-footfall commercial zones. It adds gifts, toys and frozen ready-to-eat items to every Super Mart category, drawing families for large shopping trips from across the city.</li>
@@ -377,7 +377,7 @@ const Content = () => {
                   Which formats are supermarket-scale?
                 </h3>
                 <p className="mt-2">
-                  Super Mart (1,000–3,000 sq ft) and Hyper Mart (3,000–8,000 sq ft).
+                  Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft).
                 </p>
               </div>
 

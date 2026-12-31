@@ -158,7 +158,7 @@ const Content = () => {
                 <h3 className="font-semibold text-gray-900">
                   What is the minimum investment required?
                 </h3>
-                <p className="mt-2">Minimart: ₹22.88 lakhs | Hypermart: ₹2.02 crores</p>
+                <p className="mt-2">Mini Mart: ₹18.5–26 lakh | Super Mart: ₹27–76 lakh | Hyper Mart: ₹77 lakh–₹2 crore</p>
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900">

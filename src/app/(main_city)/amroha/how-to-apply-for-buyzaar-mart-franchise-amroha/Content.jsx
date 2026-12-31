@@ -267,11 +267,11 @@ const Content = () => {
                 stationery, and snacks and biscuits.
               </li>
               <li>
-                Super Mart, 1,000 to 3,000 sq ft, adds dairy items and fruits
+                Super Mart, 1,001?3,000 sq ft, adds dairy items and fruits
                 and vegetables for a complete daily-shopping destination.
               </li>
               <li>
-                Hyper Mart, 3,000 to 8,000 sq ft, adds gifts, toys and frozen
+                Hyper Mart, 3,001?8,000 sq ft, adds gifts, toys and frozen
                 ready-to-eat products for a full one-stop experience.
               </li>
               <li>
@@ -706,7 +706,7 @@ const Content = () => {
               <ul className="list-disc space-y-2 pl-6 text-gray-800">
                 <li>
                   Start your application for a Buyzaar Mart supermarket
-                  franchise in Amroha with a total investment starting from ₹15
+                  franchise in Amroha with a total investment starting from ₹18.5
                   lakh.
                 </li>
                 <li>

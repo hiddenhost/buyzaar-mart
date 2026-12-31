@@ -252,7 +252,7 @@ const Content = () => {
 
             <h3 className="font-medium text-gray-900">Mini Mart – The Entry-Level Opportunity</h3>
             <p>Area: approximately 600 to 1,000 sq. ft.</p>
-            <p>Investment: approximately 18.5 Lakh to ₹25 lakh, depending on locality, size, and store condition.</p>
+            <p>Mini Mart investment: approximately ₹18.5 lakh to ₹26 lakh, depending on locality, size, and store condition.</p>
 
             <p>Best opportunity fit: residential colonies, housing societies, and neighbourhood-level markets with strong daily footfall.</p>
             <p>Product focus: groceries, packaged food, dairy, beverages, personal care, and household essentials.</p>

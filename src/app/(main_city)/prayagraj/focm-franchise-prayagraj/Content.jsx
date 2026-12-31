@@ -225,10 +225,10 @@ const Content = () => {
                 Mini Mart — A compact neighborhood store, typically 600 to 1,000 sq. ft., ideal for residential colonies and moderate-footfall streets. This is usually the most accessible entry point for first-time franchise investors.
               </li>
               <li>
-                Super Mart — A mid-size 1000-3000 sq.ft. supermarket format for wider assortments and higher footfall areas, suited to busier commercial pockets or larger residential catchments.
+                Super Mart — A mid-size 1,001?3,000 sq.ft. supermarket format for wider assortments and higher footfall areas, suited to busier commercial pockets or larger residential catchments.
               </li>
               <li>
-                Hyper Mart — A larger 3000-8000 sq.ft. destination-format store designed for high-volume zones, better suited to expanding commercial belts or major residential townships.
+                Hyper Mart — A larger 3,001?8,000 sq.ft. destination-format store designed for high-volume zones, better suited to expanding commercial belts or major residential townships.
               </li>
               <li>
                 Given Prayagraj&apos;s mix of dense old-city lanes and newer planned developments, a Mini Mart could work well in areas like Katra or Chowk, while a Super Mart or Hyper Mart might be better positioned in the emerging residential zones around Jhunsi, Naini, or the PDA&apos;s upcoming township corridors.
@@ -241,7 +241,7 @@ const Content = () => {
 
             <ul className="list-disc pl-5 space-y-2">
               <li>
-                Franchise investment under the FOCM model typically starts from around ₹15.3 lakh, depending on the store format and location. This investment generally covers store interior setup and branding, initial stock and inventory, POS billing and inventory software, franchise fee inclusive of applicable GST, and security deposit.
+                Mini Mart investment under the FOCM model starts from around ₹18.5 lakh and ranges up to ₹26 lakh. Super Mart and Hyper Mart formats range from ₹27–76 lakh and ₹77 lakh–₹2 crore respectively, depending on store format and location. These figures cover store setup, stock, software, franchise fee, and security deposit.
               </li>
               <li>
                 The FOCM franchise agreement usually runs for a period of 5 years, with a renewal process supported by the company as the term concludes. This gives franchise partners a reasonably long runway to build local brand recognition and customer loyalty in their chosen Prayagraj neighborhood.

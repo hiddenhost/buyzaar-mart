@@ -198,7 +198,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Mini Mart (600 – 1000 sq. ft.)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>The most suitable format for first-time investors due to its lower investment requirement.</li>
-              <li>Investment for this format starts at approximately ₹15,00,000.</li>
+              <li>Mini Mart investment ranges from approximately ₹18.5 lakh to ₹26 lakh.</li>
               <li>Ideal for residential colonies and smaller neighbourhood markets.</li>
               <li>Focused product range covering daily essentials, making operations simpler to manage.</li>
             </ul>

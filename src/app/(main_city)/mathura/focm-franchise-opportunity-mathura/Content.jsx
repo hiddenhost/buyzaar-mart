@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much space is required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart needs about 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, and Hyper Mart 3,000 sq ft or more.",
+        text: "Mini Mart needs about 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, and Hyper Mart 3,000 sq ft or more.",
       },
     },
     {
@@ -174,7 +174,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart:</strong> Area required: roughly 600–1,000 sq ft. Ideal for residential colonies, lanes near markets and compact commercial shops.</li>
               <li>Lowest entry cost, quicker setup and simpler stock management, which makes it the most popular choice for first-time franchisees.</li>
-              <li><strong>Super Mart:</strong> Area required: roughly 1,000–3,000 sq ft. Suited to main roads, busy chowks and larger residential societies.</li>
+              <li><strong>Super Mart:</strong> Area required: roughly 1,001?3,000 sq ft. Suited to main roads, busy chowks and larger residential societies.</li>
               <li>Wider range of FMCG, home care, staples and seasonal lines, with higher billing potential per day.</li>
               <li><strong>Hyper Mart:</strong> Area required: 3,000 sq ft and above. Best for prime highway frontage or large commercial complexes with parking.</li>
               <li>Higher investment and a larger assortment, meant for investors ready to run a bigger retail operation.</li>
@@ -319,7 +319,7 @@ const Content = () => {
                   Q3. How much space is required?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart needs about 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, and Hyper Mart 3,000 sq ft or more.
+                  Mini Mart needs about 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, and Hyper Mart 3,000 sq ft or more.
                 </p>
               </div>
 

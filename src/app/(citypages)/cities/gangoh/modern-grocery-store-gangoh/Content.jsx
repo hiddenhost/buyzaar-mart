@@ -241,7 +241,7 @@ const Content = () => {
                 </tr>
                 <tr className="bg-green-50 font-bold">
                   <td className="border border-gray-300 px-4 py-2" colSpan={2}>Total Investment:</td>
-                  <td className="border border-gray-300 px-4 py-2">₹ 71,40,887</td>
+                  <td className="border border-gray-300 px-4 py-2">₹ 27 lakh?76 lakh</td>
                 </tr>
               </tbody>
             </table>

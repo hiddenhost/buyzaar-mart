@@ -102,7 +102,7 @@ const sections = [
         ],
       },
       {
-        title: "Super Mart: 1,000 to 3,000 Square Feet",
+        title: "Super Mart: 1,001?3,000 Square Feet",
         items: [
           "A Super Mart fits busier roads and main market areas where families prefer to complete a larger monthly shop in a single visit.",
           "Along with the Mini Mart categories, this format adds dairy items and fruits and vegetables, which can encourage customers to visit more often.",
@@ -110,7 +110,7 @@ const sections = [
         ],
       },
       {
-        title: "Hyper Mart: 3,000 to 8,000 Square Feet",
+        title: "Hyper Mart: 3,001?8,000 Square Feet",
         items: [
           "A Hyper Mart is meant for high-footfall locations with enough space, access and local purchasing power to support a large assortment.",
           "It includes all Super Mart categories and adds gifts and toys, plus frozen and ready-to-eat products for wider shopping needs.",

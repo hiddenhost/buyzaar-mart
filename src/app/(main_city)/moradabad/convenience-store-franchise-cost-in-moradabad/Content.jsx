@@ -47,7 +47,7 @@ const faqSchema = {
       name: "What is the total convenience store franchise cost in Moradabad?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format typically costs between approximately 18.5 Lakh and ₹22 lakh, depending on store size, location, and fit-out condition.",
+        text: "The Mini Mart format typically costs between approximately 18.5 Lakh and ₹26 lakh, depending on store size, location, and fit-out condition.",
 
       },
     },
@@ -609,7 +609,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The Mini Mart format typically costs between approximately
-                  18.5 Lakh and ₹22 lakh, depending on store size, location, and
+                  18.5 Lakh and ₹26 lakh, depending on store size, location, and
 
                   fit-out condition.
                 </p>

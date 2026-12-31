@@ -5,7 +5,7 @@ import FranchiseEnquiryForm from "@/app/components/FranchiseEnquiryForm";
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "Buyzaar Mart FOCO Franchise Gorakhpur | Invest from ₹15L",
+  name: "Buyzaar Mart FOCO Franchise Gorakhpur | Invest from ₹18.5L",
   description:
     "Own a Buyzaar Mart FOCO franchise in Gorakhpur. Franchise Owned, Company Operated model with POS billing, supply chain, launch support, and investment from 18.5 Lakh.",
 

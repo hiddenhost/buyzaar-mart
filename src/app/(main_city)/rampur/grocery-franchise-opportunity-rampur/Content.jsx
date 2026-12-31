@@ -62,7 +62,7 @@ const faqSchema = {
       name: "What is the total investment for a grocery franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.",
+        text: "It starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹26 Lakh, depending on size and location.",
 
       },
     },
@@ -230,10 +230,10 @@ const Content = () => {
                 The Mini Mart covers 600–1000 sq ft and carries personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits. It is the usual starting format for neighbourhood grocery stores.
               </li>
               <li>
-                The Super Mart covers 1000–3000 sq ft and adds dairy items and fruits and vegetables, which bring customers in more often.
+                The Super Mart covers 1,001?3,000 sq ft and adds dairy items and fruits and vegetables, which bring customers in more often.
               </li>
               <li>
-                The Hyper Mart covers 3000–8000 sq ft and adds gifts, toys and frozen ready-to-eat items for large premises on busy roads.
+                The Hyper Mart covers 3,001?8,000 sq ft and adds gifts, toys and frozen ready-to-eat items for large premises on busy roads.
               </li>
               <li>
                 A minimum of 600 sq ft of carpet area is required, and the site survey checks whether local demand supports the format you choose.
@@ -248,7 +248,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The Buyzaar Mart grocery franchise starts from 18.5 Lakh as a total investment. The FAQ page says a Mini Mart of 600–1000 sq ft might range between 18.5 Lakh and ₹20 Lakh.
+                The Buyzaar Mart grocery franchise starts from 18.5 Lakh as a total investment. The FAQ page says a Mini Mart of 600–1000 sq ft might range between 18.5 Lakh and ₹26 Lakh.
 
               </li>
               <li>
@@ -499,7 +499,7 @@ const Content = () => {
                   Q1. What is the total investment for a grocery franchise?
                 </h3>
                 <p className="mt-2">
-                  It starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.
+                  It starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹26 Lakh, depending on size and location.
 
                 </p>
               </div>

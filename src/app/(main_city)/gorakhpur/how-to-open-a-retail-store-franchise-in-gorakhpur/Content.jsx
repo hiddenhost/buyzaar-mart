@@ -37,9 +37,9 @@ const contentSections = [
     points: [
       "Mini Mart: 600–1,000 sq ft. This is a compact format for colony markets and smaller commercial shops.",
       "Mini Mart categories include grocery and staples, beverages, snacks and biscuits, personal care, home care and hygiene, and stationery.",
-      "Super Mart: 1,000–3,000 sq ft. This format suits busy roads, larger local markets, and bigger residential catchments.",
+      "Super Mart: 1,001?3,000 sq ft. This format suits busy roads, larger local markets, and bigger residential catchments.",
       "Super Mart adds dairy items and fruits and vegetables to the Mini Mart product range.",
-      "Hyper Mart: 3,000–8,000 sq ft. This format suits large commercial buildings with strong parking, access, visibility, and customer footfall.",
+      "Hyper Mart: 3,001?8,000 sq ft. This format suits large commercial buildings with strong parking, access, visibility, and customer footfall.",
       "Hyper Mart adds gifts and toys and frozen ready-to-eat products to the wider grocery and FMCG range.",
     ],
   },

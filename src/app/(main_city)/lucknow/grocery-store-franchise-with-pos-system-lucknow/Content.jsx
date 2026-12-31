@@ -246,7 +246,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Super Mart Format</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Store size typically ranges from 1,001 to 3,000 sq. ft., positioning it as a full-service neighbourhood supermarket.</li>
-              <li>Investment starts from approximately ₹26.63 lakh, scaling upward depending on store size, location, equipment, inventory, and interior specifications.</li>
+              <li>Investment starts from approximately ₹27 lakh, scaling upward depending on store size, location, equipment, inventory, and interior specifications.</li>
               <li>The wider product range may include fresh produce, frozen foods, dairy, bakery items, personal care, household products, and daily staples.</li>
               <li>The POS configuration may include additional products, users, counters, categories, and reports according to the store&apos;s transaction volume.</li>
             </ul>

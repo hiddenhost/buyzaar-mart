@@ -139,15 +139,15 @@ export default function BulandshahrContent() {
                 Buyzaar Mart offers three scalable franchise formats to match different locations and
                 investment capacities across Bulandshahr. The <strong>Mini Mart format (600&#8211;1,000
                 sq.ft)</strong> is ideal for colony-facing shops and residential society ground floors
-                &#8212; with an investment of <strong>&#8377;15,25,000</strong>, offering quick
+                &#8212; with an investment of <strong>&#8377;18,50,000 to &#8377;26,00,000</strong>, offering quick
                 break-even and steady neighbourhood footfall. The{" "}
                 <strong>Super Mart format (1,001&#8211;3,000 sq.ft)</strong> suits colony chowks,
                 market areas, and residential main road locations at an investment of{" "}
-                <strong>&#8377;26,63,407</strong>, delivering higher sales volumes and a broader product
+                <strong>&#8377;27,00,000 to &#8377;76,00,000</strong>, delivering higher sales volumes and a broader product
                 assortment. For entrepreneurs targeting large-format retail at high-footfall main road
                 and market locations, the{" "}
                 <strong>Hyper Mart format (3,001&#8211;8,000 sq.ft)</strong> at{" "}
-                <strong>&#8377;78,89,960</strong> unlocks the highest revenue potential and the full
+                <strong>&#8377;77,00,000 to &#8377;2,00,00,000</strong> unlocks the highest revenue potential and the full
                 Buyzaar Mart brand experience.
                 <br /><br />
                 Beyond core retail margins, franchise partners in Bulandshahr benefit from multiple

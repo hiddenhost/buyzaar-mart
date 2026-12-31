@@ -38,13 +38,13 @@ const localBusinessSchema = {
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1,000 to 3,000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "A larger franchise format with dairy items and fruits and vegetables, with an estimated investment of ₹27 Lakh to ₹76 Lakh.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3,000 to 8,000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "A destination franchise format with gifts, toys and frozen ready-to-eat products, with an estimated investment of ₹77 Lakh to ₹2 Crore.",
       },
@@ -293,7 +293,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Super Mart (1,000 to 3,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Adds dairy items and fruits and vegetables to the Mini Mart range, giving customers a fuller weekly shopping basket under one roof.
@@ -304,7 +304,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3,000 to 8,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Adds gifts, toys and frozen ready-to-eat products, and is meant for prime locations with high traffic and larger catchments.

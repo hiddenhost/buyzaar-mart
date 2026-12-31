@@ -66,7 +66,7 @@ const faqSchema = {
       name: "What store formats does The Buyzaar Mart offer in Kanpur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Three formats: MiniMart (600–1000 sq ft), SuperMart (1,000–3,000 sq ft), and HyperMart (3,000+ sq ft).",
+        text: "Three formats: MiniMart (600–1000 sq ft), SuperMart (1,001?3,000 sq ft), and HyperMart (3,001?8,000 sq ft).",
       },
     },
     {
@@ -374,7 +374,7 @@ const Content = () => {
                   Q2. What store formats does The Buyzaar Mart offer in Kanpur?
                 </h3>
                 <p className="mt-2">
-                  Three formats: MiniMart (600–1000 sq ft), SuperMart (1,000–3,000 sq ft), and HyperMart (3,000+ sq ft).
+                  Three formats: MiniMart (600–1000 sq ft), SuperMart (1,001?3,000 sq ft), and HyperMart (3,001?8,000 sq ft).
                 </p>
               </div>
 

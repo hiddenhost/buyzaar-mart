@@ -69,7 +69,7 @@ const faqSchema = {
       name: "What is the total investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart typically ranges from 18.5 Lakh to ₹20 lakh in total, varying by size and location.",
+        text: "A Mini Mart typically ranges from 18.5 Lakh to ₹26 lakh in total, varying by size and location.",
 
       },
     },
@@ -268,8 +268,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart (600–1,000 sq ft) covers personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits, ideal for residential colonies and local market lanes.</li>
-              <li>Super Mart (1,000–3,000 sq ft) adds dairy items and fruits and vegetables, suiting busier roads and larger catchments where families do fuller weekly shopping.</li>
-              <li>Hyper Mart (3,000–8,000 sq ft) adds gifts, toys and frozen ready-to-eat items for a complete one-stop destination. A minimum of 600 sq ft of carpet area is required for any format.</li>
+              <li>Super Mart (1,001?3,000 sq ft) adds dairy items and fruits and vegetables, suiting busier roads and larger catchments where families do fuller weekly shopping.</li>
+              <li>Hyper Mart (3,001?8,000 sq ft) adds gifts, toys and frozen ready-to-eat items for a complete one-stop destination. A minimum of 600 sq ft of carpet area is required for any format.</li>
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -291,7 +291,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">What to Plan For</h3>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>For a Mini Mart of 600–1,000 sq ft, the brand states that the total investment may range from 18.5 Lakh to ₹20 lakh.</li>
+              <li>For a Mini Mart of 600–1,000 sq ft, the brand states that the total investment may range from 18.5 Lakh to ₹26 lakh.</li>
 
               <li>The final total depends on store size, arrangement, location and the work needed on site, and larger formats or the FOCO model need a larger total. The website calculator gives an estimate, and the team confirms the current figure.</li>
             </ul>
@@ -379,7 +379,7 @@ const Content = () => {
                   What is the total investment?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart typically ranges from 18.5 Lakh to ₹20 lakh in total, varying by size and location.
+                  A Mini Mart typically ranges from 18.5 Lakh to ₹26 lakh in total, varying by size and location.
 
                 </p>
               </div>

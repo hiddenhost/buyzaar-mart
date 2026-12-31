@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "How to Become a Franchise Partner in Rampur | Buyzaar Mart",
   description:
-    "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart provides.",
+    "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart provides.",
   url: "https://www.thebuyzaarmart.com/rampur/how-to-become-franchise-partner-in-rampur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the total investment to become a partner in Rampur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹20 lakh in total, and larger formats cost more.",
+        text: "A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹26 lakh in total, and larger formats cost more.",
 
       },
     },
@@ -331,7 +331,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000-3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -344,7 +344,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000-8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -362,7 +362,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The total investment for a Buyzaar Mart Mini Mart franchise (600-1000 sq ft) is about 18.5 Lakh to ₹20 lakh.
+                The total investment for a Buyzaar Mart Mini Mart franchise (600-1000 sq ft) is about 18.5 Lakh to ₹26 lakh.
 
               </li>
               <li>
@@ -700,7 +700,7 @@ const Content = () => {
                   What is the total investment to become a partner in Rampur?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹20 lakh in total, and larger formats cost more.
+                  A Mini Mart of 600-1000 sq ft needs about 18.5 Lakh to ₹26 lakh in total, and larger formats cost more.
 
                 </p>
               </div>

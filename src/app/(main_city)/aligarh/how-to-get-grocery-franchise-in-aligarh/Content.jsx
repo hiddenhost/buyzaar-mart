@@ -31,7 +31,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "A grocery franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs 15–23 lakh.",
+          "A grocery franchise format requiring approximately 600–1,000 sq. ft. and an investment of around Rs. 18.5–26 lakh.",
       },
       {
         "@type": "Offer",
@@ -66,7 +66,7 @@ const faqSchema = {
       name: "How much investment is needed to get approved?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment typically starts around Rs 15–26.5 lakh for a Mini Mart and goes up depending on the format chosen.",
+        text: "Investment typically starts around Rs. 18.5–26 lakh for a Mini Mart and goes up depending on the format chosen.",
       },
     },
     {
@@ -444,7 +444,7 @@ const Content = () => {
               <li>
                 <span className="font-semibold">Mini Mart format:</span>{" "}
                 Requiring around 600–1,000 sq. ft. of space, with an investment
-                typically between Rs 15.2–26.5 lakh, this is the most accessible
+                typically between Rs. 18.5–26 lakh, this is the most accessible
                 entry point for new applicants.
               </li>
               <li>
@@ -548,7 +548,7 @@ const Content = () => {
                   Q2. How much investment is needed to get approved?
                 </h3>
                 <p className="mt-2">
-                  Investment typically starts around Rs 15.2–26.5 lakh for a Mini
+                  Investment typically starts around Rs. 18.5–26 lakh for a Mini
                   Mart and goes up depending on the format chosen.
                 </p>
               </div>

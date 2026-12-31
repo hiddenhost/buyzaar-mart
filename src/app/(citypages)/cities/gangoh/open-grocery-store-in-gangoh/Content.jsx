@@ -342,9 +342,9 @@ const Content = () => {
                   After location approval, you sign the franchise agreement and
                   confirm the investment structure. The Buyzaar Mart provides
                   complete financial transparency — no hidden fees, no surprise
-                  costs. Total investment for a Gangoh store typically ranges
-                  from ₹25 lakh to ₹55 lakh depending on store format and
-                  property terms.
+                  costs. Buyzaar Mart investment ranges from ₹18.5 lakh to ₹26 lakh
+                  for a Mini Mart, ₹27 lakh to ₹76 lakh for a Super Mart, and
+                  ₹77 lakh to ₹2 crore for a Hyper Mart.
                 </p>
               </div>
 

@@ -416,7 +416,7 @@ const Content = () => {
                                 with strong revenue potential in dense residential zones for online grocery store in Kanpur.
                             </li>
                             <li>
-                                The Hyper Mart format, requiring 3,000 to 8,000 square feet,
+                                The Hyper Mart format, requiring 3,001?8,000 square feet,
                                 involves the highest investment among the three, reflecting its
                                 larger footprint and expanded product assortment for online grocery store in Kanpur.
                             </li>

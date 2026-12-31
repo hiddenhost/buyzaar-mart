@@ -76,7 +76,7 @@ const faqSchema = {
       name: "What are the store format sizes available in Noida?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart (600–1000 sqft), Super Mart (1000–3000 sqft), Hyper Mart (3000–8000 sqft).",
+        text: "Mini Mart (600–1000 sqft), Super Mart (1,001?3,000 sqft), Hyper Mart (3,001?8,000 sqft).",
       },
     },
     {
@@ -262,8 +262,8 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>The Buyzaar Mart operates three distinct store formats, allowing flexibility based on location size and target footfall — relevant both for shoppers deciding where to visit and for entrepreneurs exploring a grocery store franchise in Noida.</li>
               <li><strong>Mini Mart (600–1000 sq. ft.)</strong> – Personal Care, Beverages, Grocery &amp; Staples, Homecare &amp; Hygiene, Stationery, Snacks &amp; Biscuits.</li>
-              <li><strong>Super Mart (1000–3000 sq. ft.)</strong> – Everything in Mini Mart, plus Dairy Items and Fruits &amp; Vegetables (F&amp;V).</li>
-              <li><strong>Hyper Mart (3000–8000 sq. ft.)</strong> – Everything in Super Mart, plus Gifts &amp; Toys and Frozen Ready-to-Eat Items.</li>
+              <li><strong>Super Mart (1,001?3,000 sq. ft.)</strong> – Everything in Mini Mart, plus Dairy Items and Fruits &amp; Vegetables (F&amp;V).</li>
+              <li><strong>Hyper Mart (3,001?8,000 sq. ft.)</strong> – Everything in Super Mart, plus Gifts &amp; Toys and Frozen Ready-to-Eat Items.</li>
               <li>Larger formats (Super Mart and Hyper Mart) are best suited to Noida&apos;s busy sectors and high-density residential zones where shoppers want fresh produce and dairy alongside packaged goods.</li>
               <li>Smaller Mini Mart formats work well for space-efficient city plots and neighborhood-level convenience shopping.</li>
             </ul>
@@ -384,7 +384,7 @@ const Content = () => {
                   What are the store format sizes available in Noida?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart (600–1000 sqft), Super Mart (1000–3000 sqft), Hyper Mart (3000–8000 sqft).
+                  Mini Mart (600–1000 sqft), Super Mart (1,001?3,000 sqft), Hyper Mart (3,001?8,000 sqft).
                 </p>
               </div>
 

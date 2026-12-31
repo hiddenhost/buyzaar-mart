@@ -32,7 +32,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "FOCM Mini Mart",
         description:
-          "A Franchise Owned, Company Managed Mini Mart format for Gorakhpur residential catchments, with investment generally ranging from 18.5 Lakh to ₹22 Lakh depending on size, location, and premises condition.",
+          "A Franchise Owned, Company Managed Mini Mart format for Gorakhpur residential catchments, with investment generally ranging from 18.5 Lakh to ₹26 Lakh depending on size, location, and premises condition.",
 
       },
       {
@@ -84,7 +84,7 @@ const faqSchema = {
       name: "How much do I need to invest?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹26 Lakh.",
 
       },
     },
@@ -184,13 +184,13 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">Entry investment:</span> Starting
-                from 18.5 Lakh, with a Mini Mart generally in the ₹15–22 Lakh range
+                from 18.5 Lakh, with a Mini Mart generally in the ₹18.5–26 lakhakh range
 
                 depending on size, location, and premises condition.
               </li>
               <li>
                 <span className="font-semibold">Formats:</span> Mini Mart
-                (600–1,000 sq. ft.), Super Mart (1,000–3,000 sq. ft.), and Hyper
+                (600–1,000 sq. ft.), Super Mart (1,001?3,000 sq. ft.), and Hyper
                 Mart (3,000 sq. ft. and above).
               </li>
               <li>

@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Low Investment Franchise in Faridabad - The Buyzaar Mart",
   description:
-    "Explore a low investment franchise opportunity in Faridabad with The Buyzaar Mart. Start your own Mini Mart grocery store with professional support, branding, inventory systems, and investment estimated at ₹20,95,869.",
+    "Explore a low investment franchise opportunity in Faridabad with The Buyzaar Mart. Start your own Mini Mart grocery store with professional support, branding, inventory systems, and investment from ₹18.5 lakh to ₹26 lakh.",
   url: "https://www.thebuyzaarmart.com/faridabad/low-investment-franchise-faridabad",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -34,7 +34,7 @@ const faqSchema = {
       name: "What is the minimum investment to open a Buyzaar Mart franchise in Faridabad?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment for a Mini Mart in Faridabad is estimated at approximately ₹20,95,869 based on the sample breakdown provided, though actual figures may vary by location and local costs.",
+        text: "The total investment for a Mini Mart in Faridabad ranges from ₹18.5 lakh to ₹26 lakh, with actual costs depending on location and local setup requirements.",
       },
     },
     {
@@ -241,7 +241,7 @@ const Content = () => {
               <li>Initial inventory and stock loading: ₹8,10,000</li>
               <li>Security and surveillance setup: ₹1,30,869</li>
               <li>
-                <strong>Total estimated investment:</strong> ₹20,95,869
+                <strong>Total estimated investment:</strong> ₹18.5 lakh to ₹26 lakh
               </li>
             </ul>
 
@@ -387,7 +387,7 @@ const Content = () => {
                 building a business model from scratch.
               </li>
               <li>
-                Investors looking to deploy roughly ₹15&ndash;20 Lakh into a
+                Investors looking to deploy roughly ₹18.5&ndash;26 lakh into a
                 growing retail format.
               </li>
             </ul>
@@ -483,7 +483,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   The sample Mini Mart investment breakdown shown here totals
-                  approximately ₹20,95,869. Final costs may vary depending on
+                  approximately ₹18.5 lakh to ₹26 lakh. Final costs may vary depending on
                   the exact site, setup, and local expenses.
                 </p>
               </div>

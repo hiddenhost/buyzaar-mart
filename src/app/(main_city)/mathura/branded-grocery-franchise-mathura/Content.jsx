@@ -67,7 +67,7 @@ const faqSchema = {
       name: "How much does it cost in Mathura?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600-1000 sq ft typically needs ₹15-20 lakh, depending on size, layout and location.",
+        text: "A Mini Mart of 600-1000 sq ft typically needs ₹18.5–26 lakhakh, depending on size, layout and location.",
       },
     },
     {
@@ -396,14 +396,14 @@ const Content = () => {
                 homecare and hygiene, stationery, snacks and biscuits.
               </li>
               <li>
-                Total investment usually ranges from 18.5 Lakh to ₹20 lakh,
+                Total investment usually ranges from 18.5 Lakh to ₹26 lakh,
 
                 depending on size, layout and site work.
               </li>
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart: 1000-3000 sq ft
+              Super Mart: 1,001?3,000 sq ft
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -418,7 +418,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart: 3000-8000 sq ft
+              Hyper Mart: 3,001?8,000 sq ft
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -778,7 +778,7 @@ const Content = () => {
                   2. How much does it cost in Mathura?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart (600-1000 sq ft) typically needs ₹15-20 lakh,
+                  A Mini Mart (600-1000 sq ft) typically needs ₹18.5–26 lakhakh,
                   depending on size, layout and location.
                 </p>
               </div>

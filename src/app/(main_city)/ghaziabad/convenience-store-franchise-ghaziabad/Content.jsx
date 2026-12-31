@@ -317,7 +317,7 @@ const Content = () => {
                   What is the franchise investment required for The Buyzaar Mart in Ghaziabad?
                 </h3>
                 <p className="text-sm">
-                  The Buyzaar Mart franchise investment ranges from ₹15Lakh to ₹20 Lakh, covering store setup, initial inventory, technology systems, and brand support. A detailed investment breakdown is provided during the inquiry stage.
+                  The Mini Mart investment starts at ₹18.5 lakh and ranges up to ₹26 lakh. Super Mart investments range from ₹27 lakh to ₹76 lakh, and Hyper Mart investments range from ₹77 lakh to ₹2 crore. These figures cover store setup, initial inventory, technology systems, and brand support; a location-specific breakdown is provided during the inquiry stage.
                 </p>
               </div>
 

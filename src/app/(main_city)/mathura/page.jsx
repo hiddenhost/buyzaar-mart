@@ -45,7 +45,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Mathura | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Mathura, Vrindavan or Kosi Kalan from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
+      "Start a supermarket business in Mathura, Vrindavan or Kosi Kalan from ₹18.5L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
     url: "https://www.thebuyzaarmart.com/mathura",
     siteName: "The Buyzaar Mart",
     images: [
@@ -65,7 +65,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Mathura | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Mathura from ₹15.25L. High-footfall UP market. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Mathura from ₹18.5L. High-footfall UP market. Full training + ops support. Limited slots open.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

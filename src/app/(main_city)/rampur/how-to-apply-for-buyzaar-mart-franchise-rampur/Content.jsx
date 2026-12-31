@@ -190,10 +190,10 @@ const Content = () => {
                 Mini Mart suits 600–1000 sq ft spaces with personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits.
               </li>
               <li>
-                Super Mart suits 1000–3000 sq ft and adds dairy items and fruits and vegetables, which helps families complete weekly shopping in one visit.
+                Super Mart suits 1,001?3,000 sq ft and adds dairy items and fruits and vegetables, which helps families complete weekly shopping in one visit.
               </li>
               <li>
-                Hyper Mart suits 3000–8000 sq ft and also adds gifts and toys and frozen ready-to-eat items for destination shopping.
+                Hyper Mart suits 3,001?8,000 sq ft and also adds gifts and toys and frozen ready-to-eat items for destination shopping.
               </li>
               <li>
                 Measure your Rampur space honestly, because the format you pick decides your final total investment.

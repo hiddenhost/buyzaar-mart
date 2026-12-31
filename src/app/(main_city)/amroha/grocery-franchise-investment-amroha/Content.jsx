@@ -61,7 +61,7 @@ const faqSchema = {
       name: "What is the grocery franchise investment in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from a total of 18.5 Lakh, and a Mini Mart generally falls within 18.5 Lakh to ₹20 lakh depending on size and location.",
+        text: "It starts from a total of 18.5 Lakh, and a Mini Mart generally falls within 18.5 Lakh to ₹26 lakh depending on size and location.",
 
       },
     },
@@ -199,7 +199,7 @@ const Content = () => {
                 The Buyzaar Mart grocery franchise starts from a total
                 investment of 18.5 Lakh, and the brand&apos;s FAQ page says a
                 Mini Mart of 600 to 1000 sq ft generally needs a total between
-                18.5 Lakh and ₹20 lakh.
+                18.5 Lakh and ₹26 lakh.
 
               </li>
               <li>
@@ -722,7 +722,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, and a Mini Mart generally
-                  falls within 18.5 Lakh to ₹20 lakh depending on size and
+                  falls within 18.5 Lakh to ₹26 lakh depending on size and
 
                   location.
                 </p>

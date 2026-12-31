@@ -38,7 +38,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "FOCO Super Mart",
         description:
-          "A Franchise Owned, Company Operated Super Mart format in Gorakhpur for market areas and mixed-use zones, with 1,000 to 3,000 sq. ft. of space.",
+          "A Franchise Owned, Company Operated Super Mart format in Gorakhpur for market areas and mixed-use zones, with 1,001?3,000 sq. ft. of space.",
       },
       {
         "@type": "Offer",
@@ -75,7 +75,7 @@ const faqSchema = {
       name: "How much do I need to invest?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹26 Lakh.",
 
       },
     },

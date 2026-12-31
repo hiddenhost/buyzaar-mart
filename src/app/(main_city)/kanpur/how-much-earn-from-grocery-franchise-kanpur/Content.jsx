@@ -324,10 +324,9 @@ const Content = () => {
 
             <p>
               The total investment for a Mini Mart format in Kanpur would
-              typically fall in the range of 18.5 Lakh to ₹25 Lakh depending on
-
-              store size and locality. Super Mart formats may require ₹25 Lakh
-              to ₹40 Lakh or more, including stock and setup.
+              typically fall in the range of ₹18.5 lakh to ₹26 lakh depending on
+              store size and locality. Super Mart formats range from ₹27 lakh to
+              ₹76 lakh, including stock and setup.
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">

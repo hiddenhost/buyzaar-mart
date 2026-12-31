@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Organised Mart Franchise in Rampur | The Buyzaar Mart",
   description:
-    "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+    "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
   keywords: [
     "organised mart franchise Rampur",
     "organized mart franchise Rampur",
@@ -42,7 +42,7 @@ export const metadata = {
   openGraph: {
     title: "Organised Mart Franchise in Rampur | The Buyzaar Mart",
     description:
-      "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+      "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
     url: "https://www.thebuyzaarmart.com/rampur/organised-mart-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,7 +60,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Organised Mart Franchise in Rampur | The Buyzaar Mart",
     description:
-      "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+      "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

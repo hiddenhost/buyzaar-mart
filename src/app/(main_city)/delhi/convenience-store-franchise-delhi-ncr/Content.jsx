@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the minimum investment to start a convenience store franchise in Delhi NCR?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The minimum investment for a convenience store franchise (600–1000 sqft Mini Mart format) is approximately ₹15–25 lakh, including store setup, fixtures, initial stock, technology, and working capital.",
+        text: "The minimum investment for a convenience store franchise (600–1000 sqft Mini Mart format) is approximately ₹18.5–26 lakhakh, including store setup, fixtures, initial stock, technology, and working capital.",
       },
     },
     {
@@ -217,11 +217,11 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Store Formats</h3>
             <p>
               Store formats vary based on available space and capital. A Mini
-              Mart (600&ndash;1000 sqft) is entry-level, requiring ₹15&ndash;25
-              lakh investment. A Super Mart (1001&ndash;3000 sqft)needs
-              ₹30&ndash;70 lakh investment and serves larger catchments. A
-              Hyper Mart (3000&ndash;8000 sqft) is a full-scale supermarket
-              requiring ₹80&ndash;200 lakh investment. Choose based on available
+              Mart (600&ndash;1,000 sqft) is entry-level, requiring ₹18.5&ndash;26
+              lakh investment. A Super Mart (1,001&ndash;3,000 sqft) needs
+              ₹27&ndash;76 lakh investment and serves larger catchments. A
+              Hyper Mart (3,001&ndash;8,000 sqft) is a full-scale supermarket
+              requiring ₹77 lakh&ndash;₹2 crore investment. Choose based on available
               space, local population density, and your capital availability.
             </p>
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -495,8 +495,7 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   A: The minimum investment for a convenience store franchise
-                  (600–1000 sqft Mini Mart format) is approximately ₹15–25
-                  lakh. This includes store setup (₹4–7 lakh), fixtures and
+                  (600–1000 sqft Mini Mart format) is approximately ₹18.5–26 lakhakh. This includes store setup (₹4–7 lakh), fixtures and
                   fittings (₹1.5–2.5 lakh), initial stock (₹2–3 lakh),
                   technology setup (₹1–1.5 lakh), and working capital (₹1–2
                   lakh). Some franchisors offer flexible payment options,

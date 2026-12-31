@@ -444,7 +444,7 @@ const Content = () => {
                       Total Estimated Investment
                     </td>
                     <td className="border border-gray-200 px-4 py-3 font-semibold text-gray-900">
-                      ₹ 78,89,960
+                      ₹77,00,000 to ₹2,00,00,000
                     </td>
                   </tr>
                 </tbody>

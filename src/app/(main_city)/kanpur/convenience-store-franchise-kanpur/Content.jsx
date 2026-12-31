@@ -134,7 +134,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">The Supermart</h3>
 
             <p>
-              A supermart or supermarket ranges from 1,000 to 3,000 square feet and carries a significantly broader product range &#8212; full grocery categories, fresh produce, dairy, beverages, personal care, home care, and more. It serves as the primary weekly shopping destination for an entire neighbourhood or residential sector.
+              A supermart or supermarket ranges from 1,001?3,000 square feet and carries a significantly broader product range &#8212; full grocery categories, fresh produce, dairy, beverages, personal care, home care, and more. It serves as the primary weekly shopping destination for an entire neighbourhood or residential sector.
             </p>
 
             <h3 className="font-medium text-gray-900">The Hypermart</h3>

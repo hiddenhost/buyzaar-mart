@@ -37,7 +37,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "FOCM Mini Mart Franchise",
         description:
-          "Franchise Owned, Company Managed supermarket franchise format for Amroha, starting from 600 sq ft with a total investment of 18.5 to ₹20 lakh.",
+          "Franchise Owned, Company Managed supermarket franchise format for Amroha, starting from 600 sq ft with a total investment of 18.5 to ₹26 lakh.",
       },
     ],
   },

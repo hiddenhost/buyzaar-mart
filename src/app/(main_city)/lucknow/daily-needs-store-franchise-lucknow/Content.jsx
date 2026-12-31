@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the minimum investment to start a Buyzaar Mart franchise in Lucknow?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The minimum investment starts from 18.5 Lakh for a Mini Mart under the FOCM model. Super Mart formats require higher investment starting from approximately ₹25 lakh, depending on store size and location.",
+        text: "Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore.",
 
       },
     },
@@ -340,7 +340,7 @@ const Content = () => {
             </p>
 
             <p>
-              Approximate total investment for a Mini Mart ranges from ₹15 to ₹25 lakh,
+              Approximate total investment for a Mini Mart ranges from ₹18.5 to ₹26 lakh,
               depending on location, size, and the chosen franchise model.
             </p>
 
@@ -371,8 +371,8 @@ const Content = () => {
             </p>
 
             <p>
-              Approximate total investment for a Super Mart starts from ₹25 lakh and can go
-              up based on store size and fit-out requirements.
+              Approximate total investment for a Super Mart ranges from ₹27 lakh to ₹76 lakh,
+              depending on store size and fit-out requirements.
             </p>
 
             <p>
@@ -518,10 +518,8 @@ const Content = () => {
                   Lucknow?
                 </h3>
                 <p className="mt-2">
-                  The minimum investment starts from 18.5 Lakh for a Mini Mart under the FOCM
-
-                  model. Super Mart formats require higher investment starting from
-                  approximately ₹25 lakh, depending on store size and location.
+                  Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh,
+                  and Hyper Mart is ₹77 lakh–₹2 crore.
                 </p>
               </div>
 

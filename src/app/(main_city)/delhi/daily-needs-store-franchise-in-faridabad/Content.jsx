@@ -265,7 +265,7 @@ const Content = () => {
                 Store size: Approximately 1,001–3,000 sq. ft.
               </li>
               <li>
-                Investment: Starting from approximately ₹26.63 lakh, with the final amount varying according to store size, interiors, equipment, stock, location, and fit-out requirements
+                Investment: Starting from approximately ₹27 lakh, with the final amount varying according to store size, interiors, equipment, stock, location, and fit-out requirements
               </li>
               <li>
                 Best for: Higher-footfall residential and commercial pockets that can support a broader product assortment and a larger neighbourhood shopping experience

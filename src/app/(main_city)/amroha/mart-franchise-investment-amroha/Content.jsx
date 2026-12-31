@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Mart Franchise Investment in Amroha | The Buyzaar Mart",
   description:
-    "Planning a mart franchise in Amroha? Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
+    "Planning a mart franchise in Amroha? Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
   url: "https://www.thebuyzaarmart.com/amroha/mart-franchise-investment-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the total mart franchise investment in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹20 lakh, depending on size, layout and location.",
+        text: "A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹26 lakh, depending on size, layout and location.",
       },
     },
     {
@@ -152,9 +152,9 @@ const Content = () => {
               Total Mart Franchise Investment in Amroha
             </h2>
             <ul className="list-disc space-y-2 pl-6">
-              <li>The total investment for a Buyzaar Mart Mini Mart of 600 to 1000 sq ft is 18.5 to ₹20 lakh, based on the company’s published franchise information.</li>
+              <li>The total investment for a Buyzaar Mart Mini Mart of 600 to 1000 sq ft is 18.5 to ₹26 lakh, based on the company’s published franchise information.</li>
               <li>The final total depends on your store size, layout, shop location and the amount of work needed inside the premises.</li>
-              <li>Super Mart (1000 to 3000 sq ft) and Hyper Mart (3000 sq ft and above) formats need a higher total investment, which the team confirms after understanding your site and plan.</li>
+              <li>Super Mart (1,001?3,000 sq ft) and Hyper Mart (3000 sq ft and above) formats need a higher total investment, which the team confirms after understanding your site and plan.</li>
               <li>The website has a franchise investment calculator, so you can select your store type and area to see the estimated total before you apply.</li>
               <li>Keep separate working capital for regular monthly costs such as rent, staff and electricity, since these are managed by the franchise owner.</li>
               <li>Speak to the team directly on +91 9217991727 for a clear total based on your Amroha location.</li>
@@ -188,8 +188,8 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart (600–1000 sq ft):</strong> The most practical entry format, stocking personal care, beverages, grocery and staples, homecare and hygiene, stationery, and snacks and biscuits.</li>
-              <li><strong>Super Mart (1000–3000 sq ft):</strong> Includes everything in the Mini Mart plus dairy items and fruits and vegetables, which suits larger shops on busy roads.</li>
-              <li><strong>Hyper Mart (3000–8000 sq ft):</strong> Adds gifts and toys and frozen ready-to-eat items for a complete family shopping experience.</li>
+              <li><strong>Super Mart (1,001?3,000 sq ft):</strong> Includes everything in the Mini Mart plus dairy items and fruits and vegetables, which suits larger shops on busy roads.</li>
+              <li><strong>Hyper Mart (3,001?8,000 sq ft):</strong> Adds gifts and toys and frozen ready-to-eat items for a complete family shopping experience.</li>
               <li>All formats need a minimum carpet area of 600 sq ft.</li>
               <li>The product mix can be adapted to local tastes, which helps an Amroha store stock what its neighbourhood actually buys.</li>
             </ul>
@@ -322,7 +322,7 @@ const Content = () => {
                   What is the total mart franchise investment in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹20 lakh, depending on size, layout and location.
+                  A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹26 lakh, depending on size, layout and location.
                 </p>
               </div>
 

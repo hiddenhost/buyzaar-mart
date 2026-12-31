@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "How to Open a Retail Store Franchise in Amroha | Buyzaar",
   description:
-    "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply now.",
+    "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply now.",
   url: "https://www.thebuyzaarmart.com/amroha/how-to-open-a-retail-store-franchise-in-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the total investment to open a retail store franchise in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600–1000 sq ft needs about ₹15–20 lakh in total, depending on size, location and interiors.",
+        text: "A Mini Mart of 600–1000 sq ft needs about ₹18.5–26 lakhakh in total, depending on size, location and interiors.",
       },
     },
     {
@@ -178,9 +178,9 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart: 600–1000 sq ft</strong> — A compact retail store for colonies, lanes and smaller market spaces.</li>
               <li>Sells grocery and staples, beverages, snacks and biscuits, personal care, homecare and hygiene, and stationery.</li>
-              <li><strong>Super Mart: 1000–3000 sq ft</strong> — A larger store for busy roads and junctions, with more shelf space and category choice.</li>
+              <li><strong>Super Mart: 1,001?3,000 sq ft</strong> — A larger store for busy roads and junctions, with more shelf space and category choice.</li>
               <li>Adds dairy items and fruits and vegetables to bring customers more often.</li>
-              <li><strong>Hyper Mart: 3000–8000 sq ft</strong> — A full-scale retail store for large commercial spaces with parking and strong passing traffic.</li>
+              <li><strong>Hyper Mart: 3,001?8,000 sq ft</strong> — A full-scale retail store for large commercial spaces with parking and strong passing traffic.</li>
               <li>Adds gifts and toys and frozen ready-to-eat products for a complete family shopping visit.</li>
             </ul>
 
@@ -199,7 +199,7 @@ const Content = () => {
               Total Investment to Open a Retail Store Franchise in Amroha
             </h2>
             <ul className="list-disc space-y-2 pl-6">
-              <li>A Buyzaar Mart Mini Store of 600–1000 sq ft needs a total investment of roughly 18.5 Lakh to ₹20 lakh.</li>
+              <li>A Buyzaar Mart Mini Store of 600–1000 sq ft needs a total investment of roughly 18.5 Lakh to ₹26 lakh.</li>
 
               <li>The final figure depends on the store size, location, arrangement and the interior work needed at your premises.</li>
               <li>Larger formats need a higher total investment, and the company can estimate it for your exact property.</li>
@@ -347,7 +347,7 @@ const Content = () => {
                   Q1. What is the total investment to open a retail store franchise in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600–1000 sq ft needs about ₹15–20 lakh in total, depending on size, location and interiors.
+                  A Mini Mart of 600–1000 sq ft needs about ₹18.5–26 lakhakh in total, depending on size, location and interiors.
                 </p>
               </div>
 

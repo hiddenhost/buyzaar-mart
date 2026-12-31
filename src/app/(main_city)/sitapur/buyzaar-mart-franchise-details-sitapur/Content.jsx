@@ -223,7 +223,7 @@ const Content = () => {
                 owners.
               </li>
             </ul>
-            <h3 className={h3}>Super Mart: 1,000 to 3,000 Square Feet</h3>
+            <h3 className={h3}>Super Mart: 1,001?3,000 Square Feet</h3>
             <ul className={ul}>
               <li>
                 It carries the Mini Mart range and adds dairy items and fruits
@@ -234,7 +234,7 @@ const Content = () => {
                 baskets.
               </li>
             </ul>
-            <h3 className={h3}>Hyper Mart: 3,000 to 8,000 Square Feet</h3>
+            <h3 className={h3}>Hyper Mart: 3,001?8,000 Square Feet</h3>
             <ul className={ul}>
               <li>
                 It adds gifts, toys and frozen ready-to-eat products to the

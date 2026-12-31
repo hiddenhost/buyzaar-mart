@@ -38,7 +38,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Super Mart Franchise",
         description:
-          "A 1,001–3,000 sq. ft. grocery and FMCG store franchise format in Aligarh, with investment starting from approximately ₹26.63 lakh depending on area, location, and interior specifications.",
+          "A 1,001–3,000 sq. ft. grocery and FMCG store franchise format in Aligarh, with investment starting from approximately ₹27 lakh depending on area, location, and interior specifications.",
       },
       {
         "@type": "Offer",
@@ -59,7 +59,7 @@ const faqSchema = {
       name: "What is the mart franchise cost in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart starts from 18.5 Lakh to ₹22 lakh. Super Mart starts near ₹26.63 lakh, and Hyper Mart depends on area.",
+        text: "A Mini Mart starts from 18.5 Lakh to ₹26 lakh. Super Mart starts near ₹27 lakh, and Hyper Mart depends on area.",
 
       },
     },
@@ -285,7 +285,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Investment range: Starts from approximately ₹26.63 lakh and
+                Investment range: Starts from approximately ₹27 lakh and
                 varies with area, location and interior specifications.
               </li>
               <li>
@@ -628,9 +628,9 @@ const Content = () => {
                   What is the mart franchise cost in Aligarh?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart starts from 18.5 Lakh to ₹22 lakh. Super Mart
+                  A Mini Mart starts from 18.5 Lakh to ₹26 lakh. Super Mart
 
-                  starts near ₹26.63 lakh, and Hyper Mart depends on area.
+                  starts near ₹27 lakh, and Hyper Mart depends on area.
                 </p>
               </div>
 

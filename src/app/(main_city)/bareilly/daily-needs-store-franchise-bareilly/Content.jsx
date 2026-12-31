@@ -320,7 +320,7 @@ const Content = () => {
               The Mini Mart is the most accessible entry point for first-time
               franchise owners in Bareilly. It is designed for compact locations
               within residential colonies, smaller market areas, or
-              locality-level commercial spots. Starting from approximately ₹15
+              locality-level commercial spots. Starting from approximately ₹18.5
               Lakh in total investment, the Mini Mart allows you to start a
               professional daily needs store without overextending your capital.
               It carries a curated selection of fast-moving essentials and is

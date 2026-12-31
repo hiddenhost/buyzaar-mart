@@ -78,7 +78,7 @@ const faqSchema = {
       name: "How much investment is needed?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats and FOCO cost more.",
+        text: "A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. Larger formats and FOCO cost more.",
 
       },
     },
@@ -291,13 +291,13 @@ const Content = () => {
                 The entry format for residential lanes, colonies and compact shops, with at least 600 sq ft of carpet area. It stocks personal care, beverages, grocery and staples, home care and hygiene, stationery, and snacks and biscuits.
               </li>
               <li>
-                The brand indicates about 18.5 Lakh to ₹20 lakh in total investment, depending on size, arrangement and location.
+                The brand indicates about 18.5 Lakh to ₹26 lakh in total investment, depending on size, arrangement and location.
 
               </li>
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1,000–3,000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -310,7 +310,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3,000–8,000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -530,7 +530,7 @@ const Content = () => {
                   How much investment is needed?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats and FOCO cost more.
+                  A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. Larger formats and FOCO cost more.
 
                 </p>
               </div>

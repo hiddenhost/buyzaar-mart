@@ -8,7 +8,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Grocery Store Franchise Cost in Rampur | The Buyzaar Mart",
   description:
-    "Grocery store franchise cost in Rampur: ₹15–20 lakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
+    "Grocery store franchise cost in Rampur: ₹18.5–26 lakhakh total investment for a Buyzaar Mart Mini Mart with setup, POS, training and supply support. Apply now.",
   url: "https://www.thebuyzaarmart.com/rampur/grocery-store-franchise-cost-rampur",
   telephone: "+919217991727",
   address: {
@@ -31,18 +31,18 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart (600–1,000 sq ft)",
         description:
-          "Carries personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits. Total investment typically falls between 18.5 Lakh and ₹20 lakh.",
+          "Carries personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits. Total investment typically falls between 18.5 Lakh and ₹26 lakh.",
 
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1,000–3,000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Adds dairy items and fruits and vegetables to the Mini Mart categories, suited to busy market areas and main roads.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3,000–8,000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Includes gifts and toys and frozen ready-to-eat items along with all Super Mart categories for a full family shopping destination.",
       },
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the grocery store franchise cost in Rampur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment for a Buyzaar Mart Mini Mart in Rampur typically ranges from 18.5 Lakh to ₹20 lakh, depending on store size and setup needs.",
+        text: "The total investment for a Buyzaar Mart Mini Mart in Rampur typically ranges from 18.5 Lakh to ₹26 lakh, depending on store size and setup needs.",
 
       },
     },
@@ -69,7 +69,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A minimum of 600 sq ft carpet area is required, with Mini Mart at 600–1,000 sq ft, Super Mart at 1,000–3,000 sq ft and Hyper Mart above 3,000 sq ft.",
+        text: "A minimum of 600 sq ft carpet area is required, with Mini Mart at 600–1,000 sq ft, Super Mart at 1,001?3,000 sq ft and Hyper Mart above 3,000 sq ft.",
       },
     },
     {
@@ -145,7 +145,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Thinking about the grocery store franchise cost in Rampur before you commit your savings is the smartest first step, and The Buyzaar Mart makes that step simple with a clear Mini Mart entry point of 18.5 Lakh to ₹20 lakh total investment.
+                Thinking about the grocery store franchise cost in Rampur before you commit your savings is the smartest first step, and The Buyzaar Mart makes that step simple with a clear Mini Mart entry point of 18.5 Lakh to ₹26 lakh total investment.
 
               </li>
               <li>
@@ -270,7 +270,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Total Investment at a Glance</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                For a Mini Mart of 600 to 1,000 sq ft, the total investment for a Buyzaar Mart franchise in Rampur typically falls between 18.5 Lakh and ₹20 lakh.
+                For a Mini Mart of 600 to 1,000 sq ft, the total investment for a Buyzaar Mart franchise in Rampur typically falls between 18.5 Lakh and ₹26 lakh.
 
               </li>
               <li>
@@ -358,7 +358,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Super Mart (1,000–3,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Suits busy market areas and main roads where families want a wider range in one visit.
@@ -372,7 +372,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3,000–8,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Designed for large premises on high-traffic roads with ample parking.
@@ -539,7 +539,7 @@ const Content = () => {
                   What is the grocery store franchise cost in Rampur?
                 </h3>
                 <p className="mt-2">
-                  The total investment for a Buyzaar Mart Mini Mart in Rampur typically ranges from 18.5 Lakh to ₹20 lakh, depending on store size and setup needs.
+                  The total investment for a Buyzaar Mart Mini Mart in Rampur typically ranges from 18.5 Lakh to ₹26 lakh, depending on store size and setup needs.
 
                 </p>
               </div>
@@ -550,7 +550,7 @@ const Content = () => {
                   How much space do I need?
                 </h3>
                 <p className="mt-2">
-                  A minimum of 600 sq ft carpet area is required, with Mini Mart at 600–1,000 sq ft, Super Mart at 1,000–3,000 sq ft and Hyper Mart above 3,000 sq ft.
+                  A minimum of 600 sq ft carpet area is required, with Mini Mart at 600–1,000 sq ft, Super Mart at 1,001?3,000 sq ft and Hyper Mart above 3,000 sq ft.
                 </p>
               </div>
 
@@ -614,7 +614,7 @@ const Content = () => {
 
               <ul className="mb-4 list-disc space-y-2 pl-6 text-gray-800">
                 <li>
-                  The Buyzaar Mart offers a grocery store franchise in Rampur with a Mini Mart entry point of 18.5 Lakh to ₹20 lakh total investment.
+                  The Buyzaar Mart offers a grocery store franchise in Rampur with a Mini Mart entry point of 18.5 Lakh to ₹26 lakh total investment.
 
                 </li>
                 <li>

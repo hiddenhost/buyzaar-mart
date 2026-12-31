@@ -108,7 +108,7 @@ const Content = () => {
             </ul>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900">
-              Supermart (1,000-3,000 sq ft) - Community Hub
+              Supermart (1,001?3,000 sq ft) - Community Hub
             </h3>
             <ul className="list-disc list-inside ml-4 space-y-2 mb-6">
               <li><strong>Franchise Fee:</strong> ₹2,95,000</li>
@@ -119,7 +119,7 @@ const Content = () => {
             </ul>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900">
-              Hypermart (3,000-8,000 sq ft) - Mega Destination
+              Hypermart (3,001?8,000 sq ft) - Mega Destination
             </h3>
             <ul className="list-disc list-inside ml-4 space-y-2 mb-6">
               <li><strong>Franchise Fee:</strong> ₹2,95,000</li>

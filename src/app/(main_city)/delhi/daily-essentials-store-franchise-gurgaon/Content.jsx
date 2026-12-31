@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the minimum investment for a daily essentials store franchise in Gurgaon?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.",
+        text: "A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹26 lakh depending on location and fit-out.",
 
       },
     },
@@ -254,7 +254,7 @@ const Content = () => {
                 Store size: Approximately 600–1,000 sq ft (a minimum carpet area of 600 sq ft is required for any Buyzaar Mart store)
               </li>
               <li>
-                Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹22 lakh
+                Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹26 lakh
 
               </li>
               <li>
@@ -271,7 +271,7 @@ const Content = () => {
                 Store size: Approximately 1,001–3,000 sq ft
               </li>
               <li>
-                Investment: Starting from approximately ₹26.6 lakh, scaling with size and fit-out
+                Investment: ₹27–76 lakh, scaling with size and fit-out
               </li>
               <li>
                 Best fit in Gurgaon: Dwarka Expressway township commercial blocks in Sectors 82–102, Southern Peripheral Road commercial units, Golf Course Extension commercial areas, Palam Vihar main market, and main road commercial spaces in Sector 45 and Sector 46
@@ -430,7 +430,7 @@ const Content = () => {
                 </h3>
                 <ul >
                   <li>
-                    A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.
+                    A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹26 lakh depending on location and fit-out.
 
                   </li>
                 </ul>

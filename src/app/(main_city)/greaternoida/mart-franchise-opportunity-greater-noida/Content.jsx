@@ -260,7 +260,7 @@ const Content = () => {
             </p>
 
             <p>
-              <strong>Total Investment:</strong> ₹71,40,887
+              <strong>Total Investment:</strong> ₹27 lakh?76 lakh
             </p>
 
             <ul className="ml-4 list-inside list-disc space-y-2">

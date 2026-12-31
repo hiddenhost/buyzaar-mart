@@ -255,7 +255,7 @@ const Content = () => {
 
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart (600–1,000 sq. ft.): Starting from approximately 18.5 Lakh to ₹20 lakh, covering store setup, opening inventory, POS deployment, and launch support — the most accessible starting point for new franchise owners.</li>
+              <li>Mini Mart (600–1,000 sq. ft.): Starting from approximately 18.5 Lakh to ₹26 lakh, covering store setup, opening inventory, POS deployment, and launch support — the most accessible starting point for new franchise owners.</li>
 
               <li>Super Mart (1,001–3,000 sq. ft.): A mid-tier investment suited to busier residential-commercial locations, offering a broader product range than a Mini Mart.</li>
               <li>Whichever format you start with, the underlying process — inquiry, evaluation, documentation, setup, and launch — remains largely the same, only scaling in complexity with store size.</li>

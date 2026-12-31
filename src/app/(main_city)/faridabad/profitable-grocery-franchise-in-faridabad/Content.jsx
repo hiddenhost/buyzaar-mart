@@ -310,7 +310,7 @@ const Content = () => {
               <li>Franchise fee including 18% GST: ₹2,95,000</li>
               <li>Security deposit: ₹4,45,887</li>
               <li>
-                <strong>Total investment:</strong> ₹71,40,887
+                <strong>Total investment:</strong> ₹27 lakh?76 lakh
               </li>
             </ul>
 

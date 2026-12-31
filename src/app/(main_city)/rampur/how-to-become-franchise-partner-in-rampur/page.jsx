@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Become a Franchise Partner in Rampur | Buyzaar Mart",
   description:
-    "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart provides.",
+    "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart provides.",
   keywords: [
     "how to become franchise partner in Rampur",
     "franchise partner in Rampur",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "How to Become a Franchise Partner in Rampur | Buyzaar Mart",
     description:
-      "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart provides.",
+      "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart provides.",
     url: "https://www.thebuyzaarmart.com/rampur/how-to-become-franchise-partner-in-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Become a Franchise Partner in Rampur | Buyzaar Mart",
     description:
-      "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart provides.",
+      "Want to become a franchise partner in Rampur? See eligibility, documents, steps, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart provides.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "FOCM Franchise Opportunity in Amroha | The Buyzaar Mart",
   description:
-    "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹15–20 lakh, 18–20% margin, full training and support.",
+    "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹18.5–26 lakhakh, 18–20% margin, full training and support.",
   keywords: [
     "focm franchise opportunity amroha",
     "focm franchise amroha",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "FOCM Franchise Opportunity in Amroha | The Buyzaar Mart",
     description:
-      "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹15–20 lakh, 18–20% margin, full training and support.",
+      "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹18.5–26 lakhakh, 18–20% margin, full training and support.",
     url: "https://www.thebuyzaarmart.com/amroha/focm-franchise-opportunity-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "FOCM Franchise Opportunity in Amroha | The Buyzaar Mart",
     description:
-      "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹15–20 lakh, 18–20% margin, full training and support.",
+      "Start a supermarket with the FOCM franchise opportunity in Amroha. Investment ₹18.5–26 lakhakh, 18–20% margin, full training and support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

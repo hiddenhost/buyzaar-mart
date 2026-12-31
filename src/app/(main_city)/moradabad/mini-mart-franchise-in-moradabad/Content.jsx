@@ -47,7 +47,7 @@ const faqSchema = {
       name: "What is the total investment required for a Mini Mart franchise in Moradabad?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment typically ranges from approximately 18.5 Lakh to ₹22 lakh, depending on store size, location, and fit-out condition.",
+        text: "The total investment typically ranges from approximately 18.5 Lakh to ₹26 lakh, depending on store size, location, and fit-out condition.",
 
       },
     },
@@ -597,8 +597,8 @@ const Content = () => {
                   franchise in Moradabad?
                 </h3>
                 <p className="mt-2">
-                  The total investment typically ranges from approximately ₹15
-                  lakh to ₹22 lakh, depending on store size, location, and
+                  The total investment typically ranges from approximately ₹18.5
+                  lakh to ₹26 lakh, depending on store size, location, and
                   fit-out condition.
                 </p>
               </div>

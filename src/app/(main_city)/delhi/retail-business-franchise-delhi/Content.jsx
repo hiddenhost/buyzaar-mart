@@ -58,7 +58,7 @@ const faqSchema = {
       name: 'What is the minimum investment to start a retail business franchise in Delhi NCR?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'The minimum investment for a Mini Mart format (600–1000 sqft) is approximately ₹15–25 lakh, including store setup, fixtures, initial stock, technology, and working capital.',
+        text: 'The investment for a Mini Mart format (600–1,000 sq ft) is approximately ₹18.5–26 lakh, including store setup, fixtures, initial stock, technology, and working capital.',
       },
     },
     {
@@ -604,9 +604,9 @@ const Content = () => {
                 <strong>Investment &amp; ROI:</strong>
                 {' '}
                 Lowest capital expenditure
-                (typically ₹15
+                (typically ₹18.5
                 {String.fromCharCode(8211)}
-                25 Lakhs). Low overheads (rent, electricity) mean
+                26 Lakhs). Low overheads (rent, electricity) mean
                 fastest operational break-even.
               </li>
             </ul>
@@ -1069,7 +1069,7 @@ const Content = () => {
                 <p className="mt-2 text-gray-700">
                   A1: Minimum investment for Mini Mart format (600
                   {String.fromCharCode(8211)}
-                  1000 sqft) is approximately ₹15–25 lakh.
+                  1,000 sq ft) is approximately ₹18.5–26 lakh.
                 </p>
               </div>
 

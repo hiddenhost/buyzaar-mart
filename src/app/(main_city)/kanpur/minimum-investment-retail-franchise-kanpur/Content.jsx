@@ -168,7 +168,7 @@ const Content = () => {
               </h3>
               <p className="mt-2">
                 <strong>
-                  Total Investment: &#8377;18.5 lakh to &#8377;22 Lakh
+                  Total Investment: &#8377;18.5 lakh to &#8377;26 Lakh
                 </strong>
               </p>
             </div>
@@ -243,7 +243,7 @@ const Content = () => {
                 Minimum Investment for Super Mart
               </h3>
               <p className="mt-2">
-                <strong>Total Investment: &#8377;71,40,887</strong>
+                <strong>Total Investment: &#8377;27 lakh?76 lakh</strong>
               </p>
             </div>
 

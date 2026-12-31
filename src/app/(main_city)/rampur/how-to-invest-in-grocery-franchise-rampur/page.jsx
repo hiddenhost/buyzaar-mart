@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Invest in Grocery Franchise in Rampur | Buyzaar Mart",
   description:
-    "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹15-20 lakh Mini Mart investment, margins, risks and the steps to apply.",
+    "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹18.5–26 lakhakh Mini Mart investment, margins, risks and the steps to apply.",
   keywords: [
     "how to invest in grocery franchise Rampur",
     "grocery franchise in Rampur",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "How to Invest in Grocery Franchise in Rampur | Buyzaar Mart",
     description:
-      "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹15-20 lakh Mini Mart investment, margins, risks and the steps to apply.",
+      "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹18.5–26 lakhakh Mini Mart investment, margins, risks and the steps to apply.",
     url: "https://www.thebuyzaarmart.com/rampur/how-to-invest-in-grocery-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Invest in Grocery Franchise in Rampur | Buyzaar Mart",
     description:
-      "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹15-20 lakh Mini Mart investment, margins, risks and the steps to apply.",
+      "Planning to invest in a grocery franchise in Rampur? Learn the models, formats, ₹18.5–26 lakhakh Mini Mart investment, margins, risks and the steps to apply.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

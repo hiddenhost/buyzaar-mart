@@ -78,7 +78,7 @@ const faqSchema = {
       name: "What store sizes are available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart of 600–1000 sq ft, Super Mart of 1000–3000 sq ft and Hyper Mart of 3000–8000 sq ft.",
+        text: "Mini Mart of 600–1000 sq ft, Super Mart of 1,001?3,000 sq ft and Hyper Mart of 3,001?8,000 sq ft.",
       },
     },
     {
@@ -211,7 +211,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000–3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -224,7 +224,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000–8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -256,7 +256,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The franchise starts from a total investment of 18.5 Lakh, and the FAQ page mentions roughly ₹15–20 lakh for a Mini Mart of 600–1000 sq ft.
+                The franchise starts from a total investment of 18.5 Lakh, and the FAQ page mentions roughly ₹18.5–26 lakhakh for a Mini Mart of 600–1000 sq ft.
 
               </li>
               <li>
@@ -675,7 +675,7 @@ const Content = () => {
                   Q3. What store sizes are available?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart of 600–1000 sq ft, Super Mart of 1000–3000 sq ft and Hyper Mart of 3000–8000 sq ft.
+                  Mini Mart of 600–1000 sq ft, Super Mart of 1,001?3,000 sq ft and Hyper Mart of 3,001?8,000 sq ft.
                 </p>
               </div>
 

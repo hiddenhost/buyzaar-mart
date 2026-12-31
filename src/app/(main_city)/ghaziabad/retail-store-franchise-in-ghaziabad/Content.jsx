@@ -60,7 +60,7 @@ const faqSchema = {
       "name": "What is the minimum investment to start a retail store franchise in Ghaziabad?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You can start a Buyzaar Mart retail store franchise in Ghaziabad with approximately ₹10–16 lakhs for a Mini Mart format. Super Mart investment ranges from ₹17–26 lakhs and Hyper Mart from ₹28–42 lakhs, depending on location and store size."
+        "text": "You can start a Buyzaar Mart retail store franchise in Ghaziabad with ₹18.5–26 lakh for a Mini Mart, ₹27–76 lakh for a Super Mart, or ₹77 lakh–₹2 crore for a Hyper Mart, depending on location and store size."
       }
     },
     {
@@ -247,9 +247,9 @@ const Content = () => {
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-semibold text-gray-900">Total Estimated</td>
-                    <td className="px-4 py-3 font-semibold text-gray-900">₹10–16L</td>
-                    <td className="px-4 py-3 font-semibold text-gray-900">₹17–26L</td>
-                    <td className="px-4 py-3 font-semibold text-gray-900">₹28–42L</td>
+                    <td className="px-4 py-3 font-semibold text-gray-900">₹18.5–26L</td>
+                    <td className="px-4 py-3 font-semibold text-gray-900">₹27–76L</td>
+                    <td className="px-4 py-3 font-semibold text-gray-900">₹77L–₹2Cr</td>
                   </tr>
                 </tbody>
               </table>
@@ -322,7 +322,7 @@ const Content = () => {
                 <h3 className="font-medium text-gray-900">
                   1. What is the minimum investment to start a retail store franchise in Ghaziabad?
                 </h3>
-                <p className="mt-2">You can open a Mini Mart format for approximately ₹10–16 lakhs in Ghaziabad. Super Mart ranges from ₹17–26 lakhs and Hyper Mart from ₹28–42 lakhs. We provide a free personalized breakdown after understanding your location.</p>
+                <p className="mt-2">Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, Super Mart from ₹27 lakh to ₹76 lakh, and Hyper Mart from ₹77 lakh to ₹2 crore. We provide a free personalized breakdown after understanding your location.</p>
               </div>
 
               <div>

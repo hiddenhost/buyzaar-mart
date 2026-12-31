@@ -183,7 +183,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Entry-level Mini Mart FOCM franchises in Bulandshahr typically start from around 18.5 Lakh to ₹20 Lakh for a compact neighbourhood-format store.</li>
+              <li>Entry-level Mini Mart FOCM franchises in Bulandshahr typically start from around 18.5 Lakh to ₹26 Lakh for a compact neighbourhood-format store.</li>
 
               <li>Investment components generally include opening stock, interior setup, a software/technology fee, the one-time franchise fee, and a security deposit.</li>
               <li>The one-time franchise fee typically falls in the range of a few lakh rupees, inclusive of applicable GST, and covers brand access, systems, training, and launch support.</li>

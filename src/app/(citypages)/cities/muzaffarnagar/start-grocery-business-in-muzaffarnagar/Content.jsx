@@ -68,7 +68,7 @@ const Content = () => {
               This is the section most aspiring grocery entrepreneurs in Muzaffarnagar want to see clearly. Below is a realistic and detailed investment breakdown for starting a grocery hypermart in Muzaffarnagar, based on The Buyzaar Mart's operational experience and market understanding.
             </p>
 
-            <p>All figures are approximate ranges. Actual costs will vary depending on location, store size, and finishing standards. This breakdown is for a mid-to-large hypermart of approximately 3,000 to 8,000 square feet.</p>
+            <p>All figures are approximate ranges. Actual costs will vary depending on location, store size, and finishing standards. This breakdown is for a mid-to-large hypermart of approximately 3,001?8,000 square feet.</p>
 
             <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
               <h3 className="text-lg font-semibold text-gray-900 mb-4">Investment Breakdown</h3>
@@ -163,7 +163,7 @@ const Content = () => {
                   What is the minimum investment required to start a grocery store in Muzaffarnagar?
                 </h3>
                 <p className="text-sm">
-                  Investment usually starts from ₹5–10 lakhs for a small kirana store and can go up to ₹15–75 lakhs for a mini/supermarket depending on size, location, and inventory.
+                  Investment usually starts from ₹5–10 lakhs for a small kirana store. Buyzaar Mart formats range from ₹18.5–76 lakh for Mini and Super Marts, depending on size, location, and inventory.
                 </p>
               </div>
 

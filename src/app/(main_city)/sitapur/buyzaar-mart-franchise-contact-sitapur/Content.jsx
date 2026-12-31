@@ -145,14 +145,14 @@ const sections = [
       {
         title: "Super Mart",
         items: [
-          "A Super Mart uses 1,000 to 3,000 square feet and adds dairy products, fruits and vegetables for a fuller household basket.",
+          "A Super Mart uses 1,001?3,000 square feet and adds dairy products, fruits and vegetables for a fuller household basket.",
           "It can be considered for a main road or busy market where families already come for larger purchases.",
         ],
       },
       {
         title: "Hyper Mart",
         items: [
-          "A Hyper Mart occupies 3,000 to 8,000 square feet and further includes gifts, toys and frozen ready-to-eat products.",
+          "A Hyper Mart occupies 3,001?8,000 square feet and further includes gifts, toys and frozen ready-to-eat products.",
           "It suits only strong locations, so share footfall observations and parking details before discussing this option.",
         ],
       },

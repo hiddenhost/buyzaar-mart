@@ -250,10 +250,10 @@ const Content = () => {
                 <span className="font-semibold">Mini Mart (600–1000 sq ft).</span> Ideal for residential lanes and compact commercial spaces, this format focuses on personal care, beverages, grocery and staples, homecare and hygiene, stationery, and snacks and biscuits.
               </li>
               <li>
-                <span className="font-semibold">Super Mart (1000–3000 sq ft).</span> Suited to main roads and larger colony markets, this format adds dairy items and fruits and vegetables, which bring daily footfall and a more complete shopping experience.
+                <span className="font-semibold">Super Mart (1,001?3,000 sq ft).</span> Suited to main roads and larger colony markets, this format adds dairy items and fruits and vegetables, which bring daily footfall and a more complete shopping experience.
               </li>
               <li>
-                <span className="font-semibold">Hyper Mart (3000–8000 sq ft).</span> Built for busy, high-visibility locations, this format also includes gifts and toys and frozen ready-to-eat items, creating a destination store with larger baskets.
+                <span className="font-semibold">Hyper Mart (3,001?8,000 sq ft).</span> Built for busy, high-visibility locations, this format also includes gifts and toys and frozen ready-to-eat items, creating a destination store with larger baskets.
               </li>
               <li>
                 Let your property guide the choice. The size of your available space, its location, parking and nearby households should drive the format, and the team can help you decide.

@@ -20,8 +20,8 @@ const localBusinessSchema = {
     name: "The Buyzaar Mart Formats in Gorakhpur",
     itemListElement: [
       { "@type": "Offer", name: "Mini Mart", description: "A 600 to 1,000 sq. ft. format for dense residential colonies and smaller commercial pockets." },
-      { "@type": "Offer", name: "Super Mart", description: "A 1,000 to 3,000 sq. ft. format for main markets and busy community zones." },
-      { "@type": "Offer", name: "Hyper Mart", description: "A 3,000 to 8,000 sq. ft. format for high-traffic commercial zones and large properties." }
+      { "@type": "Offer", name: "Super Mart", description: "A 1,001?3,000 sq. ft. format for main markets and busy community zones." },
+      { "@type": "Offer", name: "Hyper Mart", description: "A 3,001?8,000 sq. ft. format for high-traffic commercial zones and large properties." }
     ]
   }
 };
@@ -33,7 +33,7 @@ const faqSchema = {
     { "@type": "Question", name: "Which is the best mart franchise in Gorakhpur?", acceptedAnswer: { "@type": "Answer", text: "The best one fits your space and budget and offers stock protection, technology and support. The Buyzaar Mart offers three formats for this reason." } },
     { "@type": "Question", name: "What is the minimum investment?", acceptedAnswer: { "@type": "Answer", text: "A single unit starts from 18.5 Lakh, depending on format, area, stock and interiors." } },
 
-    { "@type": "Question", name: "How much space does each format need?", acceptedAnswer: { "@type": "Answer", text: "A Mini Mart needs 600 to 1,000 sq. ft., a Super Mart 1,000 to 3,000 sq. ft. and a Hyper Mart 3,000 to 8,000 sq. ft." } },
+    { "@type": "Question", name: "How much space does each format need?", acceptedAnswer: { "@type": "Answer", text: "A Mini Mart needs 600 to 1,000 sq. ft., a Super Mart 1,001?3,000 sq. ft. and a Hyper Mart 3,001?8,000 sq. ft." } },
     { "@type": "Question", name: "Do I need retail experience?", acceptedAnswer: { "@type": "Answer", text: "No. Training is provided, and the company-managed model handles daily operations." } },
     { "@type": "Question", name: "What margin does the brand indicate?", acceptedAnswer: { "@type": "Answer", text: "An effective gross margin of 18% to 20% on sales, which is not guaranteed." } },
     { "@type": "Question", name: "What happens to expired stock?", acceptedAnswer: { "@type": "Answer", text: "The company takes back expired and damaged goods." } },
@@ -73,13 +73,13 @@ const sections = [
   ]],
   ["Compare the Three Buyzaar Mart Formats", [
     "Mini Mart (600–1000 sq ft): Best for dense residential colonies and smaller commercial pockets. It offers personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits. It needs less space and stock investment, which suits first-time owners. It works well when customers prefer quick, convenient shopping close to home.",
-    "Super Mart (1000–3000 sq ft): Best for main market areas and busy community zones. It adds dairy items and fruits and vegetables to the Mini Mart range. It draws more frequent visits because customers can buy fresh and daily items together. It suits owners who have a larger property and want a broader product range.",
-    "Hyper Mart (3000–8000 sq ft): Best for high-traffic commercial zones and large properties. It adds gifts, toys and frozen ready-to-eat products to the Super Mart range. It offers the widest selection and a premium shopping experience. It suits investors who are ready for a larger investment and a wider customer catchment."
+    "Super Mart (1,001?3,000 sq ft): Best for main market areas and busy community zones. It adds dairy items and fruits and vegetables to the Mini Mart range. It draws more frequent visits because customers can buy fresh and daily items together. It suits owners who have a larger property and want a broader product range.",
+    "Hyper Mart (3,001?8,000 sq ft): Best for high-traffic commercial zones and large properties. It adds gifts, toys and frozen ready-to-eat products to the Super Mart range. It offers the widest selection and a premium shopping experience. It suits investors who are ready for a larger investment and a wider customer catchment."
   ]],
   ["Which Mart Format Is Best for You?", [
     "Choose a Mini Mart if your property is between 600 and 1000 sq ft, you want a lower starting investment, and your location is a residential colony with steady daily footfall.",
-    "Choose a Super Mart if you have 1000 to 3000 sq ft near a main market or community centre and want to add dairy, fruits and vegetables to attract frequent customers.",
-    "Choose a Hyper Mart if you own or can rent 3000 to 8000 sq ft in a busy commercial zone and want the widest range, including gifts, toys and frozen ready-to-eat items.",
+    "Choose a Super Mart if you have 1,001?3,000 sq ft near a main market or community centre and want to add dairy, fruits and vegetables to attract frequent customers.",
+    "Choose a Hyper Mart if you own or can rent 3,001?8,000 sq ft in a busy commercial zone and want the widest range, including gifts, toys and frozen ready-to-eat items.",
     "Not sure yet? Share your location, space and budget with our team. We review the site and recommend the most suitable format."
   ]],
   ["Business Model Options", [
@@ -195,7 +195,7 @@ const faqs = [
   ["Which is the best mart franchise in Gorakhpur?", "The best one fits your space and budget and offers stock protection, technology and support. The Buyzaar Mart offers three formats for this reason."],
   ["What is the minimum investment?", "A single unit starts from 18.5 Lakh, depending on format, area, stock and interiors."],
 
-  ["How much space does each format need?", "A Mini Mart needs 600–1000 sq ft, a Super Mart 1000–3000 sq ft and a Hyper Mart 3000–8000 sq ft."],
+  ["How much space does each format need?", "A Mini Mart needs 600–1000 sq ft, a Super Mart 1,001?3,000 sq ft and a Hyper Mart 3,001?8,000 sq ft."],
   ["Do I need retail experience?", "No. Training is provided, and the company-managed model handles daily operations."],
   ["What margin does the brand indicate?", "An effective gross margin of 18–20% on sales, which is not guaranteed."],
   ["What happens to expired stock?", "The company takes back expired and damaged goods."],

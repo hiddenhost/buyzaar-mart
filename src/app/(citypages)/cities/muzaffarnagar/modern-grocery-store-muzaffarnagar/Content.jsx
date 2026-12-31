@@ -139,7 +139,7 @@ const Content = () => {
                   <tr>
                     <td className="px-4 py-2 border-b">2. Store interior & fit-out</td>
                     <td className="px-4 py-2 border-b">₹9–11 lakh</td>
-                    <td className="px-4 py-2 border-b">₹15–20 lakh</td>
+                    <td className="px-4 py-2 border-b">₹18.5–26 lakhakh</td>
                     <td className="px-4 py-2 border-b">Flooring, lighting, painting, basic AC, and basic interior work.</td>
                   </tr>
                   <tr>
@@ -188,7 +188,7 @@ const Content = () => {
               </table>
             </div>
             <p className="font-semibold mt-2">
-              Total approximate investment | ₹15–20 lakh (Mini Mart) | ₹30–50 lakh (Super Mart) | Typical range for modern grocery store formats in Muzaffarnagar.
+              Total approximate investment | ₹18.5–26 lakhakh (Mini Mart) | ₹30–50 lakh (Super Mart) | Typical range for modern grocery store formats in Muzaffarnagar.
             </p>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">
@@ -210,7 +210,7 @@ const Content = () => {
             <ol className="list-decimal list-inside ml-4 space-y-2">
               <li>
                 <strong>Discuss your budget and location</strong><br/>
-                Share your available budget (₹15–75 lakh range) and preferred area in Muzaffarnagar. The franchise team will help you choose between Mini Mart, Super Mart, or Hyper Mart based on your site and goals.
+                Share your available budget (₹18.5 lakh–₹2 crore) and preferred area in Muzaffarnagar. The franchise team will help you choose between Mini Mart, Super Mart, or Hyper Mart based on your site and goals.
               </li>
               <li>
                 <strong>Go through the franchise process</strong><br/>
@@ -235,7 +235,7 @@ const Content = () => {
 
             <p><strong>Pro-investor benefits</strong></p>
             <ul className="list-disc list-inside ml-4 space-y-2">
-              <li>Low-risk, scalable model with Mini Mart starting around ₹15+ lakh and Super Mart around ₹30–50 lakh investment</li>
+              <li>Low-risk, scalable model with Mini Mart at ₹18.5–26 lakh and Super Mart at ₹27–76 lakh</li>
               <li>Company-managed operations and variables supply chain reduce your daily workload</li>
               <li>Strong local brand recall for a "modern grocery store in Muzaffarnagar" helps you attract repeat customers</li>
             </ul>
@@ -305,7 +305,7 @@ const Content = () => {
                   3. How much does it cost to open a modern grocery store in Muzaffarnagar?
                 </h3>
                 <p className="text-sm">
-                  For The Buyzaar Mart Mini Mart format (600–1000 sq. ft.), the typical investment starts around ₹15–20 lakh. For a Super Mart (1000–2000 sq. ft.), it ranges roughly ₹30–50 lakh, depending on location and finishing.
+                  For The Buyzaar Mart Mini Mart format (600–1000 sq. ft.), the typical investment starts around ₹18.5–26 lakhakh. For a Super Mart (1000–2000 sq. ft.), it ranges roughly ₹30–50 lakh, depending on location and finishing.
                 </p>
               </div>
 
@@ -332,7 +332,7 @@ const Content = () => {
                   6. Can I start a grocery business in Muzaffarnagar with low investment?
                 </h3>
                 <p className="text-sm">
-                  Yes. The Buyzaar Mart lets you start a modern grocery business in Muzaffarnagar with a Mini Mart format beginning around ₹15+ lakh, making it suitable for small-town entrepreneurs and part-time investors.
+                  Yes. The Buyzaar Mart lets you start a modern grocery business in Muzaffarnagar with a Mini Mart format beginning at ₹18.5 lakh, making it suitable for small-town entrepreneurs and part-time investors.
                 </p>
               </div>
             </div>

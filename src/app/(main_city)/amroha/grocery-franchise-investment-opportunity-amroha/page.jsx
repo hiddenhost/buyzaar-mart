@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Grocery Franchise Investment in Amroha | The Buyzaar Mart",
   description:
-    "Start a grocery franchise in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh, 18–20% gross margin, full setup, POS, training & support. Apply now.",
+    "Start a grocery franchise in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh, 18–20% gross margin, full setup, POS, training & support. Apply now.",
   keywords: [
     "grocery franchise in Amroha",
     "grocery franchise investment Amroha",
@@ -40,7 +40,7 @@ export const metadata = {
   openGraph: {
     title: "Grocery Franchise Investment in Amroha | The Buyzaar Mart",
     description:
-      "Start a grocery franchise in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh, 18–20% gross margin, full setup, POS, training & support. Apply now.",
+      "Start a grocery franchise in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh, 18–20% gross margin, full setup, POS, training & support. Apply now.",
     url: "https://www.thebuyzaarmart.com/amroha/grocery-franchise-investment-opportunity-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,7 +58,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Grocery Franchise Investment in Amroha | The Buyzaar Mart",
     description:
-      "Start a grocery franchise in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh, 18–20% gross margin, full setup, POS, training & support. Apply now.",
+      "Start a grocery franchise in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh, 18–20% gross margin, full setup, POS, training & support. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

@@ -272,18 +272,18 @@ const Content = () => {
                 <tbody>
                   <tr>
                     <td className="border border-gray-200 px-4 py-3">Mini Mart</td>
-                    <td className="border border-gray-200 px-4 py-3">300 &ndash; 600 sq. ft.</td>
-                    <td className="border border-gray-200 px-4 py-3">15,00,000</td>
+                    <td className="border border-gray-200 px-4 py-3">600 &ndash; 1,000 sq. ft.</td>
+                    <td className="border border-gray-200 px-4 py-3">18,50,000 &ndash; 26,00,000</td>
                   </tr>
                   <tr>
                     <td className="border border-gray-200 px-4 py-3">Super Mart</td>
-                    <td className="border border-gray-200 px-4 py-3">600 &ndash; 1500 sq. ft.</td>
-                    <td className="border border-gray-200 px-4 py-3">26,60,000</td>
+                    <td className="border border-gray-200 px-4 py-3">1,001 &ndash; 3,000 sq. ft.</td>
+                    <td className="border border-gray-200 px-4 py-3">27,00,000 &ndash; 76,00,000</td>
                   </tr>
                   <tr>
                     <td className="border border-gray-200 px-4 py-3">Hyper Mart</td>
-                    <td className="border border-gray-200 px-4 py-3">1500+ sq. ft.</td>
-                    <td className="border border-gray-200 px-4 py-3">78,90,000</td>
+                    <td className="border border-gray-200 px-4 py-3">3,001 &ndash; 8,000 sq. ft.</td>
+                    <td className="border border-gray-200 px-4 py-3">77,00,000 &ndash; 2,00,00,000</td>
                   </tr>
                 </tbody>
               </table>

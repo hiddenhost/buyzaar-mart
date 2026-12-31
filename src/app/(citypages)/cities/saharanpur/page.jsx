@@ -4,7 +4,7 @@ import Content from "./Content";
 export const metadata = {
   title: "Buyzaar Mart Franchise in Saharanpur | Supermarket Franchise Investment",
   description:
-    "Open Buyzaar Mart supermarket franchise in Saharanpur. Investment ₹12-40 lakhs. Three store formats available. Complete training, supply chain & marketing support. Apply now!",
+    "Open Buyzaar Mart supermarket franchise in Saharanpur. Investment ranges from ₹18.5 lakh to ₹2 crore across Mini, Super, and Hyper Mart formats. Complete training, supply chain and marketing support. Apply now!",
   keywords: [
     "buyzaar mart franchise saharanpur",
     "supermarket franchise saharanpur",
@@ -23,7 +23,7 @@ export const metadata = {
   openGraph: {
     title: "Buyzaar Mart Franchise in Saharanpur | Supermarket Franchise Opportunity",
     description:
-      "Launch your supermarket franchise in Saharanpur with Buyzaar Mart. Investment options from ₹12-40 lakhs. Complete business support provided.",
+      "Launch your supermarket franchise in Saharanpur with Buyzaar Mart. Investment ranges from ₹18.5 lakh to ₹2 crore across three store formats. Complete business support provided.",
     url: "https://www.thebuyzaarmart.com/cities/saharanpur",
     siteName: "The Buyzaar Mart",
     images: [

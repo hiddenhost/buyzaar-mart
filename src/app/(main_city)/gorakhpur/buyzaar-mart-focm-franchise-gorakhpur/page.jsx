@@ -4,7 +4,7 @@ import Content from "./Content";
 import Services from "@/app/components/Services";
 
 export const metadata = {
-  title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹15L",
+  title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹18.5L",
   description:
     "Own a Buyzaar Mart FOCM franchise in Gorakhpur. Franchise Owned, Company Managed model with full setup, supply chain, POS and support. Investment from 18.5 Lakh.",
 
@@ -37,7 +37,7 @@ export const metadata = {
       "https://www.thebuyzaarmart.com/gorakhpur/buyzaar-mart-focm-franchise-gorakhpur",
   },
   openGraph: {
-    title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹15L",
+    title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹18.5L",
     description:
       "Own a Buyzaar Mart FOCM franchise in Gorakhpur. Franchise Owned, Company Managed model with full setup, supply chain, POS and support. Investment from 18.5 Lakh.",
 
@@ -48,7 +48,7 @@ export const metadata = {
         url: "https://www.thebuyzaarmart.com/images/buyzaar-logo.png",
         width: 1200,
         height: 630,
-        alt: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹15L",
+        alt: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹18.5L",
       },
     ],
     locale: "en_IN",
@@ -56,7 +56,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹15L",
+    title: "Buyzaar Mart FOCM Franchise Gorakhpur | Invest from ₹18.5L",
     description:
       "Own a Buyzaar Mart FOCM franchise in Gorakhpur. Franchise Owned, Company Managed model with full setup, supply chain, POS and support. Investment from 18.5 Lakh.",
 

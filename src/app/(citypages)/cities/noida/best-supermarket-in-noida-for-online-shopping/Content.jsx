@@ -272,11 +272,11 @@ const Content = () => {
               <li>Homecare &amp; Hygiene – Cleaning agents, detergents, disinfectants, and household maintenance products chosen for reliability and consistent online availability.</li>
               <li>Stationery – Basic school and office supplies kept on hand for last-minute online orders, from notebooks to pens and other small essentials.</li>
               <li>Snacks &amp; Biscuits – A rotating mix of packaged snacks, biscuits, and quick-bite items ideal for households ordering online for daily consumption or small gatherings.</li>
-              <li><strong>Super Mart (1000–3000 sq. ft.)</strong></li>
+              <li><strong>Super Mart (1,001?3,000 sq. ft.)</strong></li>
               <li>Everything available in the Mini Mart format, offered at a larger scale with deeper online stock levels, plus:</li>
               <li>Dairy Items – Milk, curd, paneer, butter, and other daily dairy essentials sourced regularly to ensure freshness for online supermarket customers.</li>
               <li>Fruits &amp; Vegetables (F&amp;V) – A wider selection of seasonal fruits and vegetables procured through trusted regional suppliers, supporting the fresh-produce needs of larger households shopping online.</li>
-              <li><strong>Hyper Mart (3000–8000 sq. ft.)</strong></li>
+              <li><strong>Hyper Mart (3,001?8,000 sq. ft.)</strong></li>
               <li>Everything available in the Super Mart format, expanded further with a broader assortment and higher inventory depth, plus:</li>
               <li>Frozen Ready-to-Eat Items – A growing category of frozen foods and ready-to-eat meals available for online order, designed for busy households seeking convenient meal solutions without compromising on quality.</li>
               <li>Larger formats (Super Mart and Hyper Mart) generally power a wider online supermarket catalog, including fresh produce, dairy, and frozen items, making them well-suited to high-density residential sectors with varied household needs.</li>

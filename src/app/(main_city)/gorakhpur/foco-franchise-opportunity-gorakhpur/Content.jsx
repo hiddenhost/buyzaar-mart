@@ -84,7 +84,7 @@ const faqSchema = {
       name: "How much do I need to invest?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹26 Lakh.",
 
       },
     },
@@ -175,7 +175,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">Entry investment:</span> Starting
-                from 18.5 Lakh, with a Mini Mart generally in the ₹15–22 Lakh range
+                from 18.5 Lakh, with a Mini Mart generally in the ₹18.5–26 lakhakh range
 
                 depending on size, location, and premises condition.
               </li>

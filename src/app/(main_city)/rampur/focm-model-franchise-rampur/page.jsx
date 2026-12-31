@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "FOCM Model Franchise in Rampur | The Buyzaar Mart Supermarket",
   description:
-    "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+    "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
   keywords: [
     "FOCM model franchise Rampur",
     "FOCM franchise Rampur",
@@ -42,7 +42,7 @@ export const metadata = {
   openGraph: {
     title: "FOCM Model Franchise in Rampur | The Buyzaar Mart Supermarket",
     description:
-      "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+      "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
     url: "https://www.thebuyzaarmart.com/rampur/focm-model-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,7 +60,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "FOCM Model Franchise in Rampur | The Buyzaar Mart Supermarket",
     description:
-      "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+      "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

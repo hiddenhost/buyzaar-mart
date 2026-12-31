@@ -36,13 +36,13 @@ const localBusinessSchema = {
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1,000–3,000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Adds dairy items and fruits and vegetables to the same range, making it a complete daily-shopping destination.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3,000–8,000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Adds gifts, toys and frozen ready-to-eat products, giving customers a one-stop shopping experience on larger premises.",
       },
@@ -314,10 +314,10 @@ const Content = () => {
                 <span className="font-semibold">Mini Mart (600–1,000 sq ft)</span> includes personal care, beverages, grocery and staples, home care and hygiene, stationery, and snacks and biscuits.
               </li>
               <li>
-                <span className="font-semibold">Super Mart (1,000–3,000 sq ft)</span> adds dairy items and fruits and vegetables to the same range, making it a complete daily-shopping destination.
+                <span className="font-semibold">Super Mart (1,001?3,000 sq ft)</span> adds dairy items and fruits and vegetables to the same range, making it a complete daily-shopping destination.
               </li>
               <li>
-                <span className="font-semibold">Hyper Mart (3,000–8,000 sq ft)</span> adds gifts, toys and frozen ready-to-eat products, giving customers a one-stop shopping experience on larger premises.
+                <span className="font-semibold">Hyper Mart (3,001?8,000 sq ft)</span> adds gifts, toys and frozen ready-to-eat products, giving customers a one-stop shopping experience on larger premises.
               </li>
               <li>
                 When you enquire, tell the team your available space, and they will help you match it with the format that suits your Amroha location and budget.

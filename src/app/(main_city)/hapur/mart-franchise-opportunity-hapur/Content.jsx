@@ -192,13 +192,13 @@ const Content = () => {
               <li>A compact neighbourhood format covering personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits. It suits residential colonies and local market lanes where families prefer to shop close to home.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart: 1,000–3,000 sq ft</h3>
+            <h3 className="font-medium text-gray-900">Super Mart: 1,001?3,000 sq ft</h3>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>A mid-size format that adds dairy items and fruits and vegetables to the Mini Mart categories. It suits busier roads and bigger catchments, giving customers a fuller weekly shopping experience in a single visit.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart: 3,000–8,000 sq ft</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart: 3,001?8,000 sq ft</h3>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The largest format, which further adds gifts, toys and frozen ready-to-eat items. It suits main-road or complex locations that can draw families from across Hapur for complete household shopping under one roof.</li>

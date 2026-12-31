@@ -283,14 +283,14 @@ const Content = () => {
                         </ul>
 
 
-                        <h3 className="font-medium text-gray-900">2. Super Mart (1000–3000 sq. ft.)</h3>
+                        <h3 className="font-medium text-gray-900">2. Super Mart (1,001?3,000 sq. ft.)</h3>
                         <p>Everything available in the Mini Mart format, offered at a larger scale with deeper stock levels, plus:</p>
                         <ul className="list-disc space-y-2 pl-6">
                             <li>Dairy Items – Milk, curd, paneer, butter, and other daily dairy essentials sourced regularly to ensure freshness for both walk-in and delivery customers.</li>
                             <li>Fruits &amp; Vegetables (F&amp;V) – A dedicated fresh produce section featuring a wide selection of seasonal fruits and vegetables procured through trusted regional suppliers, restocked regularly to maintain freshness and support larger household needs.</li>
                         </ul>
 
-                        <h3 className="font-medium text-gray-900">3. Hyper Mart (3000–8000 sq. ft.)</h3>
+                        <h3 className="font-medium text-gray-900">3. Hyper Mart (3,001?8,000 sq. ft.)</h3>
                         <p>Everything available in the Super Mart format, expanded further with a broader assortment and higher inventory depth, plus:</p>
                         <ul className="list-disc space-y-2 pl-6">
                             <li>Extended Fresh Produce Range – A larger and more varied fruits and vegetables section, often including specialty or premium produce options alongside daily essentials.</li>

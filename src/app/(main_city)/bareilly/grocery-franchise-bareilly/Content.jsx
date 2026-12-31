@@ -238,7 +238,7 @@ const Content = () => {
             </p>
 
             <p>
-              The Buyzaar Mart is available for franchise from as low as ₹15
+              The Buyzaar Mart is available for franchise from as low as ₹18.5
               Lakh, making it one of the most accessible supermarket franchise
               opportunities in India. The brand offers a fully managed
               operational model, meaning franchise investors get a running

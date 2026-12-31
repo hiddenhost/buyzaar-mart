@@ -58,7 +58,7 @@ const faqSchema = {
       name: "How much does a grocery franchise cost in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats cost more.",
+        text: "A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. Larger formats cost more.",
 
       },
     },
@@ -272,13 +272,13 @@ const Content = () => {
                 The practical starting point for first-time owners. A minimum of 600 sq ft of carpet area is required for this format.
               </li>
               <li>
-                The brand indicates total investment of about 18.5 Lakh to ₹20 lakh, depending on store size, arrangement and location.
+                The brand indicates total investment of about 18.5 Lakh to ₹26 lakh, depending on store size, arrangement and location.
 
               </li>
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1,000–3,000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -291,7 +291,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3,000–8,000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -523,7 +523,7 @@ const Content = () => {
                   How much does a grocery franchise cost in Aligarh?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats cost more.
+                  A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. Larger formats cost more.
 
                 </p>
               </div>

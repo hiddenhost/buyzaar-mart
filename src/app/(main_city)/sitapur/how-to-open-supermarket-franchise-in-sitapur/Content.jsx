@@ -32,7 +32,7 @@ const faqSchema = {
       name: "How much space does a supermarket franchise need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Super Mart format requires 1,000 to 3,000 sq ft.",
+        text: "The Super Mart format requires 1,001?3,000 sq ft.",
       },
     },
     {
@@ -203,12 +203,12 @@ const Content = () => {
             <h2 className={h2}>Choose the Right Supermarket Format</h2>
             <ul className={ul}>
               <li>
-                Super Mart format: This option covers 1,000 to 3,000 square feet
+                Super Mart format: This option covers 1,001?3,000 square feet
                 and includes grocery, personal care, homecare, beverages,
                 stationery, snacks, dairy, fruits and vegetables.
               </li>
               <li>
-                Hyper Mart format: Planned for 3,000 to 8,000 square feet, it
+                Hyper Mart format: Planned for 3,001?8,000 square feet, it
                 also includes gifts, toys and frozen ready-to-eat products,
                 requiring deeper demand and stronger daily supervision.
               </li>
@@ -459,7 +459,7 @@ const Content = () => {
                   1. How much space does a supermarket franchise need?
                 </h3>
                 <p className="mt-2">
-                  The Super Mart format requires 1,000 to 3,000 sq ft.
+                  The Super Mart format requires 1,001?3,000 sq ft.
                 </p>
               </div>
               <div>

@@ -559,7 +559,7 @@ const Content = () => {
 
             <ul className="ml-4 list-inside list-disc space-y-2">
               <li>
-                <strong>Low investment entry point:</strong> Starting at ₹15
+                <strong>Low investment entry point:</strong> Starting at ₹18.5
                 Lakh, the franchise is among the more affordable organised
                 grocery franchise opportunities in the NCR.
               </li>

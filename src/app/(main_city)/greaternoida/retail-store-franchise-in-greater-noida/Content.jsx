@@ -34,7 +34,7 @@ const faqSchema = {
       name: "What is the minimum investment for a Buyzaar Mart retail franchise in Greater Noida?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment is approximately ₹13 Lakh to ₹18 Lakh for a Mini Mart covering franchise fee, setup, branding, POS, inventory, and working capital. Property rent is separate.",
+        text: "The total investment for a Mini Mart (600–1,000 sq. ft.) ranges from ₹18.5 lakh to ₹26 lakh, covering franchise fee, setup, branding, POS, inventory, and working capital. Property rent is separate.",
       },
     },
     {
@@ -540,7 +540,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Investors</h3>
 
             <p>
-              People with ₹15 to ₹22 Lakh available who want to deploy it in a
+              People with ₹18.5 to ₹26 lakh available who want to deploy it in a
               tangible retail business with real assets and recurring monthly
               revenue.
             </p>
@@ -552,7 +552,7 @@ const Content = () => {
                 Space of 600 to 1000 sq. ft. in a suitable location in Greater
                 Noida, whether owned or on lease.
               </li>
-              <li>Investment readiness of 18.5 Lakh to ₹22 Lakh.</li>
+              <li>Mini Mart investment readiness of ₹18.5 lakh to ₹26 lakh.</li>
 
               <li>
                 Willingness to maintain Buyzaar Mart brand and operational
@@ -613,8 +613,8 @@ const Content = () => {
                   franchise in Greater Noida?
                 </h3>
                 <p className="mt-2">
-                  The total investment is approximately ₹13 Lakh to ₹18 Lakh for
-                  a Mini Mart (600&ndash;900 sq. ft.), covering franchise fee,
+                  The total investment for a Mini Mart (600&ndash;1,000 sq. ft.)
+                  ranges from ₹18.5 lakh to ₹26 lakh, covering franchise fee,
                   setup, branding, POS, inventory, and working capital. Property
                   rent is separate.
                 </p>

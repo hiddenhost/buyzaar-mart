@@ -258,7 +258,7 @@ const Content = () => {
 
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart: approximate total investment of &#8377;15.25 lakh to &#8377;25 lakh, depending on store size, location, and fit-out condition.</li>
+              <li>Mini Mart: approximate total investment of &#8377;18.5 lakh to &#8377;26 lakh, depending on store size, location, and fit-out condition.</li>
               <li>Super Mart: higher investment than Mini Mart, based on larger carpet area, wider inventory, and expanded interior setup.</li>
               <li>Investment typically covers: franchise fee, interior design and shelving, POS billing technology, branding and signage, and opening inventory.</li>
               <li>Franchise owners can generally expect a profit margin in the range of 18% to 20% on sales, depending on store size, location, and monthly sales volume.</li>

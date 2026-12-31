@@ -179,7 +179,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The same format tiers apply, but here&apos;s how they specifically play out for grocery-focused stores:</li>
-              <li>Mini Mart (Rs 15.2–26.5 lakh): At this scale, perishable categories are typically kept limited (basic dairy, eggs, and a small fresh produce section) to manage wastage risk within a smaller, more controllable inventory footprint.</li>
+              <li>Mini Mart (Rs. 18.5–26 lakh): At this scale, perishable categories are typically kept limited (basic dairy, eggs, and a small fresh produce section) to manage wastage risk within a smaller, more controllable inventory footprint.</li>
               <li>Super Mart (Rs 26.5–78.8 lakh): This format can support a fuller grocery assortment, including expanded fresh produce, dairy, and frozen sections, since higher footfall helps offset the wastage risk of a broader perishable range.</li>
               <li>Hyper Mart (Rs 78.8 lakh–2 crore): At this scale, a comprehensive grocery department becomes viable, including full fresh produce, meat/dairy, and bakery sections, supported by higher inventory turnover and dedicated cold storage infrastructure.</li>
               <li>Choosing a format based purely on general retail logic without factoring in your ability to manage perishable categories can lead to avoidable wastage losses, particularly for first-time grocery franchise investors.</li>

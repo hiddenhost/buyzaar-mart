@@ -169,8 +169,8 @@ const Content = () => {
             </h2>
             <ul className="list-disc pl-6 space-y-2">
               <li>Mini Mart format, 600–1000 sq. ft., is the lowest investment tier and suits smaller spaces.</li>
-              <li>Super Mart format, 1000–3,000 sq. ft., is a mid-range option for residential catchments.</li>
-              <li>Hyper Mart format, 3000–8,000 sq. ft., is the highest investment tier with larger revenue potential.</li>
+              <li>Super Mart format, 1,001?3,000 sq. ft., is a mid-range option for residential catchments.</li>
+              <li>Hyper Mart format, 3,001?8,000 sq. ft., is the highest investment tier with larger revenue potential.</li>
               <li>Each tier fits within Buyzaar Mart's low investment supermarket franchise structure.</li>
             </ul>
 

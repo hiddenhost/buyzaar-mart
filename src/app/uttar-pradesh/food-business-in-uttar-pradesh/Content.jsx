@@ -191,7 +191,7 @@ Consumer behavior in Uttar Pradesh has shifted significantly toward organized re
                 <h3 className="font-semibold text-gray-900 mb-3">
                   What is the minimum investment required?
                 </h3>
-                <p>Minimum investment starts at approximately ₹15-22 lakhs depending on store format and size.</p>
+                <p>Mini Mart investment starts at approximately ₹18.5 lakh, with Super Mart and Hyper Mart formats ranging up to ₹2 crore depending on store size.</p>
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-3">

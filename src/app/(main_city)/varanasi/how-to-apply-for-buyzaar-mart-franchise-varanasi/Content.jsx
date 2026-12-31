@@ -204,8 +204,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart: approximately 600 to 1,000 sq. ft.; investment starts from around 18.5.</li>
-              <li>Super Mart: approximately 1,001 to 3,000 sq. ft.; investment starts from around ₹26.63 lakh, scaling with size and fit-out.</li>
-              <li>Hyper Mart: approximately 3,000 to 8,000 sq. ft.; investment is higher, depending on store size and location.</li>
+              <li>Super Mart: approximately 1,001 to 3,000 sq. ft.; investment ranges from ₹27 lakh to ₹76 lakh, depending on size and fit-out.</li>
+              <li>Hyper Mart: approximately 3,001?8,000 sq. ft.; investment is higher, depending on store size and location.</li>
               <li>Applicants should request a location-specific quote for their exact Varanasi site, since rental rates and fit-out costs vary by locality.</li>
             </ul>
 

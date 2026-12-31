@@ -204,18 +204,18 @@ const Content = () => {
 
             <h3 className="font-medium text-gray-900">Mini Mart (600 to 1,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
-              <li>The Buyzaar Mart franchise starts from around 18.5 Lakh, and a Mini Mart can be planned in a range of roughly ₹15.25 lakh to ₹25 lakh, based on area and interior choices.</li>
+              <li>The Buyzaar Mart Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, based on area and interior choices.</li>
 
               <li>Suits investors who want a lower entry cost and manageable stock levels.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1,000 to 3,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Adds dairy items and fruits and vegetables, which increase visit frequency but need careful freshness management.</li>
               <li>Needs a higher budget that scales with the area, so ask the team for a current estimate.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3,000 to 8,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Adds gifts and toys and frozen ready-to-eat products for a full family shopping stop.</li>
               <li>Suits investors with a larger budget and a high-traffic location.</li>

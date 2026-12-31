@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Start a Retail Franchise in Amroha | Buyzaar Mart",
   description:
-    "Planning a retail franchise in Amroha? Learn formats, documents, steps and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply now for support.",
+    "Planning a retail franchise in Amroha? Learn formats, documents, steps and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply now for support.",
   keywords: [
     "retail franchise in Amroha",
     "how to start retail franchise in Amroha",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "How to Start a Retail Franchise in Amroha | Buyzaar Mart",
     description:
-      "Planning a retail franchise in Amroha? Learn formats, documents, steps and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply now for support.",
+      "Planning a retail franchise in Amroha? Learn formats, documents, steps and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply now for support.",
     url: "https://www.thebuyzaarmart.com/amroha/how-to-start-retail-franchise-in-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,7 +59,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Start a Retail Franchise in Amroha | Buyzaar Mart",
     description:
-      "Planning a retail franchise in Amroha? Learn formats, documents, steps and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply now for support.",
+      "Planning a retail franchise in Amroha? Learn formats, documents, steps and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply now for support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

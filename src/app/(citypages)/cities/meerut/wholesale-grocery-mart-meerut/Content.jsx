@@ -116,7 +116,7 @@ const Content = () => {
             </h2>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900">
-              Supermart Wholesale (1,000-3,000 sq ft) – Perfect Market Entry
+              Supermart Wholesale (1,001?3,000 sq ft) – Perfect Market Entry
             </h3>
 
             <p>Ideal for entrepreneurs entering the wholesale grocery mart Meerut space with moderate investment:</p>
@@ -167,7 +167,7 @@ const Content = () => {
             </ul>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900">
-              Hypermart Wholesale (3,000-8,000 sq ft) – Market Leader
+              Hypermart Wholesale (3,001?8,000 sq ft) – Market Leader
             </h3>
 
             <p>For ambitious entrepreneurs targeting dominance in wholesale grocery suppliers Meerut:</p>

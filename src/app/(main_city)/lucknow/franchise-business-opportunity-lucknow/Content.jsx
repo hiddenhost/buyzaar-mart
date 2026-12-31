@@ -347,11 +347,9 @@ const Content = () => {
 
             <h3 className="font-medium text-gray-900">Mini Mart</h3>
             <p>
-              The Mini Mart is the entry-level format, suitable for smaller residential
-              locations, colony lanes, or housing society markets. It is ideal for investors
-              starting with approximately 18.5 Lakh to ₹25 lakh and generally fits spaces of
-
-              around 600 to 1000 square feet.
+              The Mini Mart is the entry-level format, suitable for residential locations,
+              colony lanes, or housing society markets. Investment ranges from ₹18.5 lakh
+              to ₹26 lakh, and the format fits spaces of 600 to 1,000 square feet.
             </p>
 
             <h3 className="font-medium text-gray-900">Super Mart</h3>

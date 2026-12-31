@@ -46,10 +46,10 @@ const contentSections = [
       "Mini Mart: 600–1,000 sq ft. This format is best suited to compact commercial spaces and residential colony markets.",
       "Mini Mart categories include grocery and staples, beverages, snacks and biscuits, personal care, home care and hygiene, and stationery.",
       "Mini Mart suits first-time entrepreneurs who want a lower starting investment.",
-      "Super Mart: 1,000–3,000 sq ft. This format is best suited to busy main roads and larger neighbourhood markets.",
+      "Super Mart: 1,001?3,000 sq ft. This format is best suited to busy main roads and larger neighbourhood markets.",
       "Super Mart adds dairy items and fruits and vegetables to the Mini Mart range.",
       "Super Mart suits owners who can support a wider range and higher daily billing volume.",
-      "Hyper Mart: 3,000–8,000 sq ft. This format is best suited to large commercial buildings, highway-facing properties, or mall-style locations.",
+      "Hyper Mart: 3,001?8,000 sq ft. This format is best suited to large commercial buildings, highway-facing properties, or mall-style locations.",
       "Hyper Mart adds gifts and toys and frozen ready-to-eat products to the Super Mart range.",
       "Hyper Mart suits investors who want a destination store and can commit a larger budget.",
     ],
@@ -161,7 +161,7 @@ const faqs = [
   {
     question: "Which store formats are available?",
     answer:
-      "Mini Mart is generally 600–1,000 sq ft, Super Mart is 1,000–3,000 sq ft, and Hyper Mart is 3,000–8,000 sq ft.",
+      "Mini Mart is generally 600–1,000 sq ft, Super Mart is 1,001?3,000 sq ft, and Hyper Mart is 3,001?8,000 sq ft.",
   },
   {
     question: "What is the FOCM model?",

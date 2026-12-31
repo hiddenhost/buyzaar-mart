@@ -588,7 +588,7 @@ const Content = () => {
                   franchise in Bareilly?
                 </h3>
                 <p className="mt-2 text-gray-700">
-                  The starting investment for a Buyzaar Mart franchise is ₹15
+                  The starting investment for a Buyzaar Mart franchise is ₹18.5
                   Lakh, which covers franchise fees, store setup, branding, POS
                   installation, initial inventory, and the grand launch
                   campaign.

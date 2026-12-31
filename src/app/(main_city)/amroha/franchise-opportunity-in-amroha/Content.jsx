@@ -8,7 +8,7 @@ const localBusinessSchema = {
     "@type": "LocalBusiness",
     name: "Franchise Opportunity in Amroha | The Buyzaar Mart",
     description:
-        "Start a supermarket franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, training, POS and supply support.",
+        "Start a supermarket franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, training, POS and supply support.",
     url: "https://www.thebuyzaarmart.com/amroha/franchise-opportunity-amroha",
     telephone: "+919217991727",
     email: "info@thebuyzaarmart.com",
@@ -68,7 +68,7 @@ const faqSchema = {
             name: "What is the total investment?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹20 lakh in total, depending on size, location and work required.",
+                text: "A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹26 lakh in total, depending on size, location and work required.",
             },
         },
         {
@@ -233,7 +233,7 @@ const Content = () => {
 
                         <ul className="list-disc space-y-2 pl-6">
                             <li>
-                                The total investment for a Buyzaar Mart Mini Store (600–1000 sq ft) typically ranges from 18.5 to ₹20 lakh, depending on store size and arrangement, location and the work needed at the premises.
+                                The total investment for a Buyzaar Mart Mini Store (600–1000 sq ft) typically ranges from 18.5 to ₹26 lakh, depending on store size and arrangement, location and the work needed at the premises.
                             </li>
                             <li>
                                 This entry point makes the opportunity accessible to first-time entrepreneurs, small shop owners and families who want to move into organised retail without a very large outlay.
@@ -315,10 +315,10 @@ const Content = () => {
                                 Mini Mart (600–1000 sq ft): a compact neighbourhood format covering grocery and staples, personal care, beverages, homecare and hygiene, stationery, snacks and biscuits.
                             </li>
                             <li>
-                                Super Mart (1000–3000 sq ft): adds dairy items and fruits and vegetables, which suit main roads and busy market areas with stronger footfall.
+                                Super Mart (1,001?3,000 sq ft): adds dairy items and fruits and vegetables, which suit main roads and busy market areas with stronger footfall.
                             </li>
                             <li>
-                                Hyper Mart (3000–8000 sq ft): the widest range, including gifts and toys and frozen ready-to-eat items, for large premises and destination shopping.
+                                Hyper Mart (3,001?8,000 sq ft): the widest range, including gifts and toys and frozen ready-to-eat items, for large premises and destination shopping.
                             </li>
                             <li>
                                 The final format depends on your area, location and budget, and the Buyzaar team recommends the best fit after surveying your proposed site.
@@ -473,7 +473,7 @@ const Content = () => {
                                     What is the total investment?
                                 </h3>
                                 <p className="mt-2">
-                                    A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹20 lakh in total, depending on size, location and work required.
+                                    A Mini Mart of 600–1000 sq ft typically needs 18.5 to ₹26 lakh in total, depending on size, location and work required.
                                 </p>
                             </div>
 

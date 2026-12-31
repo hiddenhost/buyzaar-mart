@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Low Investment Grocery Business Gangoh | Buyzaar Mart",
   description:
-    "Start a low investment grocery business in Gangoh with The Buyzaar Mart franchise. 3 flexible formats from ₹15L, full support, 18–20% margins. Apply today!",
+    "Start a low investment grocery business in Gangoh with The Buyzaar Mart franchise. Mini Mart investment starts from ₹18.5L, with formats up to ₹2Cr, full support, 18–20% margins. Apply today!",
   keywords: [
     "grocery store investment gangoh",
     "buyzaar mart gangoh",
@@ -27,7 +27,7 @@ export const metadata = {
   openGraph: {
     title: "Low Investment Grocery Business Gangoh | Buyzaar Mart",
     description:
-      "Start a low investment grocery business in Gangoh with The Buyzaar Mart franchise. 3 flexible formats from ₹15L, full support, 18–20% margins. Apply today!",
+      "Start a low investment grocery business in Gangoh with The Buyzaar Mart franchise. Mini Mart investment starts from ₹18.5L, with formats up to ₹2Cr, full support, 18–20% margins. Apply today!",
     url: "https://www.thebuyzaarmart.com/cities/gangoh/low-investment-grocery-business-in-gangoh",
     siteName: "The Buyzaar Mart",
     images: [
@@ -46,7 +46,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Low Investment Grocery Business Gangoh | Buyzaar Mart",
     description:
-      "Start a low investment grocery business in Gangoh with The Buyzaar Mart franchise. 3 flexible formats from ₹15L, full support, 18–20% margins. Apply today!",
+      "Start a low investment grocery business in Gangoh with The Buyzaar Mart franchise. Mini Mart investment starts from ₹18.5L, with formats up to ₹2Cr, full support, 18–20% margins. Apply today!",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

@@ -209,7 +209,7 @@ const Content = () => {
               <li>Interior &amp; Store Setup: Covers racking, branding, signage, lighting, and store fit-out based on the chosen format.</li>
               <li>POS &amp; Software Fee: Covers billing systems, inventory software, and CRM tools.</li>
               <li>Opening Stock: Initial inventory investment to stock the store with FMCG, grocery, and daily essential products.</li>
-              <li>Total Estimated Investment (Mini Mart, 600 sq. ft.): Roughly in the 18.5–₹25 lakh range, consistent with figures seen in other UP city launches.</li>
+              <li>Total Estimated Investment (Mini Mart, 600–1,000 sq. ft.): ₹18.5–26 lakh, consistent with the standard Mini Mart range.</li>
               <li>Super Mart and Hyper Mart formats in Mathura would scale upward from this base, proportionate to store size and stock volume — again, best confirmed directly with the franchise team before finalising a location.</li>
               <li>Ongoing costs to budget for include rent, staff salaries, electricity, and periodic restocking, which are separate from the one-time setup investment.</li>
             </ul>

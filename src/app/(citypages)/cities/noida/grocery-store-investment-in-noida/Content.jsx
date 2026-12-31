@@ -276,7 +276,7 @@ const Content = () => {
                   1. How much investment is required to open a grocery store in Noida?
                 </h3>
                 <p>
-                  The investment typically ranges from ₹10 lakh to ₹50 lakh for a standard supermarket, depending on store size, location, and setup. Larger formats may require higher capital.
+                  For The Buyzaar Mart, Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, Super Mart from ₹27 lakh to ₹76 lakh, and Hyper Mart from ₹77 lakh to ₹2 crore. Exact costs depend on store size, location, and setup.
                 </p>
               </div>
 

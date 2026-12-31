@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Grocery Franchise Cost in Muzaffarnagar | The Buyzaar Mart 2026 Guide",
 
-  description: "Complete grocery franchise cost in Muzaffarnagar with The Buyzaar Mart – from ₹25 lakhs investment to 25% ROI. Full support, low risks. Start your store now!",
+  description: "Complete grocery franchise cost in Muzaffarnagar with The Buyzaar Mart – Mini Mart investment from ₹18.5 lakh, with formats up to ₹2 crore. Full support, low risks. Start your store now!",
 
   keywords: "grocery franchise cost muzaffarnagar, buyzaar mart franchise muzaffarnagar, grocery franchise investment muzaffarnagar, 25 lakhs grocery franchise, 25% roi grocery franchise muzaffarnagar, buyzaar mart 2026 guide",
 
@@ -18,7 +18,7 @@ export const metadata = {
   openGraph: {
     title: "Grocery Franchise Cost in Muzaffarnagar | The Buyzaar Mart 2026 Guide",
 
-    description: "Complete grocery franchise cost in Muzaffarnagar with The Buyzaar Mart – from ₹25 lakhs investment to 25% ROI. Full support, low risks. Start your store now!",
+    description: "Complete grocery franchise cost in Muzaffarnagar with The Buyzaar Mart – Mini Mart investment from ₹18.5 lakh, with formats up to ₹2 crore. Full support, low risks. Start your store now!",
 
     url: "https://www.thebuyzaarmart.com/cities/muzaffarnagar/grocery-mart-franchise-in-muzaffarnagar",
 
@@ -42,7 +42,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Grocery Franchise Cost in Muzaffarnagar | The Buyzaar Mart 2026 Guide",
 
-    description: "Complete grocery franchise cost in Muzaffarnagar with The Buyzaar Mart – from ₹25 lakhs investment to 25% ROI. Full support, low risks. Start your store now!",
+    description: "Complete grocery franchise cost in Muzaffarnagar with The Buyzaar Mart – Mini Mart investment from ₹18.5 lakh, with formats up to ₹2 crore. Full support, low risks. Start your store now!",
 
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },

@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Mart Franchise Cost in Rampur | The Buyzaar Mart Guide",
   description:
-    "Mart franchise cost in Rampur: ₹15–20 lakh total investment for a Buyzaar Mart Mini Mart. Know formats, running costs, support and how to apply. Enquire today.",
+    "Mart franchise cost in Rampur: ₹18.5–26 lakhakh total investment for a Buyzaar Mart Mini Mart. Know formats, running costs, support and how to apply. Enquire today.",
   keywords: [
     "mart franchise cost Rampur",
     "mart franchise cost in Rampur",
@@ -42,7 +42,7 @@ export const metadata = {
   openGraph: {
     title: "Mart Franchise Cost in Rampur | The Buyzaar Mart Guide",
     description:
-      "Mart franchise cost in Rampur: ₹15–20 lakh total investment for a Buyzaar Mart Mini Mart. Know formats, running costs, support and how to apply. Enquire today.",
+      "Mart franchise cost in Rampur: ₹18.5–26 lakhakh total investment for a Buyzaar Mart Mini Mart. Know formats, running costs, support and how to apply. Enquire today.",
     url: "https://www.thebuyzaarmart.com/rampur/mart-franchise-cost-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -60,7 +60,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Mart Franchise Cost in Rampur | The Buyzaar Mart Guide",
     description:
-      "Mart franchise cost in Rampur: ₹15–20 lakh total investment for a Buyzaar Mart Mini Mart. Know formats, running costs, support and how to apply. Enquire today.",
+      "Mart franchise cost in Rampur: ₹18.5–26 lakhakh total investment for a Buyzaar Mart Mini Mart. Know formats, running costs, support and how to apply. Enquire today.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

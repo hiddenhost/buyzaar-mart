@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "How to Become a Franchise Partner in Amroha | Buyzaar Mart",
   description:
-    "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹15–20 lakh with The Buyzaar Mart.",
+    "Want to become a franchise partner in Amroha? See who can apply, models, documents, process and total investment of ₹18.5–26 lakhakh with The Buyzaar Mart.",
   url: "https://www.thebuyzaarmart.com/amroha/how-to-become-franchise-partner-in-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "How much total investment is needed to become a partner in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600–1000 sq ft needs about ₹15–20 lakh in total, depending on size, location and interiors.",
+        text: "A Mini Mart of 600–1000 sq ft needs about ₹18.5–26 lakhakh in total, depending on size, location and interiors.",
       },
     },
     {
@@ -193,8 +193,8 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart (600–1000 sq ft):</strong> Covers grocery and staples, beverages, snacks and biscuits, personal care, homecare and hygiene, and stationery.</li>
-              <li><strong>Super Mart (1000–3000 sq ft):</strong> Adds dairy items and fruits and vegetables to the Mini Mart range.</li>
-              <li><strong>Hyper Mart (3000–8000 sq ft):</strong> Adds gifts and toys and frozen ready-to-eat products for a complete shopping experience.</li>
+              <li><strong>Super Mart (1,001?3,000 sq ft):</strong> Adds dairy items and fruits and vegetables to the Mini Mart range.</li>
+              <li><strong>Hyper Mart (3,001?8,000 sq ft):</strong> Adds gifts and toys and frozen ready-to-eat products for a complete shopping experience.</li>
               <li>Choose the format according to your space, local footfall, budget and the time you can give to the store.</li>
               <li>A Mini Mart is a practical starting point in most neighbourhoods, and you can discuss a larger format if you have a strong location.</li>
             </ul>
@@ -203,7 +203,7 @@ const Content = () => {
               Total Investment to Become a Partner in Amroha
             </h2>
             <ul className="list-disc space-y-2 pl-6">
-              <li>A Buyzaar Mart Mini Store of 600–1000 sq ft requires a total investment of roughly 18.5 Lakh to ₹20 lakh.</li>
+              <li>A Buyzaar Mart Mini Store of 600–1000 sq ft requires a total investment of roughly 18.5 Lakh to ₹26 lakh.</li>
 
               <li>The exact amount depends on the size of the store, its location, the arrangement and the interior work involved.</li>
               <li>Super Mart and Hyper Mart formats require a larger total investment, which the team can estimate for your property.</li>
@@ -329,7 +329,7 @@ const Content = () => {
                   Q1. How much total investment is needed to become a partner in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600–1000 sq ft needs about ₹15–20 lakh in total, depending on size, location and interiors.
+                  A Mini Mart of 600–1000 sq ft needs about ₹18.5–26 lakhakh in total, depending on size, location and interiors.
                 </p>
               </div>
 

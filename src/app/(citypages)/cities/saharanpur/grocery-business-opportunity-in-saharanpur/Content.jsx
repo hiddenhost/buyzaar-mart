@@ -154,7 +154,7 @@ const Content = () => {
                 <h3 className="font-semibold text-gray-900 mb-3">
                   1. What is the best investment for a grocery business opportunity in Saharanpur?
                 </h3>
-                <p>Start with ₹ 15,25,000 covering setup and initial stock. Focus on prime locations for quick ROI within 6 months.</p>
+                <p>Start with ₹18,50,000 covering setup and initial stock. Focus on prime locations for quick ROI within 6 months.</p>
               </div>
               <div>
                 <h3 className="font-semibold text-gray-900 mb-3">

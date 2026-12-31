@@ -62,7 +62,7 @@ const Content = () => {
               About The Buyzaar Mart franchise model
             </h2>
             <ul className="ml-4 list-inside list-disc space-y-2">
-              <li><strong>Store formats and investment:</strong> Scalable formats (Mini Mart, Super Mart, Hyper Mart) typically requiring 600–1000 sq ft and investments in the range of INR 15–22 lakh.</li>
+              <li><strong>Store formats and investment:</strong> Scalable formats (Mini Mart, Super Mart, Hyper Mart) typically requiring 600–1000 sq ft and investments in the range of Rs. 18.5–26 lakh.</li>
               <li><strong>End-to-end support:</strong> Includes location selection, store setup, branding, tech integration, and staff training.</li>
               <li><strong>Technology and operations:</strong> Emphasizes POS-enabled billing and CRM for repeat-customer programs.</li>
               <li><strong>Supplier network:</strong> Partnerships with major brands like HUL, Nestle, ITC, Dabur, Britannia, and Coca-Cola.</li>
@@ -85,7 +85,7 @@ const Content = () => {
               Investment and returns (practical expectations)
             </h2>
             <p>
-              The typical investment range for mini formats is reported around INR 15–22 lakh. The brand advertises 
+              The typical investment range for mini formats is reported around Rs. 18.5–26 lakh. The brand advertises 
               effective gross margins of 18–20%. Payback timeframe depends on location, store size, and local demand.
             </p>
 
@@ -162,7 +162,7 @@ const Content = () => {
             <div className="mt-4 space-y-4">
               <div>
                 <h3 className="font-medium text-gray-900">Q1: What is the minimum investment required to open a Buyzaar Mart in Delhi?</h3>
-                <p className="mt-2 text-gray-700">A1: Investment depends on the format; industry listings indicate mini formats typically range near INR 15–22 lakh for 600–1000 sq ft including stock and fit-out.</p>
+                <p className="mt-2 text-gray-700">A1: Investment depends on the format; industry listings indicate mini formats typically range near Rs. 18.5–26 lakh for 600–1000 sq ft including stock and fit-out.</p>
               </div>
               <div>
                 <h3 className="font-medium text-gray-900">Q2: How long before I can expect to break even?</h3>

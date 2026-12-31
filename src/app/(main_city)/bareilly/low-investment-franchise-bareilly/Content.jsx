@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the exact investment required for The Buyzaar Mart low investment franchise in Bareilly?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart total investment ranges from approximately 18.5 Lakh to ₹25 Lakh, covering franchise fee, refundable security deposit, interior setup, POS software, and opening stock.",
+        text: "The Mini Mart total investment ranges from ₹18.5 lakh to ₹26 lakh, covering franchise fee, refundable security deposit, interior setup, POS software, and opening stock.",
 
       },
     },
@@ -259,7 +259,7 @@ const Content = () => {
                   Transparent Investment, No Hidden Costs:
                 </span>{" "}
                 The total Mini Mart investment is positioned in the range of
-                approximately 18.5 Lakh to ₹25 Lakh and covers major components
+                approximately ₹18.5 lakh to ₹26 lakh and covers major components
 
                 such as franchise fee, security deposit, interior setup,
                 technology, and opening stock.
@@ -341,8 +341,8 @@ const Content = () => {
                 square feet, suitable for residential neighbourhood locations.
               </li>
               <li>
-                <span className="font-semibold">Total Investment:</span> ₹15
-                Lakh to ₹25 Lakh, with entry-level positioning from
+                <span className="font-semibold">Total Investment:</span> ₹18.5
+                lakh to ₹26 lakh, with entry-level positioning from
                 approximately 18.5 Lakh.
 
               </li>
@@ -627,8 +627,8 @@ const Content = () => {
                   low investment franchise in Bareilly?
                 </h3>
                 <p className="mt-2 text-gray-700">
-                  The Mini Mart total investment ranges from approximately ₹15
-                  Lakh to ₹25 Lakh, covering franchise fee, refundable security
+                  The Mini Mart total investment ranges from approximately ₹18.5
+                  lakh to ₹26 lakh, covering franchise fee, refundable security
                   deposit, interior setup, POS software, and opening stock.
                 </p>
               </div>

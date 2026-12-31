@@ -237,7 +237,7 @@ const Content = () => {
             </h2>
 
             <p>
-              <strong>Total Investment Required:</strong> ₹15,00,000 - ₹22,87,857
+              <strong>Total Investment Required:</strong> ₹18,50,000 - ₹26,00,000
             </p>
 
             <p>
@@ -370,7 +370,7 @@ const Content = () => {
             </h2>
 
             <p>
-              <strong>Total Investment:</strong> ₹71,40,887
+              <strong>Total Investment:</strong> ₹27 lakh?76 lakh
             </p>
 
             <p>

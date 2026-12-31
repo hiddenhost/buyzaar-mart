@@ -69,7 +69,7 @@ const Content = () => {
             <div className="bg-gray-50 p-4 rounded-lg space-y-3">
               <div>
                 <h4 className="font-semibold text-gray-900">Mini Mart (600-1000 sq ft)</h4>
-                <p className="text-sm">Investment: ₹15-23 lakhs | Perfect for residential neighborhoods</p>
+                <p className="text-sm">Mini Mart investment: ₹18.5–26 lakh | Perfect for residential neighborhoods</p>
               </div>
 
               <div>
@@ -324,7 +324,7 @@ const Content = () => {
             </p>
 
             <ol className="list-decimal list-inside ml-4 space-y-2">
-              <li><strong>Budget Confirmation:</strong> Ensure you have ₹15-75 lakhs (depending on format) available</li>
+              <li><strong>Budget Confirmation:</strong> Ensure you have ₹18.5 lakh–₹2 crore (depending on format) available</li>
               <li><strong>Initial Consultation:</strong> Contact The Buyzaar Mart team for detailed discussion</li>
               <li><strong>Site Visit:</strong> Our specialists evaluate potential locations in Meerut</li>
               <li><strong>Franchise Agreement:</strong> Review and sign partnership terms</li>

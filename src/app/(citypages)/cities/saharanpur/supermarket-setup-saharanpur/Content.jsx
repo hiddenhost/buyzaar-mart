@@ -54,8 +54,8 @@ const Content = () => {
               </div>
 
               <div className="bg-green-50 p-4 rounded-lg border border-green-200">
-                <h3 className="font-semibold text-gray-900 mb-2">Super Mart (1001-3000 sq ft)</h3>
-                <p className="text-lg font-bold text-green-700">Total Investment: ₹25,56,640</p>
+                <h3 className="font-semibold text-gray-900 mb-2">Super Mart (1,001-3,000 sq ft)</h3>
+                <p className="text-lg font-bold text-green-700">Total Investment: ₹27-76 lakh</p>
                 <p className="text-sm mt-2">Mid-sized format offering comprehensive selection across all grocery categories. Best for mixed commercial-residential areas.</p>
                 <ul className="list-disc list-inside ml-4 mt-2 text-sm space-y-1">
                   <li>Ideal for: Growing localities, main market areas</li>
@@ -65,8 +65,8 @@ const Content = () => {
               </div>
 
               <div className="bg-purple-50 p-4 rounded-lg border border-purple-200">
-                <h3 className="font-semibold text-gray-900 mb-2">Hyper Mart (3001-8000 sq ft)</h3>
-                <p className="text-lg font-bold text-purple-700">Total Investment: ₹75,69,874</p>
+                <h3 className="font-semibold text-gray-900 mb-2">Hyper Mart (3,001-8,000 sq ft)</h3>
+                <p className="text-lg font-bold text-purple-700">Total Investment: ₹77 lakh-₹2 crore</p>
                 <p className="text-sm mt-2">Large-format destination store with extensive product range and premium shopping experience. Suitable for major commercial corridors.</p>
                 <ul className="list-disc list-inside ml-4 mt-2 text-sm space-y-1">
                   <li>Ideal for: High-traffic commercial zones, destination shopping</li>
@@ -376,7 +376,7 @@ const Content = () => {
                   What is the exact investment required for supermarket setup in Saharanpur?
                 </h3>
                 <p className="text-sm">
-                  Investment depends on store format: Mini Mart requires ₹18,50,000, Super Mart needs ₹25,56,640, and Hyper Mart requires ₹75,69,874. These amounts cover complete setup including infrastructure, initial inventory, technology, training, and franchise fees.
+                  Investment depends on store format: Mini Mart ranges from ₹18.5 lakh to ₹26 lakh, Super Mart from ₹27 lakh to ₹76 lakh, and Hyper Mart from ₹77 lakh to ₹2 crore. These ranges cover complete setup including infrastructure, initial inventory, technology, training, and franchise fees.
                 </p>
               </div>
 

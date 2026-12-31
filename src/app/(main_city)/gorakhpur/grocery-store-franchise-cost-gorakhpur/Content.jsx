@@ -32,7 +32,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "A 600 to 1,000 sq. ft. grocery franchise format in Gorakhpur, with investment generally ranging from 18.5 Lakh to ₹22 Lakh depending on size, location, and fit-out condition.",
+          "A 600 to 1,000 sq. ft. grocery franchise format in Gorakhpur, with investment generally ranging from 18.5 Lakh to ₹26 Lakh depending on size, location, and fit-out condition.",
 
       },
       {
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the starting cost of a grocery store franchise in Gorakhpur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Buyzaar Mart Mini Mart starts from about 18.5 Lakh and generally goes up to ₹22 Lakh.",
+        text: "A Buyzaar Mart Mini Mart starts from about 18.5 Lakh and generally goes up to ₹26 Lakh.",
 
       },
     },
@@ -176,13 +176,13 @@ const Content = () => {
                 <span className="font-semibold">
                   Mini Mart (600–1,000 sq. ft.):
                 </span>{" "}
-                Approximately 18.5 Lakh to ₹22 Lakh, depending on exact size,
+                Approximately 18.5 Lakh to ₹26 Lakh, depending on exact size,
 
                 location, and fit-out condition.
               </li>
               <li>
                 <span className="font-semibold">
-                  Super Mart (1,000–3,000 sq. ft.):
+                  Super Mart (1,001?3,000 sq. ft.):
                 </span>{" "}
                 Higher than a Mini Mart and dependent on area. Ask the franchise
                 team for a site-specific estimate.
@@ -301,7 +301,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 Best for compact residential areas and neighbourhood markets, and
-                priced at roughly ₹15–22 Lakh depending on size and site.
+                priced at roughly ₹18.5–26 lakhakh depending on size and site.
               </li>
               <li>
                 Suits first-time investors, salaried professionals, and kirana

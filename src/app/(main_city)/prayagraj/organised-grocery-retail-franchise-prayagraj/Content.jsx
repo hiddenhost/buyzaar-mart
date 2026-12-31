@@ -207,8 +207,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart (600-1000 sqft): Entry-level organised retail format for residential colonies and neighborhood-facing locations — lower investment, faster breakeven, and ideal for testing the model in a specific Prayagraj catchment before scaling further.</li>
-              <li>Super Mart (1000-3000 sqft): Mid-tier format for main market roads and busier commercial pockets — wider product range and higher daily transaction volume, suited to locations with stronger natural footfall.</li>
-              <li>Hyper Mart (3000-8000 sqft): Full-size supermarket format for high-traffic commercial zones and premium residential areas — maximum product range and revenue potential, positioned to serve as a complete one-stop destination for an entire neighborhood or market.</li>
+              <li>Super Mart (1,001?3,000 sqft): Mid-tier format for main market roads and busier commercial pockets — wider product range and higher daily transaction volume, suited to locations with stronger natural footfall.</li>
+              <li>Hyper Mart (3,001?8,000 sqft): Full-size supermarket format for high-traffic commercial zones and premium residential areas — maximum product range and revenue potential, positioned to serve as a complete one-stop destination for an entire neighborhood or market.</li>
               <li>Each format brings the same organised retail standards — centralized supply chain, technology systems, and brand consistency — scaled to the investment level, so a smaller format does not mean a compromise on quality or systems, only on scale.</li>
             </ul>
 

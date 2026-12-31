@@ -59,7 +59,7 @@ const faqSchema = {
       name: "What is the minimum investment for a grocery franchise in Gorakhpur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart starts from about 18.5 Lakh and generally ranges up to ₹22 Lakh, depending on size and location.",
+        text: "A Mini Mart starts from about 18.5 Lakh and generally ranges up to ₹26 Lakh, depending on size and location.",
 
       },
     },
@@ -302,7 +302,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">
-                  Super Mart (1,000–3,000 sq. ft.):
+                  Super Mart (1,001?3,000 sq. ft.):
                 </span>{" "}
                 A broader grocery and FMCG assortment with more SKUs per category
                 for market areas and mixed-use zones.
@@ -374,7 +374,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A Mini Mart generally requires about 18.5 Lakh to ₹22 Lakh
+                A Mini Mart generally requires about 18.5 Lakh to ₹26 Lakh
 
                 depending on size, location, and the condition of the premises.
                 The final estimate is shared after your site is reviewed.

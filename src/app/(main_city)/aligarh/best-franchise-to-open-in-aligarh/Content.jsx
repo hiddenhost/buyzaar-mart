@@ -78,7 +78,7 @@ const faqSchema = {
       name: "How much money do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats cost more.",
+        text: "A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. Larger formats cost more.",
 
       },
     },
@@ -330,13 +330,13 @@ const Content = () => {
                 This is the usual starting point for first-time owners. It needs at least 600 sq ft of carpet area and covers grocery, beverages, snacks, personal care, home care and stationery.
               </li>
               <li>
-                The brand indicates a total investment of about 18.5 Lakh to ₹20 lakh, depending on size, arrangement and location.
+                The brand indicates a total investment of about 18.5 Lakh to ₹26 lakh, depending on size, arrangement and location.
 
               </li>
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1,000–3,000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -349,7 +349,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3,000–8,000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -510,7 +510,7 @@ const Content = () => {
                   How much money do I need?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. Larger formats cost more.
+                  A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. Larger formats cost more.
 
                 </p>
               </div>

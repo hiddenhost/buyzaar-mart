@@ -180,7 +180,7 @@ const Content = () => {
                 <h3 className="font-semibold text-gray-900">
                   How much investment is required to open a mart franchise in Meerut?
                 </h3>
-                <p>Investment usually starts from ₹15–25 lakhs, depending on store size and location.</p>
+                <p>Mini Mart investment ranges from ₹18.5 lakh to ₹26 lakh, depending on store size and location.</p>
               </div>
 
               <div>

@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "How to Start a Retail Franchise in Rampur | Buyzaar Mart",
   description:
-    "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹15-20 lakh Mini Mart investment and the support Buyzaar Mart gives owners.",
+    "Planning a grocery store in Rampur? See the franchise steps, space needs, ₹18.5–26 lakhakh Mini Mart investment and the support Buyzaar Mart gives owners.",
   url: "https://www.thebuyzaarmart.com/rampur/how-to-start-retail-franchise-in-rampur",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the total investment for a Buyzaar Mart franchise in Rampur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600-1000 sq ft needs a total investment of about 18.5 Lakh to ₹20 lakh, and larger formats cost more.",
+        text: "A Mini Mart of 600-1000 sq ft needs a total investment of about 18.5 Lakh to ₹26 lakh, and larger formats cost more.",
 
       },
     },
@@ -212,7 +212,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000-3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -225,7 +225,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000-8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -243,7 +243,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The total investment for a Buyzaar Mart Mini Mart franchise (600-1000 sq ft) is roughly 18.5 Lakh to ₹20 lakh.
+                The total investment for a Buyzaar Mart Mini Mart franchise (600-1000 sq ft) is roughly 18.5 Lakh to ₹26 lakh.
 
               </li>
               <li>
@@ -588,7 +588,7 @@ const Content = () => {
                   What is the total investment for a Buyzaar Mart franchise in Rampur?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600-1000 sq ft needs a total investment of about 18.5 Lakh to ₹20 lakh, and larger formats cost more.
+                  A Mini Mart of 600-1000 sq ft needs a total investment of about 18.5 Lakh to ₹26 lakh, and larger formats cost more.
 
                 </p>
               </div>

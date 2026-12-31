@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Open Retail Franchise in Faridabad | The Buyzaar Mart",
   description:
-    "Complete guide to opening a retail franchise in Faridabad with The Buyzaar Mart. Investment from ₹15L-₹60L, step-by-step process, support & ROI details.",
+    "Complete guide to opening a retail franchise in Faridabad with The Buyzaar Mart. Mini Mart investment starts at ₹18.5L, with formats up to ₹2Cr, step-by-step process, support & ROI details.",
   alternates: {
     canonical:
       "https://www.thebuyzaarmart.com/faridabad/open-retail-franchise-faridabad",
@@ -14,7 +14,7 @@ export const metadata = {
   openGraph: {
     title: "How to Open Retail Franchise in Faridabad | The Buyzaar Mart",
     description:
-      "Complete guide to opening a retail franchise in Faridabad with The Buyzaar Mart. Investment from ₹15L-₹60L, step-by-step process, support & ROI details.",
+      "Complete guide to opening a retail franchise in Faridabad with The Buyzaar Mart. Mini Mart investment starts at ₹18.5L, with formats up to ₹2Cr, step-by-step process, support & ROI details.",
     url: "https://www.thebuyzaarmart.com/faridabad/open-retail-franchise-faridabad",
     siteName: "The Buyzaar Mart",
     images: [
@@ -32,7 +32,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Open Retail Franchise in Faridabad | The Buyzaar Mart",
     description:
-      "Complete guide to opening a retail franchise in Faridabad with The Buyzaar Mart. Investment from ₹15L-₹60L, step-by-step process, support & ROI details.",
+      "Complete guide to opening a retail franchise in Faridabad with The Buyzaar Mart. Mini Mart investment starts at ₹18.5L, with formats up to ₹2Cr, step-by-step process, support & ROI details.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

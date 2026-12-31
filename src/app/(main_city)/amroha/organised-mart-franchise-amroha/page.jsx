@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Organised Mart Franchise in Amroha | The Buyzaar Mart",
   description:
-    "Open an organised mart franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, POS, training and full support.",
+    "Open an organised mart franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, POS, training and full support.",
   keywords: [
     "organised mart franchise amroha",
     "organized mart franchise amroha",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "Organised Mart Franchise in Amroha | The Buyzaar Mart",
     description:
-      "Open an organised mart franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, POS, training and full support.",
+      "Open an organised mart franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, POS, training and full support.",
     url: "https://www.thebuyzaarmart.com/amroha/organised-mart-franchise-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Organised Mart Franchise in Amroha | The Buyzaar Mart",
     description:
-      "Open an organised mart franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, POS, training and full support.",
+      "Open an organised mart franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, POS, training and full support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

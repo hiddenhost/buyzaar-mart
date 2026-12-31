@@ -132,8 +132,8 @@ const sections = [
       {
         title: "Super Mart and Hyper Mart",
         items: [
-          "The Super Mart ranges from 1,000 to 3,000 square feet and adds dairy items, fruits and vegetables to the Mini Mart categories.",
-          "The Hyper Mart ranges from 3,000 to 8,000 square feet and also includes gifts, toys and frozen ready-to-eat products.",
+          "The Super Mart ranges from 1,001?3,000 square feet and adds dairy items, fruits and vegetables to the Mini Mart categories.",
+          "The Hyper Mart ranges from 3,001?8,000 square feet and also includes gifts, toys and frozen ready-to-eat products.",
           "Larger formats need stronger footfall and closer expense control, so choose according to demand and not only the space you already own.",
         ],
       },

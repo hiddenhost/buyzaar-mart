@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "FOCM Model Grocery Store in Amroha | The Buyzaar Mart",
   description:
-    "Open a branded grocery store in Amroha with the FOCM model. Investment ₹15–20 lakh, 18–20% margin, POS, training and supply support.",
+    "Open a branded grocery store in Amroha with the FOCM model. Investment ₹18.5–26 lakhakh, 18–20% margin, POS, training and supply support.",
   keywords: [
     "focm model grocery store amroha",
     "focm grocery franchise amroha",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "FOCM Model Grocery Store in Amroha | The Buyzaar Mart",
     description:
-      "Open a branded grocery store in Amroha with the FOCM model. Investment ₹15–20 lakh, 18–20% margin, POS, training and supply support.",
+      "Open a branded grocery store in Amroha with the FOCM model. Investment ₹18.5–26 lakhakh, 18–20% margin, POS, training and supply support.",
     url: "https://www.thebuyzaarmart.com/amroha/focm-model-grocery-store-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "FOCM Model Grocery Store in Amroha | The Buyzaar Mart",
     description:
-      "Open a branded grocery store in Amroha with the FOCM model. Investment ₹15–20 lakh, 18–20% margin, POS, training and supply support.",
+      "Open a branded grocery store in Amroha with the FOCM model. Investment ₹18.5–26 lakhakh, 18–20% margin, POS, training and supply support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

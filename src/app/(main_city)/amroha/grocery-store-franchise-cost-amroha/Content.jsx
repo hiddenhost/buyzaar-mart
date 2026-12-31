@@ -7,7 +7,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Grocery Store Franchise Cost in Amroha | The Buyzaar Mart",
   description:
-    "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, training & full support.",
+    "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, training & full support.",
   url: "https://www.thebuyzaarmart.com/amroha/grocery-store-franchise-cost-amroha",
   telephone: "+919217991727",
   email: "info@thebuyzaarmart.com",
@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the total grocery store franchise cost in Amroha?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹20 lakh, depending on size, layout and location.",
+        text: "A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹26 lakh, depending on size, layout and location.",
       },
     },
     {
@@ -160,10 +160,10 @@ const Content = () => {
               Total Grocery Store Franchise Cost in Amroha
             </h2>
             <ul className="list-disc space-y-2 pl-6">
-              <li>The total investment to open a Buyzaar Mart Mini Mart of 600 to 1000 sq ft is 18.5 to ₹20 lakh, based on the company’s FAQ page.</li>
+              <li>The total investment to open a Buyzaar Mart Mini Mart of 600 to 1000 sq ft is 18.5 to ₹26 lakh, based on the company’s FAQ page.</li>
               <li>This is shared as one total, so you can compare it with your available capital quickly.</li>
               <li>The final amount depends on store size, layout, shop location and the amount of work needed in the premises.</li>
-              <li>Super Mart (1000 to 3000 sq ft) and Hyper Mart (3000 sq ft and above) formats require a higher total, which the team confirms after discussing your site.</li>
+              <li>Super Mart (1,001?3,000 sq ft) and Hyper Mart (3000 sq ft and above) formats require a higher total, which the team confirms after discussing your site.</li>
               <li>The Franchise page includes an investment calculator that gives an estimate once you select a store type and area.</li>
               <li>For a total that matches your own shop in Amroha, call +91 9217991727.</li>
             </ul>
@@ -231,8 +231,8 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart (600–1000 sq ft):</strong> Personal care, beverages, grocery and staples, homecare and hygiene, stationery, and snacks and biscuits.</li>
-              <li><strong>Super Mart (1000–3000 sq ft):</strong> Adds dairy items and fruits and vegetables.</li>
-              <li><strong>Hyper Mart (3000–8000 sq ft):</strong> Adds gifts and toys and frozen ready-to-eat items.</li>
+              <li><strong>Super Mart (1,001?3,000 sq ft):</strong> Adds dairy items and fruits and vegetables.</li>
+              <li><strong>Hyper Mart (3,001?8,000 sq ft):</strong> Adds gifts and toys and frozen ready-to-eat items.</li>
               <li>A minimum of 600 sq ft of carpet area is required.</li>
               <li>Products can be adapted to local preferences, so your store stocks what Amroha families prefer.</li>
             </ul>
@@ -355,7 +355,7 @@ const Content = () => {
                   What is the total grocery store franchise cost in Amroha?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹20 lakh, depending on size, layout and location.
+                  A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹26 lakh, depending on size, layout and location.
                 </p>
               </div>
 

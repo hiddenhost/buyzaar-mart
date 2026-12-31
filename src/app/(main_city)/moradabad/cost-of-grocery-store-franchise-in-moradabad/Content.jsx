@@ -644,7 +644,7 @@ const Content = () => {
 
               <p className="mb-4 text-gray-800">
                 The Buyzaar Mart offers grocery franchise investment
-                opportunities in Moradabad starting from approximately ₹15
+                opportunities in Moradabad starting from approximately ₹18.5
                 lakhs, with complete setup, launch, and operational support.
               </p>
 

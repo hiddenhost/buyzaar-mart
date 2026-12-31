@@ -109,7 +109,7 @@ const Content = () => {
             <p>Overall, the franchise fee ensures you enter the market with brand credibility and reduced risk.</p>
             <p><strong>Estimated cost: ₹ 2,95,000</strong></p>
 
-            <p><strong>Total Investment: ₹ 71,40,887</strong></p>
+            <p><strong>Total Investment: ₹ 27 lakh?76 lakh</strong></p>
 
             <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">
               Why The Buyzaar Mart Franchise Is the Most Profitable Route Into Grocery Retail in Muzaffarnagar

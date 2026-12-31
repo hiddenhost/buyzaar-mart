@@ -110,7 +110,7 @@ const Content = () => {
                 <strong>Real estate and catchment:</strong> Successful mini and hyper formats
                 depend on location: for Mini Marts (600&ndash;1000 sqft) residential lanes
                 with 5,000&ndash;20,000 population catchment and limited nearby supermarkets
-                work best; Hyper Marts (3000+ sqft) require locations with high parking
+                work best; Hyper Marts (3,001?8,000 sqft) require locations with high parking
                 access, mixed commercial-residential footfall, or marketplaces. The Buyzaar
                 site offers guidance and territory reservation services to select locations.
               </li>

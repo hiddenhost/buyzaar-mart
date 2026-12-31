@@ -249,7 +249,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Mini Mart</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Area: approximately 600 to 1,000 sq. ft.</li>
-              <li>Investment: approximately &#8377;18.5 lakh to &#8377;25 lakh, depending on locality, size, and store condition.</li>
+              <li>Investment: approximately &#8377;18.5 lakh to &#8377;26 lakh, depending on locality, size, and store condition.</li>
               <li>Best suited for: residential colonies, housing societies, and neighbourhood-level markets.</li>
               <li>Product focus: daily essentials &mdash; groceries, packaged food, dairy, beverages, personal care, and household basics.</li>
               <li>The most accessible entry point for first-time entrepreneurs, homemakers, or investors with a smaller commercial space.</li>

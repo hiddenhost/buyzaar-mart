@@ -8,7 +8,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "FOCM Model Franchise in Rampur | The Buyzaar Mart Supermarket",
   description:
-    "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+    "FOCM model franchise in Rampur: own your supermarket while Buyzaar Mart manages systems, POS and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
   url: "https://www.thebuyzaarmart.com/rampur/focm-model-franchise-rampur",
   telephone: "+919217991727",
   address: {
@@ -31,18 +31,18 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart (600–1,000 sq ft)",
         description:
-          "Compact entry format with a total investment typically between 18.5 Lakh and ₹20 lakh, covering personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits.",
+          "Compact entry format with a total investment typically between 18.5 Lakh and ₹26 lakh, covering personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits.",
 
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1,000–3,000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Broader format for market areas and main roads, adding dairy items and fruits and vegetables for a stronger one-stop experience.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3,000–8,000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Largest format suited to big premises and strong investors, adding gifts and toys and frozen ready-to-eat items to the Super Mart range.",
       },
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "What is the total investment for FOCM in Rampur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.",
+        text: "A Mini Mart typically needs 18.5 Lakh to ₹26 lakh in total, depending on size and setup.",
 
       },
     },
@@ -143,7 +143,7 @@ const Content = () => {
                 FOCM stands for Franchise Owned Company Managed, and it is the main model through which The Buyzaar Mart helps entrepreneurs open Mini Mart, Super Mart and Hyper Mart stores across India.
               </li>
               <li>
-                A Buyzaar Mart Mini Mart typically needs a total investment of 18.5 Lakh to ₹20 lakh, depending on store size, location and the work required in the premises.
+                A Buyzaar Mart Mini Mart typically needs a total investment of 18.5 Lakh to ₹26 lakh, depending on store size, location and the work required in the premises.
 
               </li>
               <li>
@@ -334,7 +334,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Total Investment</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                For a Mini Mart of 600 to 1,000 sq ft, the total investment typically ranges from 18.5 Lakh to ₹20 lakh.
+                For a Mini Mart of 600 to 1,000 sq ft, the total investment typically ranges from 18.5 Lakh to ₹26 lakh.
 
               </li>
               <li>
@@ -374,13 +374,13 @@ const Content = () => {
                 Covers personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits.
               </li>
               <li>
-                <span className="font-semibold">Super Mart: 1,000–3,000 sq ft</span> — A broader format for market areas and main roads.
+                <span className="font-semibold">Super Mart: 1,001?3,000 sq ft</span> — A broader format for market areas and main roads.
               </li>
               <li>
                 Adds dairy items and fruits and vegetables for a stronger one-stop experience.
               </li>
               <li>
-                <span className="font-semibold">Hyper Mart: 3,000–8,000 sq ft</span> — The largest format, suited to big premises and strong investors.
+                <span className="font-semibold">Hyper Mart: 3,001?8,000 sq ft</span> — The largest format, suited to big premises and strong investors.
               </li>
               <li>
                 Adds gifts and toys and frozen ready-to-eat items to the Super Mart range.
@@ -587,7 +587,7 @@ const Content = () => {
                   What is the total investment for FOCM in Rampur?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.
+                  A Mini Mart typically needs 18.5 Lakh to ₹26 lakh in total, depending on size and setup.
 
                 </p>
               </div>
@@ -645,7 +645,7 @@ const Content = () => {
                   The Buyzaar Mart offers a FOCM model franchise in Rampur, where you own the store while the company manages systems, POS and training.
                 </li>
                 <li>
-                  A Mini Mart typically needs a total investment of 18.5 Lakh to ₹20 lakh, depending on store size and setup.
+                  A Mini Mart typically needs a total investment of 18.5 Lakh to ₹26 lakh, depending on store size and setup.
 
                 </li>
                 <li>

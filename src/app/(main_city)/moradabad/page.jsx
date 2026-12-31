@@ -45,7 +45,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Moradabad | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Moradabad, Ramganga Vihar or Civil Lines from ₹15.25L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
+      "Start a supermarket business in Moradabad, Ramganga Vihar or Civil Lines from ₹18.5L. Earn up to ₹35L/month with Buyzaar Mart. Apply today.",
     url: "https://www.thebuyzaarmart.com/moradabad",
     siteName: "The Buyzaar Mart",
     images: [
@@ -65,7 +65,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Moradabad | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Moradabad from ₹15.25L. Rohilkhand's trade hub. Full training + ops support. Limited slots open.",
+      "Own a Buyzaar Mart supermarket franchise in Moradabad from ₹18.5L. Rohilkhand's trade hub. Full training + ops support. Limited slots open.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

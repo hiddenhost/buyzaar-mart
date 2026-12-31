@@ -125,7 +125,7 @@ const sections = [
 
 const faqs = [
   {
-    question: "Is ₹15 lakh enough for a Buyzaar Mart franchise?",
+    question: "Is ₹18 lakh enough for a Buyzaar Mart franchise?",
     answer:
       "Not on the current calculator figure. The total starts from approximately ₹18.5 lakh.",
   },

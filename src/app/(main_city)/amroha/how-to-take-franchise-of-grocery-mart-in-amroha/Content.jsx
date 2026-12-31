@@ -68,7 +68,7 @@ const faqSchema = {
       name: "What is the total investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from a total of 18.5 Lakh, generally within 18.5 Lakh to ₹20 lakh for a Mini Mart, depending on size and location.",
+        text: "It starts from a total of 18.5 Lakh, generally within 18.5 Lakh to ₹26 lakh for a Mini Mart, depending on size and location.",
 
       },
     },
@@ -77,7 +77,7 @@ const faqSchema = {
       name: "How much space is required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A minimum of 600 sq ft carpet area is needed, with Super Mart at 1000-3000 sq ft and Hyper Mart above that.",
+        text: "A minimum of 600 sq ft carpet area is needed, with Super Mart at 1,001?3,000 sq ft and Hyper Mart above that.",
       },
     },
     {
@@ -332,7 +332,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000-3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -348,7 +348,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000-8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -389,7 +389,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart grocery franchise starts from a total
                 investment of 18.5 Lakh, and a Mini Mart generally falls between
-                18.5 Lakh and ₹20 lakh in total.
+                18.5 Lakh and ₹26 lakh in total.
 
               </li>
               <li>
@@ -716,7 +716,7 @@ const Content = () => {
                 <p className="mt-2">
                   It starts from a total of 18.5 Lakh, generally within 18.5 Lakh
 
-                  to ₹20 lakh for a Mini Mart, depending on size and location.
+                  to ₹26 lakh for a Mini Mart, depending on size and location.
                 </p>
               </div>
 

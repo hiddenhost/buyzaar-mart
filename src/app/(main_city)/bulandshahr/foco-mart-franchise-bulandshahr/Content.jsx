@@ -190,7 +190,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The minimum store size under FOCO is 2,000 sq ft, which is enough to carry a comprehensive range of categories and give shoppers a comfortable experience.</li>
-              <li>Larger formats can increase product assortment and revenue potential, with Super Mart (1000–3000 sq ft) and Hyper Mart (3000–8000 sq ft) layouts available as the site allows.</li>
+              <li>Larger formats can increase product assortment and revenue potential, with Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft) layouts available as the site allows.</li>
               <li>Ideal premises are ground-floor or well-visible spaces on busy roads, near residential colonies, markets, schools and hospitals, with parking and easy delivery access.</li>
               <li>The proposed site is surveyed by the company team for population, purchasing capacity and local demand before approval.</li>
             </ul>

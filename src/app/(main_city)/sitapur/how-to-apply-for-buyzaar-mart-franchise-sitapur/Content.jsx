@@ -75,8 +75,8 @@ const sections = [
     title: "Step 3: Choose the Store Format",
     items: [
       "Mini Mart: 600 to 1,000 square feet for groceries, staples, personal care, beverages, home care, stationery, snacks and biscuits.",
-      "Super Mart: 1,000 to 3,000 square feet with all Mini Mart categories plus dairy items and fresh fruits and vegetables.",
-      "Hyper Mart: 3,000 to 8,000 square feet with a wider range, including gifts, toys and frozen ready-to-eat foods.",
+      "Super Mart: 1,001?3,000 square feet with all Mini Mart categories plus dairy items and fresh fruits and vegetables.",
+      "Hyper Mart: 3,001?8,000 square feet with a wider range, including gifts, toys and frozen ready-to-eat foods.",
       "Match the format to local demand and your budget. A compact, busy store can be easier to manage than a large, quiet one.",
     ],
   },

@@ -198,7 +198,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">1. Mini Mart &ndash; Lowest Entry Cost</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Store size: approximately 600 to 1,000 sq. ft.</li>
-              <li>Approximate total investment: 18.5 Lakh to ₹25 lakh, depending on locality, size, and store condition.</li>
+              <li>Approximate Mini Mart investment: ₹18.5 lakh to ₹26 lakh, depending on locality, size, and store condition.</li>
 
               <li>Best suited for: residential colonies, housing societies, and neighbourhood markets in Moradabad.</li>
               <li>Lower inventory and interior cost compared to larger formats, making it the most accessible entry point for first-time investors.</li>
@@ -315,7 +315,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li><span className="font-semibold">Mini Mart:</span> Lowest total cost (₹15&ndash;25 lakh), fastest to set up, lowest ongoing overheads &mdash; best for tight budgets and residential catchments.</li>
+              <li><span className="font-semibold">Mini Mart:</span> Investment ranges from ₹18.5&ndash;26 lakh, fastest to set up, lowest ongoing overheads &mdash; best for tight budgets and residential catchments.</li>
               <li><span className="font-semibold">Super Mart:</span> Moderate-to-higher cost due to larger area and inventory, but wider revenue base per customer &mdash; best where budget allows some flexibility.</li>
               <li><span className="font-semibold">Hyper Mart:</span> Highest total cost, calculated on a per-sq.-ft. basis for interiors and stock, plus a separate franchise fee &mdash; best for investors targeting high-footfall commercial locations in Moradabad.</li>
               <li>As store size increases, the interior and stocking costs scale roughly in proportion to carpet area, while the franchise fee structure may differ by format.</li>

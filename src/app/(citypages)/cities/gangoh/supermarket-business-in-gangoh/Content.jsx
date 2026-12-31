@@ -180,7 +180,7 @@ const Content = () => {
             </ul>
 
             <p className="font-bold">
-              Total Investment: ₹ 71,40,887
+              Total Investment: ₹ 27 lakh?76 lakh
             </p>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-6">

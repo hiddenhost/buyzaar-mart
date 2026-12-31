@@ -67,7 +67,7 @@ const faqSchema = {
       name: "What is the minimum investment for a Buyzaar Mart franchise in Aligarh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart starts from 18.5 Lakh and typically ranges up to ₹20 lakh. Super Mart and Hyper Mart cost more, depending on size.",
+        text: "Mini Mart starts from 18.5 Lakh and typically ranges up to ₹26 lakh. Super Mart and Hyper Mart cost more, depending on size.",
 
       },
     },
@@ -92,7 +92,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart needs 600–1000 sq ft, Super Mart 1000–3000 sq ft, and Hyper Mart 3000–8000 sq ft. The minimum carpet area is 600 sq ft.",
+        text: "Mini Mart needs 600–1000 sq ft, Super Mart 1,001?3,000 sq ft, and Hyper Mart 3,001?8,000 sq ft. The minimum carpet area is 600 sq ft.",
       },
     },
     {
@@ -223,7 +223,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                This is the entry-level format for colony lanes, society commercial units and neighbourhood shops with steady footfall. It starts from 18.5 Lakh and typically runs ₹15–20 lakh.
+                This is the entry-level format for colony lanes, society commercial units and neighbourhood shops with steady footfall. It starts from 18.5 Lakh and typically runs ₹18.5–26 lakhakh.
 
               </li>
               <li>
@@ -232,7 +232,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1000–3000 sq ft)
+              Super Mart (1,001?3,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -245,7 +245,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3000–8000 sq ft)
+              Hyper Mart (3,001?8,000 sq ft)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -263,7 +263,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Mini Mart investment typically ranges from 18.5 Lakh to ₹20 lakh. The final amount depends on store size, interior work and location.
+                Mini Mart investment typically ranges from 18.5 Lakh to ₹26 lakh. The final amount depends on store size, interior work and location.
 
               </li>
               <li>
@@ -440,7 +440,7 @@ const Content = () => {
                   What is the minimum investment for a Buyzaar Mart franchise in Aligarh?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart starts from 18.5 Lakh and typically ranges up to ₹20 lakh. Super Mart and Hyper Mart cost more, depending on size.
+                  Mini Mart starts from 18.5 Lakh and typically ranges up to ₹26 lakh. Super Mart and Hyper Mart cost more, depending on size.
 
                 </p>
               </div>
@@ -468,7 +468,7 @@ const Content = () => {
                   How much space do I need?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart needs 600–1000 sq ft, Super Mart 1000–3000 sq ft, and Hyper Mart 3000–8000 sq ft. The minimum carpet area is 600 sq ft.
+                  Mini Mart needs 600–1000 sq ft, Super Mart 1,001?3,000 sq ft, and Hyper Mart 3,001?8,000 sq ft. The minimum carpet area is 600 sq ft.
                 </p>
               </div>
 

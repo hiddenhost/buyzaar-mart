@@ -36,13 +36,13 @@ const localBusinessSchema = {
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1000–3000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Adds dairy and fruits and vegetables to increase visit frequency, suited to larger neighbourhood locations and market areas.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3000–8000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Adds gifts, toys and frozen ready-to-eat items for large premises, suited to prime roads with strong footfall and parking.",
       },
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "What is the total investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.",
+        text: "The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹26 Lakh, depending on size and location.",
 
       },
     },
@@ -77,7 +77,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "You need at least 600 sq ft of carpet area. Super Mart is 1000–3000 sq ft and Hyper Mart is 3000–8000 sq ft.",
+        text: "You need at least 600 sq ft of carpet area. Super Mart is 1,001?3,000 sq ft and Hyper Mart is 3,001?8,000 sq ft.",
       },
     },
     {
@@ -246,7 +246,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A minimum of 600 sq ft of carpet area is required. The Mini Mart covers 600–1000 sq ft, the Super Mart covers 1000–3000 sq ft, and the Hyper Mart covers 3000–8000 sq ft.
+                A minimum of 600 sq ft of carpet area is required. The Mini Mart covers 600–1000 sq ft, the Super Mart covers 1,001?3,000 sq ft, and the Hyper Mart covers 3,001?8,000 sq ft.
               </li>
               <li>
                 The Mini Mart carries personal care, beverages, grocery and staples, homecare and hygiene, stationery, snacks and biscuits. It is the usual starting point for a neighbourhood location.
@@ -267,7 +267,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The Buyzaar Mart franchise starts from 18.5 Lakh as a total investment. For a Mini Mart of 600–1000 sq ft, the FAQ page says the total might range between 18.5 Lakh and ₹20 Lakh.
+                The Buyzaar Mart franchise starts from 18.5 Lakh as a total investment. For a Mini Mart of 600–1000 sq ft, the FAQ page says the total might range between 18.5 Lakh and ₹26 Lakh.
 
               </li>
               <li>
@@ -536,7 +536,7 @@ const Content = () => {
                   Q2. What is the total investment?
                 </h3>
                 <p className="mt-2">
-                  The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹20 Lakh, depending on size and location.
+                  The franchise starts from 18.5 Lakh as a total investment. A Mini Mart may range from 18.5 Lakh to ₹26 Lakh, depending on size and location.
 
                 </p>
               </div>
@@ -547,7 +547,7 @@ const Content = () => {
                   Q3. How much space do I need?
                 </h3>
                 <p className="mt-2">
-                  You need at least 600 sq ft of carpet area. Super Mart is 1000–3000 sq ft and Hyper Mart is 3000–8000 sq ft.
+                  You need at least 600 sq ft of carpet area. Super Mart is 1,001?3,000 sq ft and Hyper Mart is 3,001?8,000 sq ft.
                 </p>
               </div>
 
@@ -594,7 +594,7 @@ const Content = () => {
                   The Buyzaar Mart offers a FOCM franchise opportunity in Rampur, where you own the store while the company manages systems, training and launch support.
                 </li>
                 <li>
-                  Total investment starts from 18.5 Lakh, with a Mini Mart typically ranging between 18.5 Lakh and ₹20 Lakh.
+                  Total investment starts from 18.5 Lakh, with a Mini Mart typically ranging between 18.5 Lakh and ₹26 Lakh.
 
                 </li>
                 <li>

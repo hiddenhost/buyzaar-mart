@@ -77,7 +77,7 @@ const faqItems = [
   {
     question: "How much space do I need?",
     answer:
-      "A Mini Mart needs 600–1000 sq ft, a Super Mart 1000–3000 sq ft and a Hyper Mart 3000–8000 sq ft.",
+      "A Mini Mart needs 600–1000 sq ft, a Super Mart 1,001?3,000 sq ft and a Hyper Mart 3,001?8,000 sq ft.",
   },
   {
     question: "What margin does the brand indicate?",
@@ -257,14 +257,14 @@ const sections = [
         ],
       },
       {
-        title: "Super Mart (1000–3000 sq ft)",
+        title: "Super Mart (1,001?3,000 sq ft)",
         items: [
           "Suited to main markets and busy community zones.",
           "Adds dairy items and fruits and vegetables for a fuller daily-needs offer.",
         ],
       },
       {
-        title: "Hyper Mart (3000–8000 sq ft)",
+        title: "Hyper Mart (3,001?8,000 sq ft)",
         items: [
           "Built for high-footfall commercial zones.",
           "Adds gifts, toys and frozen ready-to-eat products for the widest range.",

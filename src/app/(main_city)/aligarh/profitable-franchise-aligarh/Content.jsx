@@ -43,7 +43,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "Entry-level grocery franchise format requiring at least 600 sq ft of carpet area, with indicated investment of about 18.5 Lakh to ₹20 lakh.",
+          "Entry-level grocery franchise format requiring at least 600 sq ft of carpet area, with indicated investment of about 18.5 Lakh to ₹26 lakh.",
 
       },
       {
@@ -95,7 +95,7 @@ const faqSchema = {
       name: "How much investment is needed?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. FOCO needs at least 2,000 sq ft.",
+        text: "A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. FOCO needs at least 2,000 sq ft.",
 
       },
     },
@@ -282,7 +282,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The brand indicates about 18.5 Lakh to ₹20 lakh for a Mini Mart of 600–1,000 sq ft, depending on size, arrangement and location. At least 600 sq ft of carpet area is required.
+                The brand indicates about 18.5 Lakh to ₹26 lakh for a Mini Mart of 600–1,000 sq ft, depending on size, arrangement and location. At least 600 sq ft of carpet area is required.
 
               </li>
               <li>
@@ -296,7 +296,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Super Mart (1,000–3,000 sq ft) and Hyper Mart (3,000–8,000 sq ft) cost more because stock and interiors scale with area. Bigger stores also carry more categories and larger bills.
+                Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft) cost more because stock and interiors scale with area. Bigger stores also carry more categories and larger bills.
               </li>
               <li>
                 The calculator on the franchise page shows the breakdown by square footage. Confirm the final figure with the team before committing.
@@ -523,7 +523,7 @@ const Content = () => {
                   How much investment is needed?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart indicates about 18.5 Lakh to ₹20 lakh. FOCO needs at least 2,000 sq ft.
+                  A Mini Mart indicates about 18.5 Lakh to ₹26 lakh. FOCO needs at least 2,000 sq ft.
 
                 </p>
               </div>

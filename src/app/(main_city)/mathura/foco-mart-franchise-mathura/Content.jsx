@@ -82,7 +82,7 @@ const faqSchema = {
       name: "How much space do I need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart needs 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, and Hyper Mart 3,000+ sq ft.",
+        text: "Mini Mart needs 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, and Hyper Mart 3,001?8,000 sq ft.",
       },
     },
     {
@@ -182,7 +182,7 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart:</strong> Space of roughly 600–1,000 sq ft, ideal for colonies, market lanes and compact commercial shops. This is the entry-level option for FOCO investors.</li>
-              <li><strong>Super Mart:</strong> Space of roughly 1,000–3,000 sq ft, suited to busy roads and larger societies, with a broader range of products and higher daily billing potential.</li>
+              <li><strong>Super Mart:</strong> Space of roughly 1,001?3,000 sq ft, suited to busy roads and larger societies, with a broader range of products and higher daily billing potential.</li>
               <li><strong>Hyper Mart:</strong> Space of 3,000 sq ft and above, designed for premium locations and strong investors who want a larger retail footprint.</li>
             </ul>
 
@@ -355,7 +355,7 @@ const Content = () => {
                   Q4. How much space do I need?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart needs 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, and Hyper Mart 3,000+ sq ft.
+                  Mini Mart needs 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, and Hyper Mart 3,001?8,000 sq ft.
                 </p>
               </div>
 

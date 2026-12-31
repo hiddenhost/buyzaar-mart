@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much space does each format need?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, Hyper Mart 3,000+ sq ft.",
+        text: "Mini Mart 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, Hyper Mart 3,001?8,000 sq ft.",
       },
     },
     {
@@ -376,7 +376,7 @@ const Content = () => {
                   Q3. How much space does each format need?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart 600–1,000 sq ft, Super Mart 1,000–3,000 sq ft, Hyper Mart 3,000+ sq ft.
+                  Mini Mart 600–1,000 sq ft, Super Mart 1,001?3,000 sq ft, Hyper Mart 3,001?8,000 sq ft.
                 </p>
               </div>
 

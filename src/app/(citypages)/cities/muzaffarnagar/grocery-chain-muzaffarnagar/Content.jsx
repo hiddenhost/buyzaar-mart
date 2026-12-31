@@ -44,7 +44,7 @@ const Content = () => {
               <li><strong>End-to-End Business Support</strong><br/>The model provides complete assistance, including: Store setup and interior design. Product sourcing and inventory management. Staff training and operational guidance. Marketing and promotional strategies.</li>
               <li><strong>Technology-Driven Operations</strong><br/>Buyzaar Mart uses modern retail technology such as: POS (Point-of-Sale) billing systems. Inventory tracking software. Customer relationship management (CRM) tools.</li>
               <li><strong>Strong Supply Chain & Inventory Control</strong><br/>A centralized supply system ensures: Consistent product availability. Better pricing through bulk procurement. Reduced risk of expired or unsold stock (with return support in some cases).</li>
-              <li><strong>Multiple Store Formats</strong><br/>The model is scalable and offers different formats based on investment: Mini Mart (600–1000 sq. ft.). Super Mart (1000–3000 sq. ft.). Hyper Mart (3000+ sq. ft.).</li>
+              <li><strong>Multiple Store Formats</strong><br/>The model is scalable and offers different formats based on investment: Mini Mart (600–1000 sq. ft.). Super Mart (1,001?3,000 sq. ft.). Hyper Mart (3,001?8,000 sq. ft.).</li>
             </ol>
 
             <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">
@@ -139,7 +139,7 @@ const Content = () => {
                   <tr>
                     <td className="px-4 py-2">Total Investment</td>
                     <td className="px-4 py-2">₹22,87,857</td>
-                    <td className="px-4 py-2">₹71,40,887</td>
+                    <td className="px-4 py-2">₹27 lakh?76 lakh</td>
                     <td className="px-4 py-2">₹2,01,53,407</td>
                   </tr>
                 </tbody>

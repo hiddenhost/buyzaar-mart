@@ -31,7 +31,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "Entry-level retail franchise format requiring 600–1,000 sq. ft. and investment of Rs 15–23 lakh, designed for residential colony shops and neighbourhood-facing locations in Aligarh.",
+          "Entry-level retail franchise format requiring 600–1,000 sq. ft. and investment of Rs. 18.5–26 lakh, designed for residential colony shops and neighbourhood-facing locations in Aligarh.",
       },
       {
         "@type": "Offer",
@@ -178,9 +178,9 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart (Rs 15–26 lakh investment): Lower capital exposure, requiring 600–1,000 sq. ft., with projected monthly sales of roughly Rs 10–16 lakh. This format suits investors prioritizing lower risk over maximum revenue potential.</li>
-              <li>Super Mart (Rs 26–79 lakh investment): A mid-tier capital commitment requiring 1,000–3,000 sq. ft., with projected monthly sales between Rs 16–48 lakh. This format offers a stronger balance between investment size and revenue scale.</li>
-              <li>Hyper Mart (Rs 79 lakh–2 crore investment): The highest capital requirement, needing 3,000+ sq. ft., with projected monthly sales potentially reaching Rs 48 lakh to Rs 2 crore. This format suits investors seeking maximum scale and are comfortable with higher absolute capital exposure.</li>
+              <li>Mini Mart (Rs. 18.5–26 lakh investment): Lower capital exposure, requiring 600–1,000 sq. ft., with projected monthly sales of roughly Rs 10–16 lakh. This format suits investors prioritizing lower risk over maximum revenue potential.</li>
+              <li>Super Mart (Rs 27–76 lakh investment): A mid-tier capital commitment requiring 1,001–3,000 sq. ft., with projected monthly sales between Rs 16–48 lakh. This format offers a stronger balance between investment size and revenue scale.</li>
+              <li>Hyper Mart (Rs 77 lakh–2 crore investment): The highest capital requirement, needing 3,001–8,000 sq. ft., with projected monthly sales potentially reaching Rs 48 lakh to Rs 2 crore. This format suits investors seeking maximum scale and are comfortable with higher absolute capital exposure.</li>
             </ul>
 
             <p>

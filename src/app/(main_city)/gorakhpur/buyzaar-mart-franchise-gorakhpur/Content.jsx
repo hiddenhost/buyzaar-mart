@@ -5,7 +5,7 @@ import FranchiseEnquiryForm from "@/app/components/FranchiseEnquiryForm";
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹15L",
+  name: "Buyzaar Mart Franchise Gorakhpur | Grocery Franchise ₹18.5L",
   description:
     "Start a Buyzaar Mart franchise in Gorakhpur from 18.5 Lakh. FOCM and FOCO models, POS billing, supply chain, and launch support included.",
 

@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "FOCM Model Franchise in Amroha | The Buyzaar Mart",
   description:
-    "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹15–20 lakh, 5-year term, training and POS support.",
+    "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹18.5–26 lakhakh, 5-year term, training and POS support.",
   keywords: [
     "FOCM model franchise Amroha",
     "FOCM franchise India",
@@ -40,7 +40,7 @@ export const metadata = {
   openGraph: {
     title: "FOCM Model Franchise in Amroha | The Buyzaar Mart",
     description:
-      "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹15–20 lakh, 5-year term, training and POS support.",
+      "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹18.5–26 lakhakh, 5-year term, training and POS support.",
     url: "https://www.thebuyzaarmart.com/amroha/focm-model-franchise-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,7 +58,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "FOCM Model Franchise in Amroha | The Buyzaar Mart",
     description:
-      "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹15–20 lakh, 5-year term, training and POS support.",
+      "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹18.5–26 lakhakh, 5-year term, training and POS support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

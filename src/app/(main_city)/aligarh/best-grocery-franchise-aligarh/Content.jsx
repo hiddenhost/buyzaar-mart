@@ -66,7 +66,7 @@ const faqSchema = {
       name: "How much does a Mini Mart cost?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size and location.",
+        text: "The brand indicates about 18.5 Lakh to ₹26 lakh, depending on size and location.",
 
       },
     },
@@ -152,7 +152,7 @@ const Content = () => {
                 Compare the total cost, not only the franchise fee. Stock, interiors, software, deposit and working capital all count towards your real investment.
               </li>
               <li>
-                The Buyzaar Mart indicates about 18.5 Lakh to ₹20 lakh for a Mini Mart of 600–1,000 sq ft. The final amount depends on size, arrangement and location.
+                The Buyzaar Mart indicates about 18.5 Lakh to ₹26 lakh for a Mini Mart of 600–1,000 sq ft. The final amount depends on size, arrangement and location.
 
               </li>
               <li>
@@ -333,7 +333,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A Super Mart of 1,000–3,000 sq ft adds dairy and fruits and vegetables. These fresh categories raise visit frequency and bill value.
+                A Super Mart of 1,001?3,000 sq ft adds dairy and fruits and vegetables. These fresh categories raise visit frequency and bill value.
               </li>
               <li>
                 Investment rises with area, stock and interiors. It suits main roads and strong market locations.
@@ -346,7 +346,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A Hyper Mart of 3,000–8,000 sq ft adds gifts and toys and frozen ready-to-eat items. It needs strong capital and a high-visibility site.
+                A Hyper Mart of 3,001?8,000 sq ft adds gifts and toys and frozen ready-to-eat items. It needs strong capital and a high-visibility site.
               </li>
               <li>
                 The team helps check whether your Aligarh location can support this scale.
@@ -489,7 +489,7 @@ const Content = () => {
                   How much does a Mini Mart cost?
                 </h3>
                 <p className="mt-2">
-                  The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size and location.
+                  The brand indicates about 18.5 Lakh to ₹26 lakh, depending on size and location.
 
                 </p>
               </div>

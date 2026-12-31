@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Aligarh | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Aligarh from ₹15.25L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
+      "Start a supermarket business in Aligarh from ₹18.5L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
     url: "https://www.thebuyzaarmart.com/aligarh",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,7 +59,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Aligarh | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Aligarh from ₹15.25L. Full training, setup, and operational support. Apply for limited slots.",
+      "Own a Buyzaar Mart supermarket franchise in Aligarh from ₹18.5L. Full training, setup, and operational support. Apply for limited slots.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
 

@@ -121,7 +121,7 @@ const Content = () => {
             <ul className="list-disc list-inside ml-4 space-y-1 mb-4">
               <li><strong>Store Size:</strong> 1,001-3,000 sq. ft.</li>
               <li><strong>Best For:</strong> High footfall lanes, main market areas</li>
-              <li><strong>Investment Range:</strong> ₹15-70 Lakhs</li>
+              <li><strong>Investment Range:</strong> ₹18.5 lakh–₹2 crore across Mini, Super, and Hyper Mart formats</li>
             </ul>
 
             <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mt-4">
@@ -148,7 +148,7 @@ const Content = () => {
             </ul>
 
             <p className="font-bold text-lg">
-              Total Estimated Investment Cost: ₹71,40,887
+              Total Estimated Investment Cost: ₹27 lakh?76 lakh
             </p>
             <p className="italic">Estimated Payback Period: 18-24 months</p>
 

@@ -32,7 +32,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart",
         description:
-          "A 600–1000 sq ft FOCM franchise format for residential colonies, market lanes and smaller towns, with total investment typically between 18.5 Lakh and ₹20 Lakh.",
+          "A 600–1000 sq ft FOCM franchise format for residential colonies, market lanes and smaller towns, with total investment typically between 18.5 Lakh and ₹26 Lakh.",
 
       },
       {
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "How much does a Mini Mart cost in Bulandshahr?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Roughly 18.5 Lakh to ₹20 Lakh, depending on size, location and interior work.",
+        text: "Roughly 18.5 Lakh to ₹26 Lakh, depending on size, location and interior work.",
 
       },
     },
@@ -77,7 +77,7 @@ const faqSchema = {
       name: "What space is required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "At least 600 sq ft carpet area. Mini Mart is 600–1000 sq ft, Super Mart 1000–3000 sq ft.",
+        text: "At least 600 sq ft carpet area. Mini Mart is 600–1000 sq ft, Super Mart 1,001?3,000 sq ft.",
       },
     },
     {
@@ -204,16 +204,16 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Mini Mart (600–1000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Best suited for residential colonies, market lanes and smaller towns. Categories include personal care, beverages, grocery and staples, homecare and hygiene, stationery, and snacks and biscuits.</li>
-              <li>Total investment typically ranges between 18.5 Lakh and ₹20 Lakh, depending on store size, arrangement, location and the amount of work needed.</li>
+              <li>Total investment typically ranges between 18.5 Lakh and ₹26 Lakh, depending on store size, arrangement, location and the amount of work needed.</li>
 
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000–3000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Adds dairy items and fruits and vegetables to the Mini Mart range, making it a complete family shopping destination for busy main roads and larger catchments.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000–8000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Adds gifts and toys and frozen ready-to-eat products, ideal for high-footfall, parking-friendly sites in Bulandshahr city.</li>
               <li>The investment calculator on the website estimates your cost by selected area, covering stock, interior, software fee, franchise fee and security deposit.</li>
@@ -225,7 +225,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>The total investment includes stock, interior, software fee, franchise fee (inclusive of 18% GST) and a security deposit, all shown in the calculator for your chosen format.</li>
-              <li>A Mini Mart usually needs 18.5 Lakh to ₹20 Lakh. Super Mart and Hyper Mart investments scale with area and can be confirmed with the franchise team.</li>
+              <li>A Mini Mart usually needs 18.5 Lakh to ₹26 Lakh. Super Mart and Hyper Mart investments scale with area and can be confirmed with the franchise team.</li>
 
               <li>Plan working capital for monthly rent, staff salaries and electricity, since these remain with the franchisee under the FOCM model.</li>
               <li>A minimum of 600 sq ft carpet area is required, and the premises can be owned or rented with valid property documents.</li>
@@ -368,7 +368,7 @@ const Content = () => {
                   How much does a Mini Mart cost in Bulandshahr?
                 </h3>
                 <p className="mt-2">
-                  Roughly 18.5 Lakh to ₹20 Lakh, depending on size, location and interior work.
+                  Roughly 18.5 Lakh to ₹26 Lakh, depending on size, location and interior work.
 
                 </p>
               </div>
@@ -378,7 +378,7 @@ const Content = () => {
                   What space is required?
                 </h3>
                 <p className="mt-2">
-                  At least 600 sq ft carpet area. Mini Mart is 600–1000 sq ft, Super Mart 1000–3000 sq ft.
+                  At least 600 sq ft carpet area. Mini Mart is 600–1000 sq ft, Super Mart 1,001?3,000 sq ft.
                 </p>
               </div>
 

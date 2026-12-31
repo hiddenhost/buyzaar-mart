@@ -33,7 +33,7 @@ export const metadata = {
   openGraph: {
     title: "Franchise in Prayagraj | Buyzaar Mart Supermarket",
     description:
-      "Start a supermarket business in Prayagraj from ₹15.25L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
+      "Start a supermarket business in Prayagraj from ₹18.5L with Buyzaar Mart. Full operational support, trusted retail model, and limited franchise availability.",
     url: "https://www.thebuyzaarmart.com/prayagraj",
     siteName: "The Buyzaar Mart",
     images: [
@@ -51,7 +51,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Supermarket Franchise in Prayagraj | Buyzaar Mart",
     description:
-      "Own a Buyzaar Mart supermarket franchise in Prayagraj from ₹15.25L. Full training, setup, and operational support. Apply for limited slots.",
+      "Own a Buyzaar Mart supermarket franchise in Prayagraj from ₹18.5L. Full training, setup, and operational support. Apply for limited slots.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   robots: {

@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the total investment required for a Mini Mart franchise in Bareilly?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The total investment for a Buyzaar Mart Mini Mart in Bareilly ranges from approximately 18.5 Lakh to ₹25 Lakh covering franchise fee, security deposit, interior setup, POS software, and opening stock.",
+        text: "The total investment for a Buyzaar Mart Mini Mart in Bareilly ranges from ₹18.5 lakh to ₹26 lakh, covering franchise fee, security deposit, interior setup, POS software, and opening stock.",
 
       },
     },
@@ -613,10 +613,10 @@ const Content = () => {
                 </h3>
                 <p className="mt-2 text-gray-700">
                   The total investment for a Buyzaar Mart Mini Mart in Bareilly
-                  ranges from approximately 18.5 Lakh to ₹25 Lakh covering
+                  ranges from ₹18.5 lakh to ₹26 lakh, covering
 
                   franchise fee, security deposit, interior setup, POS software,
-                  and opening stock. The commonly cited entry point is ₹15
+                  and opening stock. The commonly cited entry point is ₹18.5
                   Lakh.
                 </p>
               </div>
@@ -722,8 +722,8 @@ const Content = () => {
               </h2>
 
               <p className="mb-4 text-gray-800">
-                The Mini Mart format, with a total investment range of ₹15 to
-                ₹25 Lakh, a gross margin of 18 to 20 percent, and a projected
+                The Mini Mart format, with a total investment range of ₹18.5 to
+                ₹26 lakh, a gross margin of 18 to 20 percent, and a projected
                 payback period of 18 to 30 months, offers Bareilly
                 entrepreneurs a genuinely accessible and financially sound entry
                 into organized retail. You are not just buying a franchise, you

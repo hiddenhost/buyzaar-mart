@@ -78,7 +78,7 @@ const faqSchema = {
       name: "Which store sizes can I choose?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart (600–1,000 sq ft), Super Mart (1,000–3,000 sq ft) and Hyper Mart (3,000–8,000 sq ft).",
+        text: "Mini Mart (600–1,000 sq ft), Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft).",
       },
     },
     {
@@ -219,13 +219,13 @@ const Content = () => {
               <li>Best for residential colonies, compact market lanes and mohalla locations in Hapur. It covers personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits for everyday family needs.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1,000–3,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Suited to busy roads and larger catchments. It adds dairy items and fruits and vegetables to the Mini Mart range, which increases footfall, visit frequency and average basket size.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3,000–8,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Designed for large main-road or complex locations. It adds gifts, toys and frozen ready-to-eat products to the Super Mart categories, creating a complete one-stop shopping destination for the whole family.</li>
@@ -419,7 +419,7 @@ const Content = () => {
                   Which store sizes can I choose?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart (600–1,000 sq ft), Super Mart (1,000–3,000 sq ft) and Hyper Mart (3,000–8,000 sq ft).
+                  Mini Mart (600–1,000 sq ft), Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft).
                 </p>
               </div>
 

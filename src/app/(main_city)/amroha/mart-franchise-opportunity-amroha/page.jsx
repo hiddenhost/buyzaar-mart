@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Mart Franchise Opportunity in Amroha | The Buyzaar Mart",
   description:
-    "Open a mart franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, training, POS and full support. Apply now.",
+    "Open a mart franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, training, POS and full support. Apply now.",
   keywords: [
     "mart franchise opportunity amroha",
     "mart franchise amroha",
@@ -38,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "Mart Franchise Opportunity in Amroha | The Buyzaar Mart",
     description:
-      "Open a mart franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, training, POS and full support. Apply now.",
+      "Open a mart franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, training, POS and full support. Apply now.",
     url: "https://www.thebuyzaarmart.com/amroha/mart-franchise-opportunity-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -56,7 +56,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Mart Franchise Opportunity in Amroha | The Buyzaar Mart",
     description:
-      "Open a mart franchise in Amroha with The Buyzaar Mart. Investment ₹15–20 lakh, 18–20% margin, training, POS and full support. Apply now.",
+      "Open a mart franchise in Amroha with The Buyzaar Mart. Investment ₹18.5–26 lakhakh, 18–20% margin, training, POS and full support. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

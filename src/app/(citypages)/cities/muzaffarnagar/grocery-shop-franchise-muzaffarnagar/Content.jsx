@@ -546,7 +546,7 @@ const Content = () => {
                   in Muzaffarnagar?
                 </h3>
                 <p className="text-sm">
-                  The Mini Mart format typically starts around ₹15–23 lakhs,
+                  The Mini Mart format typically ranges from ₹18.5 lakh to ₹26 lakh,
                   including interior work, basic technology, and initial
                   inventory. Exact investment depends on shop size, location
                   rent, and format (Mini / Super / Hyper Mart).

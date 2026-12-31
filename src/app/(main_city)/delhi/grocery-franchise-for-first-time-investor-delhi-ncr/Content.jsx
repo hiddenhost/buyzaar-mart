@@ -75,7 +75,7 @@ const faqSchema = {
       name: "What is the minimum investment required?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart typically ranges from 18.5 Lakh to ₹20–22 lakh depending on location and fit-out.",
+        text: "A Mini Mart typically ranges from ₹18.5 lakh to ₹26 lakh depending on location and fit-out.",
 
       },
     },
@@ -251,7 +251,7 @@ const Content = () => {
                 Store size: Approximately 600–1,000 sq ft (a minimum carpet area of 600 sq ft is required for any Buyzaar Mart store)
               </li>
               <li>
-                Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹20–22 lakh
+                Investment: Total setup costs typically range from approximately ₹18.5 lakh to ₹26 lakh
 
               </li>
               <li>
@@ -268,7 +268,7 @@ const Content = () => {
                 Store size: Approximately 1,001–3,000 sq ft
               </li>
               <li>
-                Investment: Starting from approximately ₹26.63 lakh, scaling with size and fit-out
+                Investment: Starting from approximately ₹27 lakh, scaling with size and fit-out
               </li>
               <li>
                 Best for: First-time investors with a larger available budget and access to a higher-footfall residential or mixed-use commercial location
@@ -309,7 +309,7 @@ const Content = () => {
                 For someone entering retail for the first time, the Mini Mart is generally the most sensible starting format — lower investment, smaller team, and a simpler operational footprint to learn from.
               </li>
               <li>
-                A Mini Mart franchise typically starts from 18.5 Lakh, going up to around ₹20–22 lakh for a 600–1,000 sq ft store, depending on location and fit-out condition.
+                A Mini Mart franchise typically ranges from ₹18.5 lakh to ₹26 lakh for a 600–1,000 sq ft store, depending on location and fit-out condition.
 
               </li>
               <li>
@@ -494,7 +494,7 @@ const Content = () => {
                   Q3. What is the minimum investment required?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart typically ranges from 18.5 Lakh to ₹20–22 lakh depending on location and fit-out.
+                  A Mini Mart typically ranges from ₹18.5 lakh to ₹26 lakh depending on location and fit-out.
 
                 </p>
               </div>

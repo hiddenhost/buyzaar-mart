@@ -307,7 +307,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Mini Mart</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: 600–1,000 sq. ft.</li>
-              <li>Total estimated investment: approximately ₹15.25 lakh–₹22+ lakh, with 18.5 Lakh commonly cited as the starting investment.</li>
+              <li>Total estimated Mini Mart investment: approximately ₹18.5 lakh to ₹26 lakh, with the final quote depending on store size and location.</li>
 
               <li>Best suited for: first-time entrepreneurs, homemakers, and salaried professionals targeting compact residential pockets.</li>
             </ul>
@@ -317,7 +317,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: 1,001–3,000 sq. ft.</li>
               <li>Format: Full-service supermarket covering grocery and staples, dairy, bakery, personal care, beverages, snacks, household essentials, fresh produce, frozen foods, and stationery.</li>
-              <li>Indicative investment range: Starts from approximately ₹26.6+ lakh, scaling with area, stock depth, and interior specification.</li>
+              <li>Indicative investment range: ₹27–76 lakh, scaling with area, stock depth, and interior specification.</li>
               <li>Best suited for: Kanpur localities like Govind Nagar, Kidwai Nagar, Kalyanpur, Armapur Estate, Rama Devi, Rawatpur, and Vikas Nagar.</li>
             </ul>
 
@@ -326,7 +326,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Area required: 3,001–8,000 sq. ft.</li>
               <li>Format: Full department-style supermarket with maximum product breadth and stock depth.</li>
-              <li>Indicative investment range: Starts from approximately ₹80 lakh and above, depending on final area and location.</li>
+              <li>Indicative investment range: ₹77 lakh–₹2 crore, depending on final area and location.</li>
               <li>Best suited for: entrepreneurs targeting large commercial spaces with a wide catchment area.</li>
             </ul>
 

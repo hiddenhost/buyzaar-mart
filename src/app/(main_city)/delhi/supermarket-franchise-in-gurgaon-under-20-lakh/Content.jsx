@@ -58,7 +58,7 @@ const faqSchema = {
       name: "Can I really start a supermarket franchise in Gurgaon under ₹20 lakh?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. The Buyzaar Mart Mini Mart format starts from around 18.5 and typically stays within ₹15–22 lakh depending on location and size.",
+        text: "Yes. The Buyzaar Mart Mini Mart format starts from ₹18.5 lakh and ranges up to ₹26 lakh depending on location and size.",
       },
     },
     {
@@ -184,18 +184,17 @@ const Content = () => {
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
-              The Buyzaar Mart Mini Mart Format — Built for a Budget Under 20 Lakh
+              The Buyzaar Mart Mini Mart Format — Starting at ₹18.5 Lakh
             </h2>
 
             <ul className="list-disc pl-5 space-y-2">
               <li>
-                The Buyzaar Mart&apos;s Mini Mart format is specifically designed for investors working with a budget under ₹20 lakh.
+                The Buyzaar Mart Mini Mart investment starts at ₹18.5 lakh and ranges up to ₹26 lakh; plans under ₹20 lakh may be possible depending on location and store setup.
               </li>
               <li>
                 Store size: Approximately 600–1,000 sq ft — easily available in residential lane-facing shops, society market clusters, or ground-floor commercial units in Gurgaon.
               </li>
               <li>
-                Total investment: Starts from approximately 18.5 and typically stays within the ₹15.25–20 lakh range, depending on the exact location and store size.
               </li>
               <li>
                 What the investment covers: Franchise fee, store interiors and fit-out, POS billing technology, initial inventory, branding and signage, and the security deposit.
@@ -377,7 +376,7 @@ const Content = () => {
                 Franchise fee: Included in the total investment figure for each format, along with 18% GST as applicable, and covers brand usage rights under the 5-year franchise agreement.
               </li>
               <li>
-                Interior and fit-out costs: Scale with store size — a compact 600 sq ft Mini Mart requires a smaller fit-out budget than a larger store, which is why the Mini Mart investment range itself spans roughly ₹15.25+ lakh.
+                Interior and fit-out costs: Scale with store size — a compact 600 sq ft Mini Mart requires a smaller fit-out budget than a larger store, which is why the Mini Mart investment range itself spans roughly ₹18.5+ lakh.
               </li>
               <li>
                 Initial inventory: Calibrated to the specific catchment — a residential lane store stocks differently from a society-market cluster store, even within the same Mini Mart format.
@@ -386,7 +385,7 @@ const Content = () => {
                 Security deposit and working capital: A standard part of the total investment, along with a small recommended buffer for the first few months of operations before footfall stabilizes.
               </li>
               <li>
-                Format progression: Mini Mart (600–1,000 sq ft, ₹15.25+ lakh) is the entry point; Super Mart (1,001–3,000 sq ft, ₹26.63+ lakh onward) suits higher-footfall locations; Hyper Mart (3,000 sq ft and above) suits large township or high-traffic commercial locations in Gurgaon&apos;s outer sectors — each format&apos;s investment scales with its store size and fit-out requirement.
+                Format progression: Mini Mart (600–1,000 sq ft, ₹18.5–26 lakh) is the entry point; Super Mart (1,001–3,000 sq ft, ₹27–76 lakh) suits higher-footfall locations; Hyper Mart (3,001–8,000 sq ft, ₹77 lakh–₹2 crore) suits large township or high-traffic commercial locations in Gurgaon&apos;s outer sectors.
               </li>
             </ul>
 
@@ -420,7 +419,7 @@ const Content = () => {
                   Q1. Can I really start a supermarket franchise in Gurgaon under ₹20 lakh?
                 </h3>
                 <p className="mt-2">
-                  Yes. The Buyzaar Mart Mini Mart format starts from around 18.5 and typically stays within ₹15–22 lakh depending on location and size.
+                  Yes. The Buyzaar Mart Mini Mart format starts from ₹18.5 lakh and ranges up to ₹26 lakh depending on location and size.
                 </p>
               </div>
 

@@ -231,7 +231,7 @@ const Content = () => {
               <li>Interior and setup: Shelving, branding, signage, refrigeration units, and complete store fit-out as per brand standards.</li>
               <li>Security deposit: Refundable amount held as part of the franchise agreement and returned upon contract completion.</li>
               <li>As a general reference, some grocery franchise brands in India start entry-level investments around 18.5 for smaller formats, scaling up significantly for larger store sizes.</li>
-              <li>Total investment can vary widely — from roughly ₹15.25 to ₹26.63 lakh for smaller formats to ₹79 lakh or more for larger, high-footfall formats — so it&apos;s important to get a location-specific and format-specific quote before committing.</li>
+              <li>Total investment ranges from ₹18.5–26 lakh for Mini Mart, ₹27–76 lakh for Super Mart, and ₹77 lakh–₹2 crore for Hyper Mart. Get a location-specific and format-specific quote before committing.</li>
             </ul>
 
 

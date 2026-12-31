@@ -162,7 +162,7 @@ const Content = () => {
             <ul className="list-disc space-y-2 pl-6">
               <li>Store frontage and signage follow uniform Buyzaar Mart branding, making the store instantly recognizable to customers familiar with other locations.</li>
               <li>Interior layout is designed for easy navigation — daily essentials, packaged foods, personal care, and household items are arranged in clearly defined sections.</li>
-              <li>Format size (Mini Mart, Super Mart, or Hyper Mart) determines the scale of the layout, from a compact 600 sq. ft. neighborhood store to a larger 3,000+ sq. ft. format with wider aisles and more categories.</li>
+              <li>Format size (Mini Mart, Super Mart, or Hyper Mart) determines the scale of the layout, from a compact 600 sq. ft. neighborhood store to a larger 3,001?8,000 sq. ft. format with wider aisles and more categories.</li>
               <li>Checkout counters are equipped with POS billing systems, allowing faster, error-free transactions compared to manual billing methods.</li>
               <li>Store lighting, flooring, and shelving follow standardized specifications, ensuring the retail experience feels consistent whether the store is in Aligarh, Kanpur, or Noida.</li>
               <li>Entry and exit flow, billing counter placement, and impulse-purchase shelving near checkout are all designed following tested retail layout principles rather than ad-hoc placement.</li>

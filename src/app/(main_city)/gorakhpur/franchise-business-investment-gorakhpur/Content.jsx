@@ -59,7 +59,7 @@ const faqSchema = {
       name: "How much do I need for a franchise business in Gorakhpur with The Buyzaar Mart?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart starts from about 18.5 Lakh and generally goes up to ₹22 Lakh, depending on size and site.",
+        text: "A Mini Mart starts from about 18.5 Lakh and generally goes up to ₹26 Lakh, depending on size and site.",
 
       },
     },
@@ -324,7 +324,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A Mini Mart typically requires approximately 18.5 Lakh to ₹22
+                A Mini Mart typically requires approximately ₹18.5 lakh to ₹26 lakh
 
                 Lakh, depending on store size, location, and the condition of
                 the premises.
@@ -684,7 +684,7 @@ const Content = () => {
                   and target customer catchment.
                 </li>
                 <li>
-                  Mini Mart franchise investment begins from approximately ₹15
+                  Mini Mart franchise investment begins from approximately ₹18.5
                   Lakh, subject to site, space, and final store requirements.
                 </li>
               </ul>

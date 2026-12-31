@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Grocery Store Franchise Cost in Amroha | The Buyzaar Mart",
   description:
-    "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, training & full support.",
+    "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, training & full support.",
   keywords: [
     "grocery store franchise cost Amroha",
     "grocery franchise cost in Amroha",
@@ -40,7 +40,7 @@ export const metadata = {
   openGraph: {
     title: "Grocery Store Franchise Cost in Amroha | The Buyzaar Mart",
     description:
-      "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, training & full support.",
+      "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, training & full support.",
     url: "https://www.thebuyzaarmart.com/amroha/grocery-store-franchise-cost-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,7 +58,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Grocery Store Franchise Cost in Amroha | The Buyzaar Mart",
     description:
-      "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, training & full support.",
+      "Check grocery store franchise cost in Amroha with The Buyzaar Mart. Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, training & full support.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

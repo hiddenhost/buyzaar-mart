@@ -46,7 +46,7 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text:
-          "The Super Mart format generally requires 1,000 to 3,000 square feet, while the larger Hyper Mart format needs even more space for its expanded product range.",
+          "The Super Mart format generally requires 1,001?3,000 square feet, while the larger Hyper Mart format needs even more space for its expanded product range.",
       },
     },
     {

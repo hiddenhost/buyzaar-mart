@@ -329,7 +329,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">Investment:</span> Approximately
-                ₹25 Lakh to ₹50 Lakh depending on actual size, fit-out, and
+                ₹27 lakh to ₹76 lakh depending on actual size, fit-out, and
                 stock planning.
               </li>
               <li>
@@ -374,7 +374,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">Investment:</span> Approximately
-                ₹50 Lakh to ₹1.2 Crore depending on size, stock, interior, and
+                ₹77 lakh to ₹2 crore depending on size, stock, interior, and
                 POS requirements.
               </li>
               <li>
@@ -451,7 +451,7 @@ const Content = () => {
                       1,001–3,000 sq ft
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹25L–₹50L
+                      ₹27L–₹76L
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       ₹8L–₹20L
@@ -468,7 +468,7 @@ const Content = () => {
                       3,001–8,000 sq ft
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹50L–₹1.2Cr
+                      ₹77L–₹2Cr
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       ₹25L–₹60L+

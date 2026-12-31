@@ -298,7 +298,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                Entry-level Mini Mart franchises typically start from approximately 18.5 Lakh to ₹22 Lakh for a 600–1,000 sq. ft. store.
+                Entry-level Mini Mart franchises typically start from approximately 18.5 Lakh to ₹26 Lakh for a 600–1,000 sq. ft. store.
 
               </li>
               <li>

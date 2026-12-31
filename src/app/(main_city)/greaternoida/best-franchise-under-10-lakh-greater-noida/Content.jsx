@@ -728,7 +728,7 @@ const Content = () => {
                   in Greater Noida?
                 </h3>
                 <p className="mt-2">
-                  The Buyzaar Mart&apos;s franchise investment starts from ₹15
+                  The Buyzaar Mart&apos;s franchise investment starts from ₹18.5
                   Lakh for the Mini Mart format &mdash; the most compact and
                   accessible format.
                 </p>

@@ -37,7 +37,7 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "FOCM Mini Mart Franchise",
         description:
-          "Franchise Owned, Company Managed supermarket franchise format for Amroha, starting from 600 sq ft with a total investment of 18.5 to ₹20 lakh.",
+          "Franchise Owned, Company Managed supermarket franchise format for Amroha, starting from 600 sq ft with a total investment of 18.5 to ₹26 lakh.",
       },
     ],
   },
@@ -169,7 +169,7 @@ const Content = () => {
               <li>The total investment depends on the size of your store and the products stocked, and the team confirms one clear total after studying your space.</li>
               <li>A total is shared with you directly after your inquiry, so you can plan your capital with confidence.</li>
               <li>To know the total for your Amroha property, call +91 9217991727 or submit the inquiry form on thebuyzaarmart.com.</li>
-              <li>For an example of how total investments work for smaller formats, the Mini Mart in the FOCM model needs a total of 18.5 to ₹20 lakh for 600 to 1000 sq ft.</li>
+              <li>For an example of how total investments work for smaller formats, the Mini Mart in the FOCM model needs a total of 18.5 to ₹26 lakh for 600 to 1000 sq ft.</li>
             </ul>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -179,7 +179,7 @@ const Content = () => {
               <li>The minimum store size under the FOCO model starts from 2,000 sq ft.</li>
               <li>This space allows a complete range of product categories and a comfortable shopping experience for customers.</li>
               <li>Larger stores can support a wider product assortment and higher revenue potential.</li>
-              <li>If your shop is smaller, the FOCM Mini Mart (600 to 1000 sq ft) or Super Mart (1000 to 3000 sq ft) formats may suit you better.</li>
+              <li>If your shop is smaller, the FOCM Mini Mart (600 to 1000 sq ft) or Super Mart (1,001?3,000 sq ft) formats may suit you better.</li>
               <li>The team can guide you on the right format after checking your property.</li>
             </ul>
 
@@ -247,7 +247,7 @@ const Content = () => {
               <li><strong>FOCO:</strong> The company operates the store, and the investor provides capital and space; it needs a store of 2,000 sq ft or more and a 10-year agreement.</li>
               <li><strong>FOCM:</strong> The franchisee owns the outlet and is involved in running it, while the company manages systems, branding, technology and training; the agreement is for 5 years.</li>
               <li>FOCO suits investors who prefer a hands-off role, while FOCM suits owners who want to manage the store themselves.</li>
-              <li>FOCM offers smaller formats from 600 sq ft, including the Mini Mart with a total investment of 18.5 to ₹20 lakh.</li>
+              <li>FOCM offers smaller formats from 600 sq ft, including the Mini Mart with a total investment of 18.5 to ₹26 lakh.</li>
               <li>The team can help you compare both models for your property and goals.</li>
             </ul>
 

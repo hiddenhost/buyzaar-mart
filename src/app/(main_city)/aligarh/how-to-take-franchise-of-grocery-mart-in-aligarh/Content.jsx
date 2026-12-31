@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What is the minimum investment to take a grocery mart franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Investment typically starts around Rs 15–23 lakh for a Mini Mart, going up depending on the format selected.",
+        text: "Investment typically starts around Rs. 18.5–26 lakh for a Mini Mart, going up depending on the format selected.",
       },
     },
     {
@@ -179,9 +179,9 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Mini Mart: Requiring roughly 600–1,000 sq. ft. of retail space, this format typically needs an investment of Rs 15–23 lakh, including the brand fee, making it the most accessible option for first-time franchise takers.</li>
-              <li>Super Mart: A mid-size format needing around 1,000–3,000 sq. ft., with investment ranging between Rs 23–56 lakh, suited for busier commercial locations or larger residential catchments.</li>
-              <li>Hyper Mart: The largest format, requiring 3,000+ sq. ft. and an investment between Rs 56 lakh and Rs 1.8 crore, designed for entrepreneurs targeting a full-scale supermarket experience in a prime location.</li>
+              <li>Mini Mart: Requiring roughly 600–1,000 sq. ft. of retail space, this format typically needs an investment of Rs. 18.5–26 lakh, including the brand fee, making it the most accessible option for first-time franchise takers.</li>
+              <li>Super Mart: A mid-size format needing around 1,001?3,000 sq. ft., with investment ranging between Rs 23–56 lakh, suited for busier commercial locations or larger residential catchments.</li>
+              <li>Hyper Mart: The largest format, requiring 3,001?8,000 sq. ft. and an investment between Rs 56 lakh and Rs 1.8 crore, designed for entrepreneurs targeting a full-scale supermarket experience in a prime location.</li>
             </ul>
 
             <p>
@@ -270,7 +270,7 @@ const Content = () => {
                   Q1. What is the minimum investment to take a grocery mart franchise?
                 </h3>
                 <p className="mt-2">
-                  Investment typically starts around Rs 15–23 lakh for a Mini Mart, going up depending on the format selected.
+                  Investment typically starts around Rs. 18.5–26 lakh for a Mini Mart, going up depending on the format selected.
                 </p>
               </div>
 

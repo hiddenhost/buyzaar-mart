@@ -83,7 +83,7 @@ const faqSchema = {
       name: "What is the minimum investment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹22 Lakh.",
+        text: "It starts from 18.5 Lakh, and a Mini Mart generally goes up to ₹26 Lakh.",
 
       },
     },
@@ -208,7 +208,7 @@ const Content = () => {
               </li>
               <li>
                 <span className="font-semibold">
-                  Super Mart (1,000–3,000 sq. ft.):
+                  Super Mart (1,001?3,000 sq. ft.):
                 </span>{" "}
                 A broader assortment with more SKUs per category, suited to
                 market areas and mixed-use zones.
@@ -388,7 +388,7 @@ const Content = () => {
               <li>
                 The Buyzaar Mart franchise starts from 18.5 Lakh. A Mini Mart
 
-                generally falls in the ₹15–22 Lakh range, depending on size,
+                generally falls in the ₹18.5–26 lakhakh range, depending on size,
                 location, and the condition of the premises.
               </li>
               <li>

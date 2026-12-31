@@ -172,7 +172,7 @@ const Content = () => {
             </h2>
             <ul className="list-disc space-y-2 pl-6">
               <li><strong>Mini Mart:</strong> Roughly 600–1,000 sq ft. A practical first store for colonies, market lanes and compact shops, with manageable stock and staff requirements.</li>
-              <li><strong>Super Mart:</strong> Roughly 1,000–3,000 sq ft. Fits busy roads and larger residential societies, with wider variety and bigger baskets per customer.</li>
+              <li><strong>Super Mart:</strong> Roughly 1,001?3,000 sq ft. Fits busy roads and larger residential societies, with wider variety and bigger baskets per customer.</li>
               <li><strong>Hyper Mart:</strong> 3,000 sq ft and above. Suited to highway frontage or large complexes, with a broader range and a larger team.</li>
               <li>Most first-time FOCM owners start with a Mini Mart, learn the rhythm of retail and expand once the numbers are clear.</li>
             </ul>

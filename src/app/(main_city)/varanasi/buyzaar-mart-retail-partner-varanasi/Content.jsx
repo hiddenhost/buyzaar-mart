@@ -82,7 +82,7 @@ const faqSchema = {
       name: "How much investment is needed for a Buyzaar Mart franchise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart starts from approximately 18.5 Lakh, Super Mart from approximately ₹25 lakh, and Hyper Mart scales higher depending on size and site.",
+        text: "Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore.",
 
       },
     },
@@ -91,7 +91,7 @@ const faqSchema = {
       name: "How much area is required for each format?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart needs 600 to 1,000 sq. ft., Super Mart needs 1,001 to 3,000 sq. ft., and Hyper Mart needs approximately 3,000 to 8,000 sq. ft.",
+        text: "Mini Mart needs 600 to 1,000 sq. ft., Super Mart needs 1,001 to 3,000 sq. ft., and Hyper Mart needs approximately 3,001?8,000 sq. ft.",
       },
     },
     {
@@ -215,7 +215,7 @@ const Content = () => {
               <li>Super Mart.
                 <ul className="list-disc space-y-2 pl-6 mt-2">
                   <li>Area required: approximately 1,001 to 3,000 sq. ft.</li>
-                  <li>Investment: starts from approximately ₹25 lakh and can go higher depending on store size and fit-out.</li>
+                  <li>Investment: ₹27–76 lakh depending on store size and fit-out.</li>
                   <li>Best suited for: residential colonies and semi-commercial zones with a wider daily and weekly shopping catchment, such as Lanka or Chandpur.</li>
                 </ul>
               </li>
@@ -249,7 +249,7 @@ const Content = () => {
             </h2>
 
             <ul className="list-disc space-y-2 pl-6">
-              <li>Investment requirements vary depending on the chosen store format — Mini Mart (from approximately 18.5 Lakh), Super Mart (from approximately ₹25 lakh), or Hyper Mart (higher, scaling with area) — with larger formats requiring proportionally higher capital.</li>
+              <li>Investment requirements vary by store format — Mini Mart (₹18.5–26 lakh), Super Mart (₹27–76 lakh), and Hyper Mart (₹77 lakh–₹2 crore) — with larger formats requiring proportionally higher capital.</li>
 
               <li>Prospective partners are generally advised to use the brand's investment calculator or speak directly with the franchise team to get an accurate, location-specific cost estimate for Varanasi.</li>
               <li>Prime locations in busy Varanasi neighbourhoods or near ghats, markets, and residential colonies may involve higher rental costs but can offer faster customer footfall.</li>
@@ -345,7 +345,7 @@ const Content = () => {
                   Q4. How much investment is needed for a Buyzaar Mart franchise?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart starts from approximately 18.5 Lakh, Super Mart from approximately ₹25 lakh, and Hyper Mart scales higher; it includes stock, interiors, POS software, franchise fee, and security deposit.
+                  Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore; it includes stock, interiors, POS software, franchise fee, and security deposit.
 
                 </p>
               </div>
@@ -355,7 +355,7 @@ const Content = () => {
                   Q4a. How much area is required for each format?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart needs 600 to 1,000 sq. ft., Super Mart needs 1,001 to 3,000 sq. ft., and Hyper Mart needs approximately 3,000 to 8,000 sq. ft.
+                  Mini Mart needs 600 to 1,000 sq. ft., Super Mart needs 1,001 to 3,000 sq. ft., and Hyper Mart needs approximately 3,001?8,000 sq. ft.
                 </p>
               </div>
 

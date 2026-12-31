@@ -136,8 +136,8 @@ const sections = [
     title: "Store Formats for Partners",
     items: [
       "Mini Mart: 600 to 1,000 square feet with staples, personal care, beverages, home care, stationery, snacks and biscuits.",
-      "Super Mart: 1,000 to 3,000 square feet, adding dairy products, fruits and vegetables for more frequent visits.",
-      "Hyper Mart: 3,000 to 8,000 square feet, further adding gifts, toys and frozen ready-to-eat products.",
+      "Super Mart: 1,001?3,000 square feet, adding dairy products, fruits and vegetables for more frequent visits.",
+      "Hyper Mart: 3,001?8,000 square feet, further adding gifts, toys and frozen ready-to-eat products.",
       "A minimum carpet area of 600 square feet is required, and the team checks suitability before approval.",
     ],
   },

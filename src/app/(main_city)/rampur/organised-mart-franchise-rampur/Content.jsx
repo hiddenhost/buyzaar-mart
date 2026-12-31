@@ -8,7 +8,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Organised Mart Franchise in Rampur | The Buyzaar Mart",
   description:
-    "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹15–20 lakh total investment for Mini Mart. Apply now.",
+    "Organised mart franchise in Rampur: open a branded Buyzaar Mart with POS billing, supply support and training. ₹18.5–26 lakhakh total investment for Mini Mart. Apply now.",
   url: "https://www.thebuyzaarmart.com/rampur/organised-mart-franchise-rampur",
   telephone: "+919217991727",
   address: {
@@ -31,18 +31,18 @@ const localBusinessSchema = {
         "@type": "Offer",
         name: "Mini Mart (600–1,000 sq ft)",
         description:
-          "Entry format with a typical total investment of 18.5 Lakh to ₹20 lakh, carrying personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits.",
+          "Entry format with a typical total investment of 18.5 Lakh to ₹26 lakh, carrying personal care, beverages, grocery and staples, home care and hygiene, stationery, snacks and biscuits.",
 
       },
       {
         "@type": "Offer",
-        name: "Super Mart (1,000–3,000 sq ft)",
+        name: "Super Mart (1,001?3,000 sq ft)",
         description:
           "Broader format for busy markets and main roads, with dairy items and fruits and vegetables added to the range.",
       },
       {
         "@type": "Offer",
-        name: "Hyper Mart (3,000–8,000 sq ft)",
+        name: "Hyper Mart (3,001?8,000 sq ft)",
         description:
           "Largest format, adding gifts and toys and frozen ready-to-eat items, best for investors with strong capital and a prime commercial property.",
       },
@@ -68,7 +68,7 @@ const faqSchema = {
       name: "What is the total investment in Rampur?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.",
+        text: "A Mini Mart typically needs 18.5 Lakh to ₹26 lakh in total, depending on size and setup.",
 
       },
     },
@@ -143,7 +143,7 @@ const Content = () => {
                 The Buyzaar Mart is built for exactly this gap, offering a friendly neighbourhood store format backed by uniform branding, POS billing, managed supply systems, staff training and continuous support.
               </li>
               <li>
-                A Buyzaar Mart Mini Mart typically needs a total investment of 18.5 Lakh to ₹20 lakh, depending on store size, location and the work needed in the premises.
+                A Buyzaar Mart Mini Mart typically needs a total investment of 18.5 Lakh to ₹26 lakh, depending on store size, location and the work needed in the premises.
 
               </li>
               <li>
@@ -340,7 +340,7 @@ const Content = () => {
             <h3 className="font-medium text-gray-900">Mini Mart: 600–1,000 sq ft</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                The entry format for first-time business owners, with a typical total investment of 18.5 Lakh to ₹20 lakh.
+                The entry format for first-time business owners, with a typical total investment of 18.5 Lakh to ₹26 lakh.
 
               </li>
               <li>
@@ -352,7 +352,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Super Mart: 1,000–3,000 sq ft</h3>
+            <h3 className="font-medium text-gray-900">Super Mart: 1,001?3,000 sq ft</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 A broader format for busy markets and main roads, with dairy items and fruits and vegetables added to the range.
@@ -363,7 +363,7 @@ const Content = () => {
             </ul>
 
 
-            <h3 className="font-medium text-gray-900">Hyper Mart: 3,000–8,000 sq ft</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart: 3,001?8,000 sq ft</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>
                 The largest format, adding gifts and toys and frozen ready-to-eat items.
@@ -471,7 +471,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                For a Mini Mart of 600 to 1,000 sq ft, the total investment typically falls between 18.5 Lakh and ₹20 lakh.
+                For a Mini Mart of 600 to 1,000 sq ft, the total investment typically falls between 18.5 Lakh and ₹26 lakh.
 
               </li>
               <li>
@@ -661,7 +661,7 @@ const Content = () => {
                   What is the total investment in Rampur?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart typically needs 18.5 Lakh to ₹20 lakh in total, depending on size and setup.
+                  A Mini Mart typically needs 18.5 Lakh to ₹26 lakh in total, depending on size and setup.
 
                 </p>
               </div>
@@ -716,7 +716,7 @@ const Content = () => {
 
               <ul className="mb-4 list-disc space-y-2 pl-6 text-gray-800">
                 <li>
-                  The Buyzaar Mart offers an organised mart franchise in Rampur, with a Mini Mart total investment typically between 18.5 Lakh and ₹20 lakh.
+                  The Buyzaar Mart offers an organised mart franchise in Rampur, with a Mini Mart total investment typically between 18.5 Lakh and ₹26 lakh.
 
                 </li>
                 <li>

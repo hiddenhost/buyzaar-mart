@@ -100,9 +100,9 @@ const contentSections = [
     points: [
       "Mini Mart: 600–1,000 sq ft. A Mini Mart can be planned in an indicative range of approximately ₹18.5 to ₹26 Lakh, depending on area, property condition, stock requirement, and interior choices.",
       "Mini Mart categories include grocery and staples, beverages, snacks and biscuits, personal care, home care and hygiene, and stationery.",
-      "Super Mart: 1,000–3,000 sq ft. This format adds dairy items and fruits and vegetables to the product range.",
+      "Super Mart: 1,001?3,000 sq ft. This format adds dairy items and fruits and vegetables to the product range.",
       "Super Mart budgets scale with area, interior work, opening stock, shelving, and technology requirements, so confirm a format-specific estimate with the franchise team.",
-      "Hyper Mart: 3,000–8,000 sq ft. This format adds gifts and toys and frozen ready-to-eat products.",
+      "Hyper Mart: 3,001?8,000 sq ft. This format adds gifts and toys and frozen ready-to-eat products.",
       "Hyper Mart needs a larger budget due to its bigger store size, wider product range, higher opening stock, and more extensive fit-out, so ask for a detailed estimate.",
     ],
   },

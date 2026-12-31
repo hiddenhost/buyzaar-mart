@@ -7,7 +7,7 @@ const localBusinessSchema = {
     "@type": "LocalBusiness",
     name: "FOCM Model Franchise in Amroha | The Buyzaar Mart",
     description:
-        "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹15–20 lakh, 5-year term, training and POS support.",
+        "FOCM model franchise in Amroha: own your supermarket, Buyzaar Mart manages the system. Mini Mart total investment ₹18.5–26 lakhakh, 5-year term, training and POS support.",
     url: "https://www.thebuyzaarmart.com/amroha/focm-model-franchise-amroha",
     telephone: "+919217991727",
     email: "info@thebuyzaarmart.com",
@@ -32,7 +32,7 @@ const localBusinessSchema = {
                 "@type": "Offer",
                 name: "Mini Mart",
                 description:
-                    "A 600 to 1000 sq ft FOCM franchise format for Amroha, requiring a total investment of 18.5 to ₹20 lakh.",
+                    "A 600 to 1000 sq ft FOCM franchise format for Amroha, requiring a total investment of 18.5 to ₹26 lakh.",
             },
             {
                 "@type": "Offer",
@@ -67,7 +67,7 @@ const faqSchema = {
             name: "What is the total FOCM investment in Amroha?",
             acceptedAnswer: {
                 "@type": "Answer",
-                text: "A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹20 lakh, depending on size, layout and location.",
+                text: "A Mini Mart of 600 to 1000 sq ft needs a total investment of 18.5 to ₹26 lakh, depending on size, layout and location.",
             },
         },
         {
@@ -188,7 +188,7 @@ const Content = () => {
                         <ul className="list-disc space-y-2 pl-6">
                             <li>
                                 The total investment for a Buyzaar Mart Mini Mart of 600 to 1000
-                                sq ft under the FOCM model is 18.5 to ₹20 lakh, as stated on
+                                sq ft under the FOCM model is 18.5 to ₹26 lakh, as stated on
                                 the company&apos;s FAQ page.
                             </li>
                             <li>
@@ -196,7 +196,7 @@ const Content = () => {
                                 work needed in the shop.
                             </li>
                             <li>
-                                Super Mart (1000 to 3000 sq ft) and Hyper Mart (3000 sq ft and
+                                Super Mart (1,001?3,000 sq ft) and Hyper Mart (3000 sq ft and
                                 above) need a higher total, which the team confirms after
                                 studying your property.
                             </li>
@@ -425,11 +425,11 @@ const Content = () => {
                                 biscuits.
                             </li>
                             <li>
-                                Super Mart (1000-3000 sq ft): Adds dairy items and fruits and
+                                Super Mart (1,001?3,000 sq ft): Adds dairy items and fruits and
                                 vegetables.
                             </li>
                             <li>
-                                Hyper Mart (3000-8000 sq ft): Adds gifts and toys and frozen
+                                Hyper Mart (3,001?8,000 sq ft): Adds gifts and toys and frozen
                                 ready-to-eat items.
                             </li>
                             <li>A minimum carpet area of 600 sq ft is required.</li>
@@ -716,7 +716,7 @@ const Content = () => {
                                 </h3>
                                 <p className="mt-2">
                                     A Mini Mart of 600 to 1000 sq ft needs a total investment of
-                                    18.5 to ₹20 lakh, depending on size, layout and location.
+                                    18.5 to ₹26 lakh, depending on size, layout and location.
                                 </p>
                             </div>
 

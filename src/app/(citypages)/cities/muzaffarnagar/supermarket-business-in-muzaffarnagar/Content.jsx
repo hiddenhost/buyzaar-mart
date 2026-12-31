@@ -122,7 +122,7 @@ const Content = () => {
             </p>
 
             <p>
-              <strong>Total Investment for Mini Mart: Rs. 15,25,000</strong>
+              <strong>Total Investment for Mini Mart: Rs. 18,50,000 to Rs. 26,00,000</strong>
             </p>
 
             <p>
@@ -278,7 +278,7 @@ const Content = () => {
                   Q1. How much does it cost to start a Mini Mart supermarket business in Muzaffarnagar?
                 </h3>
                 <p className="text-sm">
-                  The total investment for a Mini Mart with The Buyzaar Mart is Rs. 15,25,000. This is an all-inclusive amount covering opening stock, interior and store setup, POS technology, franchise fee inclusive of GST, and a refundable security deposit.
+                  The total investment for a Mini Mart with The Buyzaar Mart ranges from Rs. 18,50,000 to Rs. 26,00,000. This is an all-inclusive range covering opening stock, interior and store setup, POS technology, franchise fee inclusive of GST, and a refundable security deposit.
                 </p>
               </div>
 

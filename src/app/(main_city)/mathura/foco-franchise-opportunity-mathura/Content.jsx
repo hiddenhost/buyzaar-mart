@@ -327,7 +327,7 @@ const Content = () => {
                 would have.
               </li>
               <li>
-                Manageable entry cost: A ₹15-lakh starting investment keeps the
+                Manageable entry cost: A ₹18-lakh starting investment keeps the
                 opportunity within reach for a wider range of investors than many
                 national retail franchise categories.
               </li>

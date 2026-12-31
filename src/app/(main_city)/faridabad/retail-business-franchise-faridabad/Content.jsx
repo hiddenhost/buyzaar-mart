@@ -50,7 +50,7 @@ const faqSchema = {
       name: "How much does a retail business franchise in Faridabad cost with The Buyzaar Mart?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart franchise starts from 18.5 Lakh to ₹20 lakh for a 600 to 1000 sq. ft. store. A Hyper Mart of 3000 sq. ft. and above involves higher investment based on approximately ₹1200 per sq. ft. for interiors and ₹1700 per sq. ft. for opening stock, plus a ₹300000 franchise fee.",
+        text: "A Mini Mart franchise starts from 18.5 Lakh to ₹26 lakh for a 600 to 1000 sq. ft. store. A Hyper Mart of 3000 sq. ft. and above involves higher investment based on approximately ₹1200 per sq. ft. for interiors and ₹1700 per sq. ft. for opening stock, plus a ₹300000 franchise fee.",
 
       },
     },
@@ -305,7 +305,7 @@ const Content = () => {
                 FMCG, dairy, personal care, and household products.
               </li>
               <li>
-                <strong>Super Mart:</strong> 1,000 to 3,000 sq. ft. stores with
+                <strong>Super Mart:</strong> 1,001?3,000 sq. ft. stores with
                 broader product assortment, more SKUs per category, and a richer
                 in-store experience for market areas and mixed-use zones.
               </li>
@@ -333,7 +333,7 @@ const Content = () => {
             </p>
 
             <p>
-              <strong>Total investment range:</strong> 18.5 Lakh to ₹22 Lakh
+              <strong>Total investment range:</strong> 18.5 Lakh to ₹26 Lakh
 
               approximately, depending on exact store size, location, and fitout
               condition of the premises.
@@ -563,7 +563,7 @@ const Content = () => {
                   cost with The Buyzaar Mart?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart franchise starts from 18.5 Lakh to ₹20 Lakh for a
+                  A Mini Mart franchise starts from 18.5 Lakh to ₹26 Lakh for a
 
                   600–1,000 sq. ft. store. A Hyper Mart of 3,000 sq. ft. and
                   above involves higher investment based on approximately ₹1,200

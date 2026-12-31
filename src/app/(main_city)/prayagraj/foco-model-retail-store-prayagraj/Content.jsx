@@ -200,13 +200,13 @@ const Content = () => {
               <li>Lowest investment, simplest operations, and the fastest path to breakeven among the three formats.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1000-3000 sqft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sqft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Mid-tier format for main market roads like Naini or George Town.</li>
               <li>Broader product range, higher footfall, and stronger daily revenue compared to Mini Mart.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3000-8000 sqft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sqft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>Large-format store for high-traffic zones such as Civil Lines or developing belts in Jhusi.</li>
               <li>The highest investment requirement but also the strongest revenue and brand visibility potential.</li>

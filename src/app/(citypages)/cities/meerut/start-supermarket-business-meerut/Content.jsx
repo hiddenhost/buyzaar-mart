@@ -129,7 +129,7 @@ const Content = () => {
 
               <div className="bg-gray-50 p-4 rounded-lg">
                 <h3 className="font-semibold text-gray-900 mb-2">Q2: How much investment is required?</h3>
-                <p className="text-sm">Investment ranges from ₹15–50 lakhs depending on store size, location, and format.</p>
+                <p className="text-sm">Investment ranges from ₹18.5 lakh to ₹2 crore across Mini, Super, and Hyper Mart formats, depending on store size and location.</p>
               </div>
 
               <div className="bg-gray-50 p-4 rounded-lg">

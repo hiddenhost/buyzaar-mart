@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "How to Open a Retail Store Franchise in Amroha | Buyzaar",
   description:
-    "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply now.",
+    "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply now.",
   keywords: [
     "retail store franchise in Amroha",
     "how to open retail store franchise in Amroha",
@@ -41,7 +41,7 @@ export const metadata = {
   openGraph: {
     title: "How to Open a Retail Store Franchise in Amroha | Buyzaar",
     description:
-      "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply now.",
+      "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply now.",
     url: "https://www.thebuyzaarmart.com/amroha/how-to-open-a-retail-store-franchise-in-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -59,7 +59,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "How to Open a Retail Store Franchise in Amroha | Buyzaar",
     description:
-      "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹15–20 lakh with The Buyzaar Mart. Apply now.",
+      "Want to open a retail store franchise in Amroha? See formats, store setup, process and the total investment of ₹18.5–26 lakhakh with The Buyzaar Mart. Apply now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

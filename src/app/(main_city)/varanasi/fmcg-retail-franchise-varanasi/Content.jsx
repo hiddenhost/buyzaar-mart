@@ -84,7 +84,7 @@ const faqSchema = {
       name: "What are the store formats and indicative investments?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format of approximately 600–1,000 sq. ft. is estimated at around 18.5, the Super Mart format of approximately 1,001–3,000 sq. ft. at around ₹26.63 lakh, and the Hyper Mart format of approximately 3,001–8,000 sq. ft. at around ₹78.89 lakh. Final figures vary by location and setup requirements.",
+        text: "The Mini Mart format of approximately 600–1,000 sq. ft. ranges from ₹18.5–26 lakh, the Super Mart format of approximately 1,001–3,000 sq. ft. ranges from ₹27–76 lakh, and the Hyper Mart format of approximately 3,001–8,000 sq. ft. ranges from ₹77 lakh–₹2 crore. Final figures vary by location and setup requirements.",
       },
     },
     {
@@ -290,8 +290,8 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>Mini Mart – approximately 600–1,000 sq. ft. → Indicative investment: approximately 18.5.</li>
-              <li>Super Mart – approximately 1,001–3,000 sq. ft. → Indicative investment: approximately ₹26.63 lakh.</li>
-              <li>Hyper Mart – approximately 3,001–8,000 sq. ft. → Indicative investment: approximately ₹78.89 lakh.</li>
+              <li>Super Mart – approximately 1,001–3,000 sq. ft. → Indicative investment: ₹27–76 lakh.</li>
+              <li>Hyper Mart – approximately 3,001–8,000 sq. ft. → Indicative investment: ₹77 lakh–₹2 crore.</li>
               <li>Investment may increase according to store area, property condition, interiors, equipment, inventory, staffing, technology, and location.</li>
               <li>Applicants should request a location-specific cost sheet before making a financial commitment.</li>
               <li>The final investment may include franchise fees, initial stock, interior setup, equipment, POS technology, branding, security deposit, and other approved requirements.</li>
@@ -486,7 +486,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">What are the store formats and indicative investments?</h3>
                 <p className="mt-2">
-                  Mini Mart of approximately 600–1,000 sq. ft. is around 18.5, Super Mart of approximately 1,001–3,000 sq. ft. is around ₹26.63 lakh, and Hyper Mart of approximately 3,001–8,000 sq. ft. is around ₹78.89 lakh. Final figures may vary by location and setup requirements.
+                  Mini Mart of approximately 600–1,000 sq. ft. ranges from ₹18.5–26 lakh, Super Mart of approximately 1,001–3,000 sq. ft. ranges from ₹27–76 lakh, and Hyper Mart of approximately 3,001–8,000 sq. ft. ranges from ₹77 lakh–₹2 crore. Final figures may vary by location and setup requirements.
                 </p>
               </div>
 

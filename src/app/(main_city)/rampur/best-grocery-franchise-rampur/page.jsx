@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Best Grocery Franchise in Rampur | Buyzaar Mart Franchise",
   description:
-    "Looking for the best grocery franchise in Rampur? Compare 10 key criteria, see the ₹15-20 lakh Mini Mart investment, margins, support and how to apply.",
+    "Looking for the best grocery franchise in Rampur? Compare 10 key criteria, see the ₹18.5–26 lakhakh Mini Mart investment, margins, support and how to apply.",
   keywords: [
     "best grocery franchise in Rampur",
     "best grocery franchise",
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Best Grocery Franchise in Rampur | Buyzaar Mart Franchise",
     description:
-      "Looking for the best grocery franchise in Rampur? Compare 10 key criteria, see the ₹15-20 lakh Mini Mart investment, margins, support and how to apply.",
+      "Looking for the best grocery franchise in Rampur? Compare 10 key criteria, see the ₹18.5–26 lakhakh Mini Mart investment, margins, support and how to apply.",
     url: "https://www.thebuyzaarmart.com/rampur/best-grocery-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Best Grocery Franchise in Rampur | Buyzaar Mart Franchise",
     description:
-      "Looking for the best grocery franchise in Rampur? Compare 10 key criteria, see the ₹15-20 lakh Mini Mart investment, margins, support and how to apply.",
+      "Looking for the best grocery franchise in Rampur? Compare 10 key criteria, see the ₹18.5–26 lakhakh Mini Mart investment, margins, support and how to apply.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

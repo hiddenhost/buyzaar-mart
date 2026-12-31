@@ -58,7 +58,7 @@ const faqSchema = {
       name: "What mainly determines the cost of a grocery franchise in Noida?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Store size, location quality, setup needs, and initial stock levels are the main factors, with Mini Mart costs typically ranging from 18.5 Lakh to ₹22 lakh.",
+        text: "Store size, location quality, setup needs, and initial stock levels are the main factors, with Mini Mart costs typically ranging from 18.5 Lakh to ₹26 lakh.",
 
       },
     },
@@ -219,7 +219,7 @@ const Content = () => {
                 Store size: Approximately 600–1,000 sq ft
               </li>
               <li>
-                Investment: Total setup costs range from approximately 18.5 Lakh to ₹22 lakh
+                Investment: Total setup costs range from approximately 18.5 Lakh to ₹26 lakh
 
               </li>
               <li>
@@ -236,7 +236,7 @@ const Content = () => {
                 Store size: Approximately 1,001–3,000 sq ft
               </li>
               <li>
-                Investment: Starting from approximately ₹26.63 lakh, scaling with size and fit-out
+                Investment: Starting from approximately ₹27 lakh, scaling up to ₹76 lakh based on size and fit-out
               </li>
               <li>
                 Best for: Higher-footfall residential sectors and mixed-use commercial pockets
@@ -439,7 +439,7 @@ const Content = () => {
                   Q1. What mainly determines the cost of a grocery franchise in Noida?
                 </h3>
                 <p className="mt-2">
-                  Store size, location quality, setup needs, and initial stock levels are the main factors, with Mini Mart costs typically ranging from 18.5 Lakh to ₹22 lakh.
+                  Store size, location quality, setup needs, and initial stock levels are the main factors, with Mini Mart costs typically ranging from 18.5 Lakh to ₹26 lakh.
 
                 </p>
               </div>

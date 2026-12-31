@@ -6,7 +6,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Mart Franchise Investment in Amroha | The Buyzaar Mart",
   description:
-    "Planning a mart franchise in Amroha? Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
+    "Planning a mart franchise in Amroha? Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
   keywords: [
     "mart franchise investment Amroha",
     "mart franchise in Amroha",
@@ -40,7 +40,7 @@ export const metadata = {
   openGraph: {
     title: "Mart Franchise Investment in Amroha | The Buyzaar Mart",
     description:
-      "Planning a mart franchise in Amroha? Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
+      "Planning a mart franchise in Amroha? Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
     url: "https://www.thebuyzaarmart.com/amroha/mart-franchise-investment-amroha",
     siteName: "The Buyzaar Mart",
     images: [
@@ -58,7 +58,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Mart Franchise Investment in Amroha | The Buyzaar Mart",
     description:
-      "Planning a mart franchise in Amroha? Total investment ₹15–20 lakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
+      "Planning a mart franchise in Amroha? Total investment ₹18.5–26 lakhakh for a Mini Mart, 18–20% gross margin, 5-year FOCM model, POS and full support. Enquire now.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

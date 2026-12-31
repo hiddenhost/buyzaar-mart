@@ -7,7 +7,7 @@ import Services from "@/app/components/Services";
 export const metadata = {
   title: "Profitable Franchise in Rampur | Buyzaar Mart Grocery Store",
   description:
-    "Looking for a profitable franchise in Rampur? Learn how the 18-20% margin works, the ₹15-20 lakh Mini Mart investment, costs, sales tips and how to apply.",
+    "Looking for a profitable franchise in Rampur? Learn how the 18-20% margin works, the ₹18.5–26 lakhakh Mini Mart investment, costs, sales tips and how to apply.",
   keywords: [
     "profitable franchise in Rampur",
     "profitable franchise business in Rampur",
@@ -39,7 +39,7 @@ export const metadata = {
   openGraph: {
     title: "Profitable Franchise in Rampur | Buyzaar Mart Grocery Store",
     description:
-      "Looking for a profitable franchise in Rampur? Learn how the 18-20% margin works, the ₹15-20 lakh Mini Mart investment, costs, sales tips and how to apply.",
+      "Looking for a profitable franchise in Rampur? Learn how the 18-20% margin works, the ₹18.5–26 lakhakh Mini Mart investment, costs, sales tips and how to apply.",
     url: "https://www.thebuyzaarmart.com/rampur/profitable-franchise-rampur",
     siteName: "The Buyzaar Mart",
     images: [
@@ -57,7 +57,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Profitable Franchise in Rampur | Buyzaar Mart Grocery Store",
     description:
-      "Looking for a profitable franchise in Rampur? Learn how the 18-20% margin works, the ₹15-20 lakh Mini Mart investment, costs, sales tips and how to apply.",
+      "Looking for a profitable franchise in Rampur? Learn how the 18-20% margin works, the ₹18.5–26 lakhakh Mini Mart investment, costs, sales tips and how to apply.",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
   },
   icons: {

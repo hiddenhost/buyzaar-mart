@@ -205,7 +205,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Super Mart (1,000–3,000 sq. ft.)
+              Super Mart (1,001?3,000 sq. ft.)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">
@@ -228,7 +228,7 @@ const Content = () => {
             </ul>
 
             <h3 className="font-medium text-gray-900">
-              Hyper Mart (3,000–8,000 sq. ft.)
+              Hyper Mart (3,001?8,000 sq. ft.)
             </h3>
 
             <ul className="list-disc space-y-2 pl-6">

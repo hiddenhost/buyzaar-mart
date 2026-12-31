@@ -67,7 +67,7 @@ const faqSchema = {
       name: "What sizes are available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mini Mart (600 to 1,000 sq ft), Super Mart (1,000 to 3,000 sq ft) and Hyper Mart (3,000 to 8,000 sq ft).",
+        text: "Mini Mart (600 to 1,000 sq ft), Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft).",
       },
     },
     {
@@ -195,14 +195,14 @@ const Content = () => {
               <li>Categories: grocery and staples, beverages, snacks and biscuits, personal care, home care and hygiene, and stationery.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Super Mart (1,000 to 3,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Super Mart (1,001?3,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>The core supermarket format, suited to busy roads and larger local markets.</li>
               <li>Adds dairy items and fruits and vegetables to the Mini Mart range.</li>
               <li>Needs more careful freshness management for dairy and fresh produce.</li>
             </ul>
 
-            <h3 className="font-medium text-gray-900">Hyper Mart (3,000 to 8,000 sq ft)</h3>
+            <h3 className="font-medium text-gray-900">Hyper Mart (3,001?8,000 sq ft)</h3>
             <ul className="list-disc space-y-2 pl-6">
               <li>The largest format, suited to big commercial buildings with strong parking and visibility.</li>
               <li>Adds gifts and toys and frozen ready-to-eat products.</li>
@@ -373,7 +373,7 @@ const Content = () => {
                   What sizes are available?
                 </h3>
                 <p className="mt-2">
-                  Mini Mart (600 to 1,000 sq ft), Super Mart (1,000 to 3,000 sq ft) and Hyper Mart (3,000 to 8,000 sq ft).
+                  Mini Mart (600 to 1,000 sq ft), Super Mart (1,001?3,000 sq ft) and Hyper Mart (3,001?8,000 sq ft).
                 </p>
               </div>
 

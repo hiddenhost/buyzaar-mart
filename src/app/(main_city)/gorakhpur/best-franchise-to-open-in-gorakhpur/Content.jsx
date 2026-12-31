@@ -75,7 +75,7 @@ const faqItems = [
   {
     question: "How much space is required?",
     answer:
-      "A Mini Mart needs 600–1000 sq ft, a Super Mart 1000–3000 sq ft and a Hyper Mart 3000–8000 sq ft.",
+      "A Mini Mart needs 600–1000 sq ft, a Super Mart 1,001?3,000 sq ft and a Hyper Mart 3,001?8,000 sq ft.",
   },
   {
     question: "What margin can I expect?",
@@ -271,14 +271,14 @@ const sections = [
         ],
       },
       {
-        title: "Super Mart (1000–3000 sq ft)",
+        title: "Super Mart (1,001?3,000 sq ft)",
         items: [
           "Suited to main markets and busy community zones.",
           "Adds dairy items and fruits and vegetables.",
         ],
       },
       {
-        title: "Hyper Mart (3000–8000 sq ft)",
+        title: "Hyper Mart (3,001?8,000 sq ft)",
         items: [
           "Suited to high-traffic commercial zones.",
           "Adds gifts, toys and frozen ready-to-eat products for the widest selection.",
@@ -292,7 +292,7 @@ const sections = [
       {
         title: "Investment",
         items: [
-          "The investment range is ₹15.25–2 Crores, depending on store format and area.",
+          "The investment range is ₹18.5–2 Crores, depending on store format and area.",
           "The estimate covers stock, interior, software fee, franchise fee including 18% GST and security deposit.",
           "Use the investment calculator on the franchise page to check the cost for your chosen size.",
           "Rent for the premises is paid by the franchise partner.",

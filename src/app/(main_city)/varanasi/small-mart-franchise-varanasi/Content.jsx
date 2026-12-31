@@ -62,7 +62,7 @@ const faqSchema = {
       name: "How much investment is needed for a small mart?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Entry-level investments for small formats in similar cities have started around ₹15.25 to ₹26.63 lakh, depending on the specific location and area.",
+        text: "Mini Mart investments range from approximately ₹18.5 lakh to ₹26 lakh, depending on the specific location and area.",
       },
     },
     {
@@ -240,7 +240,7 @@ const Content = () => {
               <li>Stock: Initial inventory of groceries, FMCG, and daily essentials — smaller in volume than a Super or Hyper Mart.</li>
               <li>Interior and setup: Shelving, branding, and basic fixtures suited to a compact layout.</li>
               <li>Security deposit: A refundable amount as part of the franchise agreement.</li>
-              <li>Entry-level investments for small formats in similar cities have started in the range of ₹15.25–26.63 lakh, though the exact figure depends on the specific area chosen and current interior and stock costs.</li>
+              <li>Mini Mart investments range from approximately ₹18.5 lakh to ₹26 lakh; the exact figure depends on the selected area and current interior and stock costs.</li>
               <li>It&apos;s advisable to request a customized investment breakdown for your specific location and area in Varanasi before finalizing.</li>
             </ul>
 
@@ -322,7 +322,7 @@ const Content = () => {
               <div>
                 <h3 className="font-medium text-gray-900">How much investment is needed for a small mart?</h3>
                 <p className="mt-2">
-                  Entry-level investments for small formats in similar cities have started around ₹15.25 to ₹26.63 lakh, depending on the specific location and area.
+                  Mini Mart investments range from approximately ₹18.5 lakh to ₹26 lakh, depending on the specific location and area.
                 </p>
               </div>
 

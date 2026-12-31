@@ -60,7 +60,7 @@ const faqSchema = {
       name: "What is the minimum investment for a retail franchise in Noida Extension?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.",
+        text: "A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹26 lakh depending on location and fit-out.",
 
       },
     },
@@ -239,7 +239,7 @@ const Content = () => {
                 Store size: Approximately 600–1,000 sq ft (a minimum carpet area of 600 sq ft is required for any Buyzaar Mart store)
               </li>
               <li>
-                Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹22 lakh
+                Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹26 lakh
 
               </li>
               <li>
@@ -257,7 +257,7 @@ const Content = () => {
                 Store size: Approximately 1,001–3,000 sq ft
               </li>
               <li>
-                Investment: Starting from approximately ₹26.6 lakh, scaling with size and fit-out
+                Investment: ₹27–76 lakh, scaling with size and fit-out
               </li>
               <li>
                 Best for: Higher-footfall residential sectors and mixed-use commercial markets with strong middle-class household density
@@ -493,7 +493,7 @@ const Content = () => {
                   Q1. What is the minimum investment for a retail franchise in Noida Extension?
                 </h3>
                 <p className="mt-2">
-                  A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.
+                  A Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹26 lakh depending on location and fit-out.
 
                 </p>
               </div>

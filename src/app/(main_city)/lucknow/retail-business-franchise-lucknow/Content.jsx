@@ -64,7 +64,7 @@ const faqSchema = {
       name: "What is the minimum investment for a retail franchise with The Buyzaar Mart in Lucknow?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The minimum investment starts from approximately 18.5 Lakh for a Mini Mart under the FOCM model. Super Mart formats generally require ₹25 lakh and above depending on store size and location.",
+        text: "Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh, and Hyper Mart is ₹77 lakh–₹2 crore.",
 
       },
     },
@@ -334,7 +334,7 @@ const Content = () => {
             </p>
 
             <p>
-              Approximate total investment for a Mini Mart ranges from 18.5 Lakh to ₹25 lakh
+              Approximate total investment for a Mini Mart ranges from ₹18.5 lakh to ₹26 lakh
 
               depending on location, store size, and market conditions. The Mini Mart is
               available under the FOCM model.
@@ -366,9 +366,9 @@ const Content = () => {
             </p>
 
             <p>
-              Approximate total investment for a Super Mart starts from ₹25 lakh and can go
-              to ₹60 lakh or more depending on store size, location economics, and whether
-              the investor chooses the FOCM or FOCO model.
+              Approximate total investment for a Super Mart ranges from ₹27 lakh to ₹76 lakh,
+              depending on store size, location economics, and whether the investor chooses
+              the FOCM or FOCO model.
             </p>
 
             <h2 className="text-xl font-medium text-gray-900 sm:text-2xl">
@@ -403,8 +403,8 @@ const Content = () => {
                 <tbody>
                   <tr>
                     <td className="border border-gray-200 px-4 py-3">Mini Mart (FOCM)</td>
-                    <td className="border border-gray-200 px-4 py-3">300 to 800 sq ft</td>
-                    <td className="border border-gray-200 px-4 py-3">18.5 Lakh to ₹25 lakh</td>
+                    <td className="border border-gray-200 px-4 py-3">600 to 1,000 sq ft</td>
+                    <td className="border border-gray-200 px-4 py-3">₹18.5 lakh to ₹26 lakh</td>
 
                     <td className="border border-gray-200 px-4 py-3">
                       First-time investors and residential neighbourhood locations
@@ -413,9 +413,9 @@ const Content = () => {
                   <tr>
                     <td className="border border-gray-200 px-4 py-3">Super Mart (FOCM)</td>
                     <td className="border border-gray-200 px-4 py-3">
-                      1,000 to 3,000 sq ft
+                      1,001 to 3,000 sq ft
                     </td>
-                    <td className="border border-gray-200 px-4 py-3">₹25 lakh and above</td>
+                    <td className="border border-gray-200 px-4 py-3">₹27 lakh to ₹76 lakh</td>
                     <td className="border border-gray-200 px-4 py-3">
                       Owner-involved investors targeting larger local markets
                     </td>
@@ -423,13 +423,21 @@ const Content = () => {
                   <tr>
                     <td className="border border-gray-200 px-4 py-3">Super Mart (FOCO)</td>
                     <td className="border border-gray-200 px-4 py-3">
-                      2,000 sq ft and above
+                      1,001 to 3,000 sq ft
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
-                      ₹25 lakh to ₹60 lakh+ depending on scale
+                      ₹27 lakh to ₹76 lakh
                     </td>
                     <td className="border border-gray-200 px-4 py-3">
                       Passive or managed-investment oriented franchise partners
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="border border-gray-200 px-4 py-3">Hyper Mart</td>
+                    <td className="border border-gray-200 px-4 py-3">3,001 to 8,000 sq ft</td>
+                    <td className="border border-gray-200 px-4 py-3">₹77 lakh to ₹2 crore</td>
+                    <td className="border border-gray-200 px-4 py-3">
+                      Large-footfall commercial locations
                     </td>
                   </tr>
                   <tr className="bg-green-50">
@@ -549,10 +557,8 @@ const Content = () => {
                   Mart in Lucknow?
                 </h3>
                 <p className="mt-2">
-                  The minimum investment starts from approximately 18.5 Lakh for a Mini Mart
-
-                  under the FOCM model. Super Mart formats typically require ₹25 lakh and
-                  above depending on store size and location.
+                  Mini Mart investment is ₹18.5–26 lakh, Super Mart is ₹27–76 lakh,
+                  and Hyper Mart is ₹77 lakh–₹2 crore.
                 </p>
               </div>
 

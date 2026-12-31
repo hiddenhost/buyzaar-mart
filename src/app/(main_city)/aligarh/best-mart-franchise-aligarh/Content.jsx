@@ -74,7 +74,7 @@ const faqSchema = {
       name: "How much does a Mini Mart cost?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size and location.",
+        text: "The brand indicates about 18.5 Lakh to ₹26 lakh, depending on size and location.",
 
       },
     },
@@ -226,7 +226,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A Mini Mart covers 600–1,000 sq ft, with a minimum of 600 sq ft of carpet area. The brand indicates a total investment of about 18.5 Lakh to ₹20 lakh.
+                A Mini Mart covers 600–1,000 sq ft, with a minimum of 600 sq ft of carpet area. The brand indicates a total investment of about 18.5 Lakh to ₹26 lakh.
 
               </li>
               <li>
@@ -283,7 +283,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A Super Mart covers 1,000–3,000 sq ft. Investment rises with floor area, stock and interiors, so confirm the exact figure with the franchise team.
+                A Super Mart covers 1,001?3,000 sq ft. Investment rises with floor area, stock and interiors, so confirm the exact figure with the franchise team.
               </li>
               <li>
                 The calculator on the franchise page breaks the cost down by square footage. Use it to compare your options before applying.
@@ -339,7 +339,7 @@ const Content = () => {
 
             <ul className="list-disc space-y-2 pl-6">
               <li>
-                A Hyper Mart covers 3,000–8,000 sq ft and needs the highest capital of the three formats. It also needs a larger team.
+                A Hyper Mart covers 3,001?8,000 sq ft and needs the highest capital of the three formats. It also needs a larger team.
               </li>
               <li>
                 Its stock and interior needs grow with the area. A careful site check matters before choosing this scale.
@@ -535,7 +535,7 @@ const Content = () => {
                   How much does a Mini Mart cost?
                 </h3>
                 <p className="mt-2">
-                  The brand indicates about 18.5 Lakh to ₹20 lakh, depending on size and location.
+                  The brand indicates about 18.5 Lakh to ₹26 lakh, depending on size and location.
 
                 </p>
               </div>

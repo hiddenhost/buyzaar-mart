@@ -74,7 +74,7 @@ const faqSchema = {
       name: "What is the minimum investment for an FOCM grocery store in Delhi NCR?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.",
+        text: "The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹26 lakh depending on location and fit-out.",
 
       },
     },
@@ -259,7 +259,7 @@ const Content = () => {
                 Store size: Approximately 600–1,000 sq ft (a minimum carpet area of 600 sq ft is required for any Buyzaar Mart store)
               </li>
               <li>
-                Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹22 lakh
+                Investment: Total setup costs typically range from approximately 18.5 Lakh to ₹26 lakh
 
               </li>
               <li>
@@ -276,7 +276,7 @@ const Content = () => {
                 Store size: Approximately 1,001–3,000 sq ft
               </li>
               <li>
-                Investment: Starting from approximately ₹25 lakh, scaling with size and fit-out
+                Investment: ₹27–76 lakh, scaling with size and fit-out
               </li>
               <li>
                 Best for: Higher-footfall residential sectors and mixed-use commercial pockets with strong household density
@@ -487,7 +487,7 @@ const Content = () => {
                   Q3. What is the minimum investment for an FOCM grocery store in Delhi NCR?
                 </h3>
                 <p className="mt-2">
-                  The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹22 lakh depending on location and fit-out.
+                  The Mini Mart format starts from approximately 18.5 Lakh, typically ranging up to ₹26 lakh depending on location and fit-out.
 
                 </p>
               </div>

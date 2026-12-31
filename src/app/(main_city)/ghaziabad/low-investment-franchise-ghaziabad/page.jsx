@@ -5,7 +5,7 @@ import Services from "@/app/components/Services";
 import { Key } from "lucide-react";
 
 export const metadata = {
-  title: "Low Investment Franchise in Ghaziabad | Start from ₹15–20 Lakh",
+  title: "Low Investment Franchise in Ghaziabad | Start from ₹18.5–26 lakhakh",
   description:
     "Looking for a low investment franchise in Ghaziabad? Explore top affordable franchise opportunities with high returns across food, retail, education & services. Start your business today!",
   keywords:
@@ -15,7 +15,7 @@ export const metadata = {
       "https://www.thebuyzaarmart.com/ghaziabad/low-investment-franchise-ghaziabad",
   },
   openGraph: {
-    title: "Low Investment Franchise in Ghaziabad | Start from ₹15–20 Lakh",
+    title: "Low Investment Franchise in Ghaziabad | Start from ₹18.5–26 lakhakh",
     description:
       "Looking for a low investment franchise in Ghaziabad? Explore top affordable franchise opportunities with high returns across food, retail, education & services. Start your business today!",
     url: "https://www.thebuyzaarmart.com/ghaziabad/low-investment-franchise-ghaziabad",
@@ -25,7 +25,7 @@ export const metadata = {
         url: "https://www.thebuyzaarmart.com/images/buyzaar-logo.png",
         width: 1200,
         height: 630,
-        alt: "Low Investment Franchise in Ghaziabad | Start from ₹15–20 Lakh",
+        alt: "Low Investment Franchise in Ghaziabad | Start from ₹18.5–26 lakhakh",
       },
     ],
     locale: "en_IN",
@@ -33,7 +33,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Low Investment Franchise in Ghaziabad | Start from ₹15–20 Lakh",
+    title: "Low Investment Franchise in Ghaziabad | Start from ₹18.5–26 lakhakh",
     description:
       "Looking for a low investment franchise in Ghaziabad? Explore top affordable franchise opportunities with high returns across food, retail, education & services. Start your business today!",
     images: ["https://www.thebuyzaarmart.com/images/buyzaar-logo.png"],
